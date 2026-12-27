@@ -18,3 +18,10 @@
 - 41 offline tests passed. Eight new tests cover point missingness, blocking partial exports on provider error, scope and aggregate checks, separation of approved arrangements from amounts made available, and CSV reproducibility.
 - Live 2020–2024 profile requests: Ghana and Sri Lanka reported all 60 metric-year values each. Korea reported 35 of 60, with the remaining 25 explicitly emitted as unreported; no zeros were imputed. These are checks of provider responses, not an assessment of sovereign risk.
 - Seven selected event rows cite public announcements from the relevant government, central bank or IMF; no row asserts a disbursement was received when the source states only that it was made available.
+
+## WAEDGE NEWS
+
+- Live RSS check: 50 items returned with UTC timestamps and links on the publisher host. The CLI excludes article bodies, descriptions and market numbers; no returned records were committed.
+- Official Waiker security-master endpoint returned HTTP 401 without a key. Authenticated data access and rights were not verified. No private website endpoint, session cookie or API key was used.
+
+- 46 offline tests passed, including five RSS checks for stable ordering, provenance, filters, input bounds and rejecting unsupported XML declarations.

@@ -12,7 +12,8 @@ import sys
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode, quote
+from urllib.parse import urlencode, quote, urlsplit
+from email.utils import parsedate_to_datetime
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 ROOT = Path(__file__).resolve().parent
@@ -560,7 +561,43 @@ def sovereign_events(a, fetch):
             and (not a.end or r["date"]<=a.end) and (not a.event_type or r["type"]==a.event_type)]
 
 
-RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in (bis,ecb,norges,rba,ecb_yield,jgb,us_yield)}
+def waedge_news(a, fetch, raw):
+    if not 1<=a.limit<=50:
+        raise DataError("Use a feed limit between 1 and 50.")
+    payload=raw("https://news.waedge.ai/rss.xml").decode("utf-8-sig")
+    if "<!doctype" in payload.lower() or "<!entity" in payload.lower():
+        raise DataError("Unsupported declaration in WAEDGE RSS.")
+    root=ET.fromstring(payload)
+    channel=root.find("channel")
+    if root.tag!="rss" or channel is None:
+        raise DataError("WAEDGE NEWS did not return an RSS channel.")
+    rows={}
+    for item in channel.findall("item"):
+        url=(item.findtext("link") or "").strip()
+        path=urlsplit(url)
+        if path.scheme!="https" or path.netloc!="news.waedge.ai" or not path.path.startswith("/"):
+            continue
+        if path.query or path.fragment or not re.fullmatch(r"/[A-Za-z0-9_/-]+\.html",path.path):
+            continue
+        title=(item.findtext("title") or "").strip()
+        date=(item.findtext("pubDate") or "").strip()
+        cats=[z.text.strip() for z in item.findall("category") if z.text and z.text.strip()]
+        if not title or not date or (a.category and not any(a.category.casefold() in c.casefold() for c in cats)):
+            continue
+        try:
+            instant=parsedate_to_datetime(date)
+            if instant.tzinfo is None: continue
+            timestamp=instant.astimezone(dt.timezone.utc).isoformat()
+        except (TypeError, ValueError, OverflowError):
+            continue
+        rowdata=row("waedge-news",url,timestamp,None,title=title,url=url,categories=cats,
+                    publisher="WAEDGE NEWS",scope="RSS metadata only")
+        if url not in rows or rows[url]["period"] < timestamp:
+            rows[url]=rowdata
+    return sorted(rows.values(),key=lambda r:(r["period"],r["series"]),reverse=True)[:a.limit]
+
+
+RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news)}
 
 HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart,fred,boj,boc,bcb,bcra,nbp,nbu,imf,jquants,kosis,treasury)}
 HANDLERS.update(RAW_HANDLERS)
@@ -582,6 +619,9 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
                 p.add_argument("--country",default="KOR")
         elif provider == "binance":
             p.add_argument("symbol")
+        elif provider == "waedge-news":
+            p.add_argument("--limit",type=int,default=20)
+            p.add_argument("--category")
         elif provider == "sovereign":
             p.add_argument("country")
             p.add_argument("start",type=int)
@@ -639,7 +679,7 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             return 0
         fn=HANDLERS[a.provider]
         rows = sorted(fn(a,fetch,raw) if a.provider in RAW_HANDLERS else fn(a,fetch),
-                      key=lambda r:(r["period"],r["series"]))
+                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider=="waedge-news"))
         if a.format == "json":
             print(json.dumps(rows,ensure_ascii=True,indent=2),file=out)
         else:

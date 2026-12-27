@@ -937,6 +937,46 @@
       "auth": null,
       "docs": "https://www.mof.gov.cn/en/news/spe/202011/t20201120_3626593.htm",
       "note": "Finance ministry material on DSSI and Common Framework bilateral debt treatment. Not new lending."
+    },
+    {
+      "id": "waedge-news",
+      "area": "KR",
+      "category": "market-news",
+      "mode": "client",
+      "access": "official-rss",
+      "auth": null,
+      "docs": "https://news.waedge.ai/rss.xml",
+      "note": "Official RSS, recent headline, article link, UTC publication time and categories only. No article body, summary or price data."
+    },
+    {
+      "id": "waedge-bookviewer",
+      "area": "US",
+      "category": "order-book",
+      "mode": "reference",
+      "access": "hosted-product",
+      "auth": null,
+      "docs": "https://www.nasdaq.com/products/data/equities/nasdaq-bookviewer",
+      "note": "WayEdge web interface uses Nasdaq TotalView. No public BookViewer data API or reusable export was verified."
+    },
+    {
+      "id": "waiker-openapi",
+      "area": "international",
+      "category": "market-reference",
+      "mode": "reference",
+      "access": "vendor-key-api",
+      "auth": "provider-issued key",
+      "docs": "https://www.waiker.ai/developer/api-viewer/get-security-master-by-ticker",
+      "note": "Waiker official API viewer; documented security master endpoint returned HTTP 401 without API key. Separate from consumer BookViewer; authenticated calls not verified."
+    },
+    {
+      "id": "waiker-omnibook",
+      "area": "US",
+      "category": "market-depth",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://www.waiker.ai/service/dataset/omnibook-market-price",
+      "note": "Vendor dataset for quotes, executions, order book and flows. Access and data reuse depend on product terms."
     }
   ]
 }
