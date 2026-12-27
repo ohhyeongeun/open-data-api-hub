@@ -1,2 +1,41 @@
-# open-data-api-hub
-Read-only Python clients and a source catalog for financial, economic, and public data APIs.
+# Open Data API Hub
+
+[English](README.en.md) · [简体中文](README.zh-CN.md) · [데이터 출처](sources.json)
+
+금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다.
+
+| 실행 명령 | 데이터 | 인증 |
+|---|---|---|
+| `worldbank` | 국가별 GDP·인구 등 World Bank 지표 | 없음 |
+| `bls` | 미국 BLS 월별 물가·고용 | 없음, 1회 3개 연도 이내 |
+| `nyfed` | 뉴욕연은 실효 연방기금금리(EFFR) | 없음 |
+| `binance` | Binance USDⓈ-M 선물 24시간 티커 | 없음, 서비스 지역 제한 적용 |
+| `ecos` | 한국은행 기준금리·국고채·물가 등 | `ECOS_API_KEY` |
+| `dart` | 기업별 공시 제목·접수번호·공시 링크 | `DART_API_KEY` |
+
+```sh
+python datahub.py catalog
+python datahub.py worldbank NY.GDP.MKTP.CD 2021 2023 --country KOR
+python datahub.py --format csv bls CUUR0000SA0 2023 2024 > us-cpi.csv
+python datahub.py nyfed 2024-01-02 2024-01-10
+python datahub.py binance BTCUSDT
+python datahub.py ecos 721Y001 M 5020000 202401 202412
+python datahub.py dart 00126380 2024-01-01 2024-03-01
+python -m unittest -v
+```
+
+ECOS와 OpenDART는 각 기관에서 발급한 **본인 키**를 로컬 환경변수로 설정한 뒤 실행합니다. PowerShell에서는 `$env:ECOS_API_KEY = '본인 키'`, bash에서는 `export ECOS_API_KEY='본인 키'` 형식입니다. 키를 커밋하거나 GitHub Pages 같은 브라우저 앱에 넣지 마세요. 결과를 화면에 붙일 때는 해당 데이터의 재사용 조건을 먼저 확인하세요.
+
+### 어느 프로젝트에서 찾았나요?
+
+- [nope2027/holiday-calendar](https://github.com/nope2027/holiday-calendar): BLS·뉴욕연은·Binance 등 출처를 파악했습니다. 공개 소스에 재사용 라이선스를 확인하지 못해 **소스·설정·스냅샷을 복사하지 않고** 제공자 사양에 맞춰 신규 구현했습니다. 가상자산 선물의 주식 연동 상품과 실제 주식·지수 현물 가격은 대체 관계가 아닙니다.
+- [ECOS 재정 연구](https://github.com/ohhyeongeun/ecos-fiscal-research): 한국은행 ECOS 통계표·항목 선택의 참고 자료입니다.
+- [주식·퀀트 허브](https://github.com/ohhyeongeun/stock-tools-hub)와 [나스닥100 실험실](https://github.com/nasdaq100-lab/nasdaq100-lab.github.io): 입력·데모·공개 데이터 의존성을 구분했습니다. 나스닥100 실험실의 세법 점검기는 공식 법령 페이지 확인 자동화이며, 종목 시세 API가 아닙니다. 이 저장소가 기존 사이트의 오프라인 브라우저 동작을 바꾸지는 않습니다.
+
+### 출력 계약
+
+각 행은 `source, series, period, value, unit, metadata` 필드를 씁니다. 숫자는 정밀도 손실을 피하려 문자열로 전달합니다. 미제공 값은 JSON `null` 또는 CSV 빈 칸입니다. 공시 제목·링크는 `metadata` 안에 들어가며 공시에는 수치값이 없습니다. 조회 실패를 0으로 채우거나 다른 제공자로 자동 전환하지 않습니다.
+
+### 사용 범위
+
+MIT는 이 저장소의 **코드**에만 적용됩니다. API 접근 가능 여부와 데이터를 재배포할 권리는 다릅니다. 제공자·개별 데이터셋 약관을 따르세요. 실시간 거래, 주문, 계좌 접근, 비공식 시세 스크래핑은 제공하지 않습니다. 자료는 투자 자문이 아닙니다.

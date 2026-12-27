@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "policy": "Review dataset and provider terms before redistribution. Catalog listing does not imply endorsement or permission.",
+  "sources": [
+    {"id":"bls","mode":"client","category":"macro","auth":null,"origin":"nope2027/holiday-calendar","docs":"https://www.bls.gov/developers/api_signature_v2.htm"},
+    {"id":"nyfed","mode":"client","category":"rates","auth":null,"origin":"nope2027/holiday-calendar","docs":"https://markets.newyorkfed.org/static/docs/markets-api.html"},
+    {"id":"binance","mode":"client","category":"derivatives","auth":null,"origin":"nope2027/holiday-calendar","docs":"https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/24hr-Ticker-Price-Change-Statistics"},
+    {"id":"ecos","mode":"client","category":"macro","auth":"ECOS_API_KEY","origin":"ohhyeongeun/ecos-fiscal-research","docs":"https://ecos.bok.or.kr/api/"},
+    {"id":"dart","mode":"client","category":"filings","auth":"DART_API_KEY","docs":"https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"},
+    {"id":"worldbank","mode":"client","category":"general","auth":null,"docs":"https://datahelpdesk.worldbank.org/knowledgebase/articles/889392"},
+    {"id":"korea-law","mode":"reference","category":"law","origin":"nasdaq100-lab/nasdaq100-lab.github.io/scripts/watch-law.mjs","docs":"https://open.law.go.kr/","note":"The referenced project watches public law pages; this hub does not scrape them."},
+    {"id":"krx-data-go-kr","mode":"reference","category":"equities","origin":"nope2027/holiday-calendar","docs":"https://www.data.go.kr/data/15094808/openapi.do","note":"Official access and dataset conditions apply; no unofficial KRX endpoint is used."},
+    {"id":"oecd","mode":"reference","category":"macro","origin":"nope2027/holiday-calendar","docs":"https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html"},
+    {"id":"hyperliquid","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint"},
+    {"id":"lighter","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://apidocs.lighter.xyz/"},
+    {"id":"bitget","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://www.bitget.com/api-doc/contract/market/Get-Ticker"},
+    {"id":"gate","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://www.gate.com/docs/developers/apiv4/en/"},
+    {"id":"coinbase-fx","mode":"reference","category":"fx","origin":"nope2027/holiday-calendar","docs":"https://docs.cdp.coinbase.com/coinbase-business/track-apis/exchange-rates"},
+    {"id":"exchange-rate-api","mode":"reference","category":"fx","origin":"nope2027/holiday-calendar","docs":"https://www.exchangerate-api.com/docs/free"}
+  ]
+}
