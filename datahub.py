@@ -3,13 +3,16 @@ import argparse
 import csv
 import datetime as dt
 import json
+import io
+import zipfile
+from xml.etree import ElementTree as ET
 import os
 import re
 import sys
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import urlencode, quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 ROOT = Path(__file__).resolve().parent
@@ -22,11 +25,11 @@ class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
 
-def get_json(url, params=None):
+def get_bytes(url, params=None, *, headers=None):
     target = url + ("?" + urlencode(params) if params else "")
     try:
         with build_opener(NoRedirect()).open(Request(target, headers={
-            "Accept": "application/json", "User-Agent": "open-data-api-hub/0.1"
+            "Accept": "*/*", "User-Agent": "open-data-api-hub/0.2", **(headers or {})
         }), timeout=20) as response:
             payload = response.read(MAX_BYTES + 1)
     except HTTPError as exc:
@@ -36,6 +39,10 @@ def get_json(url, params=None):
         raise DataError("Provider connection failed or timed out.") from None
     if len(payload) > MAX_BYTES:
         raise DataError("Response exceeds 4 MiB; shorten the date range.")
+    return payload
+
+def get_json(url, params=None, *, headers=None):
+    payload=get_bytes(url,params,headers={"Accept":"application/json", **(headers or {})})
     try:
         return json.loads(payload, parse_float=Decimal)
     except (ValueError, UnicodeError):
@@ -43,7 +50,7 @@ def get_json(url, params=None):
 
 def key(name):
     value = os.environ.get(name, "")
-    if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", value):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_+/=.-]{0,255}", value):
         raise DataError(f"Set {name} to your own API key.")
     return value
 
@@ -59,7 +66,7 @@ def days(start, end, limit):
     return a, b
 
 def number(x):
-    if x is None or x in ("", ".", "-"):
+    if x is None or x in ("", ".", "-", "null"):
         return None
     try:
         d = Decimal(str(x))
@@ -135,7 +142,7 @@ def ecos(a, fetch):
     items = [period(i, r"[A-Za-z0-9_-]{1,32}", "ECOS item") for i in a.items.split(",")]
     if not 1 <= len(items) <= 4:
         raise DataError("Supply one to four ECOS item codes.")
-    url = "/".join(("https://ecos.bok.or.kr/api/StatisticSearch", key("ECOS_API_KEY"),
+    url = "/".join(("https://ecos.bok.or.kr/api/StatisticSearch", quote(key("ECOS_API_KEY"),safe=""),
                     "json","kr","1","1000",stat,a.cycle,start,end,*items))
     data = fetch(url)
     if data.get("RESULT",{}).get("CODE") == "INFO-200":
@@ -173,9 +180,335 @@ def dart(a, fetch):
             return rows
     return rows
 
-HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart)}
+def fred(a, fetch):
+    days(a.start,a.end,36525)
+    code = period(a.series,r"[A-Z0-9_]{1,80}","FRED series")
+    params = {"series_id":code,"api_key":key("FRED_API_KEY"),"file_type":"json",
+              "observation_start":a.start,"observation_end":a.end,"limit":10000}
+    if a.vintage:
+        days(a.vintage,a.vintage,0)
+        params.update(realtime_start=a.vintage,realtime_end=a.vintage)
+    data = fetch("https://api.stlouisfed.org/fred/series/observations",params)
+    if "error_code" in data:
+        raise DataError("FRED rejected the request.")
+    obs = data["observations"]
+    if len(obs) != int(data["count"]):
+        raise DataError("FRED response is incomplete; shorten the date range.")
+    return [row("fred",code,r["date"],r["value"], vintage=a.vintage,
+                realtime_start=r.get("realtime_start"),realtime_end=r.get("realtime_end")) for r in obs]
+
+def boj(a, fetch):
+    db = period(a.db.upper(),r"[A-Z0-9]{2,6}","BOJ database code")
+    code = period(a.series.upper(),r"[A-Z0-9_]{3,80}","BOJ series code")
+    for p in (a.start,a.end):
+        period(p,r"[0-9]{4}(?:0[1-9]|1[0-2])","BOJ period (YYYYMM)")
+    if a.start > a.end: raise DataError("Reversed date range.")
+    data = fetch("https://www.stat-search.boj.or.jp/api/v1/getDataCode",
+                 {"format":"json","lang":"en","db":db,"code":code,"startDate":a.start,"endDate":a.end})
+    if int(data["STATUS"]) != 200 or data.get("NEXTPOSITION") not in (None,""):
+        raise DataError("BOJ request failed or returned partial results.")
+    output = []
+    for s in data["RESULTSET"]:
+        if s["SERIES_CODE"] != code: raise DataError("Unexpected BOJ series.")
+        frequency = s["FREQUENCY"]
+        for date,value in zip(s["VALUES"]["SURVEY_DATES"],s["VALUES"]["VALUES"],strict=True):
+            p = str(date)
+            if re.fullmatch(r"\d{8}",p): p = dt.datetime.strptime(p,"%Y%m%d").date().isoformat()
+            elif re.fullmatch(r"\d{6}",p) and frequency == "QUARTERLY": p = p[:4]+"-Q"+str(int(p[4:]))
+            elif re.fullmatch(r"\d{6}",p) and frequency == "MONTHLY": p = p[:4]+"-"+p[4:]
+            output.append(row("boj",code,p,value,s.get("UNIT"),database=db,frequency=frequency,
+                              label=s.get("NAME_OF_TIME_SERIES"),last_update=s.get("LAST_UPDATE")))
+    return output
+
+def codes(value, size=3):
+    return period(value.upper(),rf"[A-Z]{{{size}}}","currency or economy code")
+
+def table(data):
+    result = csv.DictReader(io.StringIO(data.decode("utf-8-sig")))
+    if not result.fieldnames:
+        raise DataError("Provider returned an empty CSV.")
+    result.fieldnames = [v.partition(":")[0].strip() for v in result.fieldnames]
+    return result
+
+def bis(a, fetch, raw):
+    area = a.area.upper()
+    if area != "ALL": codes(area,2)
+    pattern = r"[0-9]{4}-(?:0[1-9]|1[0-2])" if a.frequency == "M" else r"[0-9]{4}-[0-9]{2}-[0-9]{2}"
+    for d in (a.start,a.end):
+        period(d,pattern,"BIS period")
+        dt.date.fromisoformat(d if a.frequency == "D" else d+"-01")
+    if a.start > a.end or int(a.end[:4])-int(a.start[:4]) > 30:
+        raise DataError("Use ordered periods within 30 years.")
+    if area=="ALL" and a.frequency=="D": days(a.start,a.end,731)
+    payload = raw("https://data.bis.org/static/bulk/WS_CBPOL_csv_col.zip")
+    with zipfile.ZipFile(io.BytesIO(payload)) as archive:
+        name = "WS_CBPOL_csv_col.csv"
+        if archive.getinfo(name).file_size > 16*1024*1024:
+            raise DataError("BIS CSV exceeds the decompression limit.")
+        data = table(archive.read(name))
+    regions = set()
+    output = []
+    for r in data:
+        region = r["REF_AREA"]
+        if r["FREQ"] != a.frequency or (area != "ALL" and region != area): continue
+        regions.add(region)
+        for p,val in r.items():
+            if p and re.fullmatch(pattern,p) and a.start <= p <= a.end and val not in (None,""):
+                output.append(row("bis",f"WS_CBPOL.{a.frequency}.{region}",p,val,"%",
+                                  economy=region,frequency=a.frequency,source_ref=r.get("SOURCE_REF")))
+    if not regions: raise DataError("Economy or frequency not found in the BIS file.")
+    return output
+
+def ecb(a, fetch, raw):
+    days(a.start,a.end,3660)
+    currency = codes(a.currency)
+    code = f"D.{currency}.EUR.SP00.A"
+    csv_data = raw(f"https://data-api.ecb.europa.eu/service/data/EXR/{code}",
+                   {"startPeriod":a.start,"endPeriod":a.end,"format":"csvdata"})
+    data = table(csv_data)
+    if not {"TIME_PERIOD","OBS_VALUE","CURRENCY","CURRENCY_DENOM"}.issubset(data.fieldnames):
+        raise DataError("Unexpected ECB data format.")
+    out = []
+    for r in data:
+        if (r["CURRENCY"],r["CURRENCY_DENOM"]) != (currency,"EUR"):
+            raise DataError("Unexpected ECB currency pair.")
+        out.append(row("ecb",code,r["TIME_PERIOD"],r["OBS_VALUE"],f"{currency}/EUR"))
+    return out
+
+def boc(a, fetch):
+    days(a.start,a.end,3660)
+    code = period(a.series,r"[A-Za-z0-9_-]{1,64}","Valet series")
+    data = fetch(f"https://www.bankofcanada.ca/valet/observations/{code}/json",
+                 {"start_date":a.start,"end_date":a.end})
+    series = data["seriesDetail"][code]
+    return [row("boc",code,r["d"],r.get(code,{}).get("v"),
+                label=series.get("label")) for r in data["observations"]]
+
+def bcb(a, fetch):
+    start,end=days(a.start,a.end,3653)
+    series = period(a.series,r"[0-9]{1,10}","SGS series")
+    data = fetch(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{series}/dados",
+                 {"formato":"json","dataInicial":start.strftime("%d/%m/%Y"),
+                  "dataFinal":end.strftime("%d/%m/%Y")})
+    return [row("bcb",series,dt.datetime.strptime(r["data"],"%d/%m/%Y").date().isoformat(),r["valor"],
+                "% p.a." if series=="432" else None) for r in data]
+
+def bcra(a, fetch):
+    days(a.start,a.end,365)
+    series = period(a.series,r"[0-9]{1,8}","BCRA variable")
+    data = fetch(f"https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/{series}",
+                 {"desde":a.start,"hasta":a.end})
+    if int(data["status"]) != 200: raise DataError("BCRA returned an API error.")
+    rows = []
+    for r in data["results"]:
+        if str(r["idVariable"]) != series: raise DataError("Unexpected BCRA variable.")
+        rows.extend(row("bcra",series,x["fecha"],x["valor"]) for x in r["detalle"])
+    if len(rows) < int(data["metadata"]["resultset"]["count"]):
+        raise DataError("BCRA result is incomplete.")
+    return rows
+
+def nbp(a, fetch):
+    days(a.start,a.end,92)
+    c = codes(a.currency)
+    data = fetch(f"https://api.nbp.pl/api/exchangerates/rates/a/{c}/{a.start}/{a.end}/",{"format":"json"})
+    if data["code"] != c or data["table"] != "A": raise DataError("Unexpected NBP rate.")
+    return [row("nbp",c,r["effectiveDate"],r["mid"],f"PLN/{c}") for r in data["rates"]]
+
+def nbu(a, fetch):
+    start,end = days(a.start,a.end,366)
+    c = codes(a.currency)
+    data = fetch("https://bank.gov.ua/NBU_Exchange/exchange_site",
+                 {"start":start.strftime("%Y%m%d"),"end":end.strftime("%Y%m%d"),
+                  "valcode":c.lower(),"sort":"exchangedate","order":"asc","json":""})
+    return [row("nbu",c,dt.datetime.strptime(r["exchangedate"],"%d.%m.%Y").date().isoformat(),
+                r["rate_per_unit"],f"UAH/{c}") for r in data if r["cc"] == c]
+
+def norges(a, fetch, raw):
+    days(a.start,a.end,3660)
+    c = codes(a.currency)
+    code=f"B.{c}.NOK.SP"
+    data = table(raw(f"https://data.norges-bank.no/api/data/EXR/{code}",
+                     {"startPeriod":a.start,"endPeriod":a.end,"format":"sdmx-csv"}))
+    result = []
+    for r in data:
+        if r["BASE_CUR"].partition(":")[0]!=c or r["QUOTE_CUR"].partition(":")[0]!="NOK":
+            raise DataError("Unexpected Norges Bank currency pair.")
+        factor=Decimal(10)**int(r["UNIT_MULT"].partition(":")[0])
+        result.append(row("norges",code,r["TIME_PERIOD"],Decimal(r["OBS_VALUE"])/factor,f"NOK/{c}"))
+    return result
+
+def rba(a, fetch, raw):
+    days(a.start,a.end,36525)
+    rates=csv.reader(io.StringIO(raw("https://www.rba.gov.au/statistics/tables/csv/f1-data.csv").decode("utf-8-sig")))
+    code="FIRMMCRTD"
+    for r in rates:
+        if r and r[0]=="Series ID":
+            index=r.index(code)
+            break
+    else: raise DataError("RBA cash rate series is missing.")
+    months = {s:i for i,s in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(),1)}
+    result=[]
+    for r in rates:
+        if not r or not r[0]: continue
+        day,month,year=r[0].split("-")
+        p=dt.date(int(year),months[month],int(day)).isoformat()
+        if a.start<=p<=a.end: result.append(row("rba",code,p,r[index],"%"))
+    return result
+
+def imf(a, fetch):
+    ind=period(a.series.upper(),r"[A-Z][A-Z0-9_]{1,40}","DataMapper indicator")
+    c=codes(a.country)
+    if not 1980<=a.start<=a.end<=2100: raise DataError("Use ordered years from 1980 to 2100.")
+    years=[str(i) for i in range(a.start,a.end+1)]
+    data=fetch(f"https://www.imf.org/external/datamapper/api/v2/{ind}/{c}",{"periods":",".join(years)})
+    rows=data["values"][ind].get(c)
+    if rows is None: raise DataError("IMF returned no data for the specified economy.")
+    meta=data.get("indicators",{}).get(ind,{})
+    projection=meta.get("projection-year")
+    return [row("imf",ind,y,rows[y],meta.get("unit"),
+                economy=c,may_include_forecasts=True,dataset=meta.get("dataset","DataMapper"),
+                release=meta.get("source"),projection_year=projection)
+            for y in years if y in rows]
+
+def jquants(a, fetch):
+    days(a.start,a.end,366)
+    code=period(a.symbol.upper(),r"[0-9][A-Z0-9]{3,4}","JPX issue code")
+    params={"code":code,"from":a.start,"to":a.end}
+    headers={"x-api-key":key("JQUANTS_API_KEY")}
+    out=[]
+    seen=set()
+    for _ in range(10):
+        data=fetch("https://api.jquants.com/v2/equities/bars/daily",params,headers=headers)
+        for r in data["data"]:
+            returned = str(r["Code"])
+            if returned != code and not (len(code)==4 and returned==code+"0"):
+                raise DataError("Unexpected JPX issue code in response.")
+            out.append(row("jquants",returned,r["Date"],r["C"],"JPY",price="unadjusted_close",
+                           open=number(r.get("O")),high=number(r.get("H")),low=number(r.get("L")),
+                           volume=number(r.get("Vo")),adjusted_close=number(r.get("AdjC"))))
+        cursor=data.get("pagination_key")
+        if not cursor: return out
+        if cursor in seen: raise DataError("J-Quants repeated a pagination key.")
+        seen.add(cursor)
+        params={**params,"pagination_key":cursor}
+    raise DataError("J-Quants result exceeds 10 pages.")
+
+def kr_stocks(a, fetch):
+    start,end=days(a.start,a.end,366)
+    code=period(a.symbol,r"[0-9A-Z]{6}","KRX short ticker")
+    params={"serviceKey":key("DATA_GO_KR_API_KEY"),"resultType":"json",
+            "srtnCd":code,"beginBasDt":start.strftime("%Y%m%d"),"endBasDt":end.strftime("%Y%m%d"),
+            "pageNo":1,"numOfRows":500}
+    result=fetch("https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3",params)["response"]
+    if result["header"]["resultCode"] not in ("00","0",0): raise DataError("Korean stock API rejected the request.")
+    body=result["body"]
+    if int(body["totalCount"])==0:return []
+    items=body["items"]["item"]
+    if isinstance(items,dict):items=[items]
+    if len(items)!=int(body["totalCount"]):raise DataError("Korean stock result is incomplete.")
+    out=[]
+    for r in items:
+        if r["srtnCd"] != code:raise DataError("Unexpected Korean ticker returned.")
+        d=dt.datetime.strptime(r["basDt"],"%Y%m%d").date().isoformat()
+        out.append(row("kr-stocks",code,d,r["clpr"],"KRW",price="unadjusted_close",
+                       name=r.get("itmsNm"),isin=r.get("isinCd"),market=r.get("mrktCtg") or r.get("mrktCls"),
+                       open=number(r.get("mkp")),high=number(r.get("hipr")),low=number(r.get("lopr")),
+                       volume=number(r.get("trqu"))))
+    return out
+
+def kosis(a, fetch):
+    series = period(a.user_stats_id,r"[A-Za-z0-9_./-]{3,180}","registered KOSIS table ID")
+    if not 1 <= a.count <= 36: raise DataError("Use 1 to 36 recent periods.")
+    data = fetch("https://kosis.kr/openapi/statisticsData.do",
+                 {"method":"getList","format":"json","jsonVD":"Y",
+                  "apiKey":key("KOSIS_API_KEY"),"userStatsId":series,
+                  "prdSe":a.frequency,"newEstPrdCnt":a.count})
+    if not isinstance(data,list):raise DataError("KOSIS rejected the API key or registered table.")
+    return [row("kosis",r.get("TBL_ID") or series,r["PRD_DE"],r["DT"],r.get("UNIT_NM"),
+                item_id=r.get("ITM_ID"),item=r.get("ITM_NM"),
+                category_codes=[r.get(f"C{i}") for i in range(1,9)], frequency=a.frequency)
+            for r in data]
+
+def treasury(a, fetch):
+    days(a.start,a.end,366)
+    root="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/"
+    if a.dataset=="debt":
+        path,datefield="v2/accounting/od/debt_to_penny","record_date"
+    else:
+        path,datefield="v1/accounting/od/auctions_query","auction_date"
+    data=fetch(root+path,{"filter":f"{datefield}:gte:{a.start},{datefield}:lte:{a.end}",
+                          "page[size]":500,"sort":datefield})
+    if len(data["data"]) != int(data["meta"]["total-count"]):
+        raise DataError("US Treasury result is incomplete; shorten the date range.")
+    if a.dataset=="debt":
+        return [row("treasury","us-federal-gross-debt",r[datefield],r["tot_pub_debt_out_amt"],"USD",
+                    debt_held_by_public=number(r["debt_held_public_amt"]),
+                    intragovernmental_holdings=number(r["intragov_hold_amt"])) for r in data["data"]]
+    return [row("treasury",r["cusip"],r[datefield],number(r["offering_amt"]),"USD",
+                measure="offering_amount",term=r.get("security_term"),security_type=r.get("security_type"),
+                maturity_date=r.get("maturity_date"),issue_date=r.get("issue_date"),
+                price_per_100=number(r.get("price_per100"))) for r in data["data"]]
+
+def ecb_yield(a, fetch, raw):
+    days(a.start,a.end,3660)
+    maturity=period(a.maturity.upper(),r"(?:[1-9]|[12][0-9]|30)Y","ECB yield maturity (1Y–30Y)")
+    code=f"B.U2.EUR.4F.G_N_A.SV_C_YM.SR_{maturity}"
+    data=table(raw(f"https://data-api.ecb.europa.eu/service/data/YC/{code}",
+                   {"startPeriod":a.start,"endPeriod":a.end,"format":"csvdata"}))
+    out=[]
+    for r in data:
+        if r["KEY"]!="YC."+code: raise DataError("Unexpected ECB yield series.")
+        out.append(row("ecb-yield",code,r["TIME_PERIOD"],r["OBS_VALUE"],"% p.a.",
+                       curve="EUR AAA government nominal spot, estimated"))
+    return out
+
+def jgb(a, fetch, raw):
+    days(a.start,a.end,36525)
+    term=period(a.maturity.upper(),r"(?:[1-9]|10|15|20|25|30|40)Y","JGB maturity")
+    body=raw("https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv")
+    lines=io.StringIO(body.decode("utf-8-sig"))
+    next(lines)
+    data=csv.DictReader(lines)
+    if term not in (data.fieldnames or []):raise DataError("JGB maturity is not in the file.")
+    rows=[]
+    for r in data:
+        if not (r.get("Date") or "").strip(): continue
+        date=dt.datetime.strptime(r["Date"].strip(),"%Y/%m/%d").date().isoformat()
+        if a.start<=date<=a.end:
+            rows.append(row("jgb",term,date,r[term].strip(),"% p.a.",instrument="Japanese government bond"))
+    return rows
+
+def us_yield(a, fetch, raw):
+    start,end=days(a.start,a.end,95)
+    mapping={"1M":"BC_1MONTH","2M":"BC_2MONTH","3M":"BC_3MONTH","4M":"BC_4MONTH",
+             "6M":"BC_6MONTH","1Y":"BC_1YEAR","2Y":"BC_2YEAR","3Y":"BC_3YEAR","5Y":"BC_5YEAR",
+             "7Y":"BC_7YEAR","10Y":"BC_10YEAR","20Y":"BC_20YEAR","30Y":"BC_30YEAR"}
+    term=a.maturity.upper()
+    if term not in mapping: raise DataError("Unknown US Treasury par yield maturity.")
+    rows=[]
+    cursor=start.replace(day=1)
+    while cursor <= end:
+        payload=raw("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+                    {"data":"daily_treasury_yield_curve","field_tdr_date_value_month":cursor.strftime("%Y%m")})
+        tree=ET.fromstring(payload)
+        if tree.tag.rsplit("}",1)[-1]!="feed":
+            raise DataError("Unexpected US Treasury XML feed.")
+        for props in tree.findall(".//{*}properties"):
+            values={x.tag.rsplit("}",1)[-1]:x.text for x in props}
+            p=values["NEW_DATE"][:10]
+            if a.start<=p<=a.end:
+                rows.append(row("us-yield",term,p,values.get(mapping[term]),"% p.a.",
+                                curve="US Treasury nominal par yield"))
+        cursor=(cursor.replace(day=28)+dt.timedelta(days=4)).replace(day=1)
+    return rows
+
+RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in (bis,ecb,norges,rba,ecb_yield,jgb,us_yield)}
+
+HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart,fred,boj,boc,bcb,bcra,nbp,nbu,imf,jquants,kosis,treasury)}
+HANDLERS.update(RAW_HANDLERS)
+HANDLERS["kr-stocks"]=kr_stocks
 FIELDS = ("source","series","period","value","unit","metadata")
-def main(argv=None, *, fetch=get_json, out=None, err=None):
+def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--format",choices=("json","csv"),default="json")
@@ -183,16 +516,37 @@ def main(argv=None, *, fetch=get_json, out=None, err=None):
     sub.add_parser("catalog")
     for provider in HANDLERS:
         p = sub.add_parser(provider)
-        if provider in ("worldbank","bls"):
+        if provider in ("worldbank","bls","imf"):
             p.add_argument("series")
             p.add_argument("start",type=int)
             p.add_argument("end",type=int)
-            if provider == "worldbank":
+            if provider in ("worldbank","imf"):
                 p.add_argument("--country",default="KOR")
         elif provider == "binance":
             p.add_argument("symbol")
+        elif provider == "kosis":
+            p.add_argument("user_stats_id")
+            p.add_argument("frequency",choices=("Y","Q","M"))
+            p.add_argument("count",type=int)
         else:
-            if provider == "ecos":
+            if provider == "treasury":
+                p.add_argument("dataset",choices=("debt","auctions"))
+            elif provider in ("ecb-yield","jgb","us-yield"):
+                p.add_argument("maturity")
+            elif provider == "bis":
+                p.add_argument("area", help="ISO2, euro area XM, or ALL")
+                p.add_argument("frequency",choices=("M","D"))
+            elif provider == "boj":
+                p.add_argument("db")
+                p.add_argument("series")
+            elif provider in ("boc","bcb","bcra","fred"):
+                p.add_argument("series")
+                if provider == "fred": p.add_argument("--vintage")
+            elif provider in ("ecb","nbp","nbu","norges"):
+                p.add_argument("currency")
+            elif provider in ("jquants","kr-stocks"):
+                p.add_argument("symbol")
+            elif provider == "ecos":
                 p.add_argument("table")
                 p.add_argument("cycle",choices=("D","M","Q","A"))
                 p.add_argument("items")
@@ -203,9 +557,19 @@ def main(argv=None, *, fetch=get_json, out=None, err=None):
     a = parser.parse_args(argv)
     try:
         if a.provider == "catalog":
-            print((ROOT / "sources.json").read_text(encoding="utf-8"),file=out,end="")
+            payload=(ROOT / "sources.json").read_text(encoding="utf-8")
+            if a.format=="csv":
+                items=json.loads(payload)["sources"]
+                cols=("id","area","category","mode","access","auth","docs","origin","note")
+                writer=csv.DictWriter(out,cols,lineterminator="\n",extrasaction="ignore")
+                writer.writeheader()
+                writer.writerows(items)
+            else:
+                print(payload,file=out,end="")
             return 0
-        rows = sorted(HANDLERS[a.provider](a,fetch),key=lambda r:r["period"])
+        fn=HANDLERS[a.provider]
+        rows = sorted(fn(a,fetch,raw) if a.provider in RAW_HANDLERS else fn(a,fetch),
+                      key=lambda r:(r["period"],r["series"]))
         if a.format == "json":
             print(json.dumps(rows,ensure_ascii=True,indent=2),file=out)
         else:
@@ -222,7 +586,7 @@ def main(argv=None, *, fetch=get_json, out=None, err=None):
         return 0
     except DataError as exc:
         print(f"{a.provider}: {exc}",file=err)
-    except (KeyError, TypeError, ValueError, AttributeError, OverflowError):
+    except (KeyError, TypeError, ValueError, AttributeError, OverflowError, csv.Error, zipfile.BadZipFile, InvalidOperation, IndexError, ET.ParseError):
         print(f"{a.provider}: Invalid input or unexpected provider response.",file=err)
     return 1
 

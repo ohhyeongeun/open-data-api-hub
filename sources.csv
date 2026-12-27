@@ -1,0 +1,89 @@
+id,area,category,mode,access,auth,docs,origin,note
+bls,US,macro,client,no-key-api,,https://www.bls.gov/developers/api_signature_v2.htm,nope2027/holiday-calendar,
+nyfed,US,rates,client,no-key-api,,https://markets.newyorkfed.org/static/docs/markets-api.html,nope2027/holiday-calendar,
+binance,international,derivatives,client,no-key-api,,https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/24hr-Ticker-Price-Change-Statistics,nope2027/holiday-calendar,
+ecos,KR,macro,client,key-api,ECOS_API_KEY,https://ecos.bok.or.kr/api/,ohhyeongeun/ecos-fiscal-research,
+dart,KR,filings,client,key-api,DART_API_KEY,https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001,,
+worldbank,international,general,client,no-key-api,,https://datahelpdesk.worldbank.org/knowledgebase/articles/889392,,
+korea-law,KR,law,reference,see-provider,,https://open.law.go.kr/,nasdaq100-lab/nasdaq100-lab.github.io/scripts/watch-law.mjs,The referenced project watches public law pages; this hub does not scrape them.
+krx-data-go-kr,KR,equities,reference,see-provider,,https://www.data.go.kr/data/15094808/openapi.do,nope2027/holiday-calendar,Official access and dataset conditions apply; no unofficial KRX endpoint is used.
+oecd,international,macro,reference,see-provider,,https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html,nope2027/holiday-calendar,
+hyperliquid,international,derivatives,reference,see-provider,,https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint,nope2027/holiday-calendar,
+lighter,international,derivatives,reference,see-provider,,https://apidocs.lighter.xyz/,nope2027/holiday-calendar,
+bitget,international,derivatives,reference,see-provider,,https://www.bitget.com/api-doc/contract/market/Get-Ticker,nope2027/holiday-calendar,
+gate,international,derivatives,reference,see-provider,,https://www.gate.com/docs/developers/apiv4/en/,nope2027/holiday-calendar,
+coinbase-fx,international,fx,reference,see-provider,,https://docs.cdp.coinbase.com/coinbase-business/track-apis/exchange-rates,nope2027/holiday-calendar,
+exchange-rate-api,international,fx,reference,see-provider,,https://www.exchangerate-api.com/docs/free,nope2027/holiday-calendar,
+bis,international,policy-rates,client,official-download,,https://data.bis.org/topics/CBPOL,,Official bulk CSV ZIP; daily or month-end. See BIS permitted-use terms.
+imf,international,macro,client,no-key-api,,https://www.imf.org/external/datamapper/api/help,,"DataMapper v2 only; includes forecasts and revisions, not a point-in-time archive."
+fred,US,macro,client,key-api,FRED_API_KEY,https://fred.stlouisfed.org/docs/api/fred/series_observations.html,,Observation data; optional ALFRED vintage. Series rights vary.
+ecb,EA,fx,client,no-key-api,,https://data.ecb.europa.eu/help/api/overview,,"ECB daily reference FX, quote-currency units per EUR."
+boj,JP,macro,client,no-key-api,,https://www.stat-search.boj.or.jp/info/api_manual_en.pdf,,"BOJ time series, JSON; use the supplied database and series code. Check commercial reuse terms."
+boc,CA,rates-fx,client,no-key-api,,https://www.bankofcanada.ca/valet/docs,,Valet observations for policy and market rates and FX.
+bcb,BR,macro,client,no-key-api,,https://dadosabertos.bcb.gov.br/,,"SGS series, including Selic target (432)."
+bcra,AR,macro,client,no-key-api,,https://www.bcra.gob.ar/apis-banco-central/,,Monetary and financial variables v4.
+nbp,PL,fx,client,no-key-api,,https://api.nbp.pl/en.html,,"Table A mean rates, PLN per currency."
+nbu,UA,fx,client,no-key-api,,https://bank.gov.ua/en/open-data/api-dev,,Official rates normalized to one foreign unit.
+norges,NO,fx,client,no-key-api,,https://www.norges-bank.no/en/topics/Statistics/open-data/,,NOK per one foreign currency unit; normalize the quotation multiplier.
+rba,AU,policy-rates,client,official-download,,https://www.rba.gov.au/statistics/tables/,,"F1 cash rate target, official download."
+jquants,JP,equities,client,key-api,JQUANTS_API_KEY,https://jpx-jquants.com/en/spec/quickstart,,"Personal local use. No public proxy, data bundle, or redistribution. Free tier is 12 weeks delayed."
+kr-stocks,KR,equities,client,key-api,DATA_GO_KR_API_KEY,https://www.data.go.kr/data/15094808/openapi.do,,"FSC/KRX V3 end-of-day unadjusted data, next business day update; third-party rights apply."
+kosis,KR,general,client,key-api,KOSIS_API_KEY,https://kosis.kr/openapi/devGuide/devGuide_0201List.do,,Recent observations for a registered table selection; preserve classification codes.
+bis-assets,international,central-bank-assets,reference,see-provider,,https://data.bis.org/topics/CBTA,,"Balance sheets, distinct from the policy-rate source."
+bis-banking,international,cross-border-banking,reference,see-provider,,https://data.bis.org/topics/LBS,,"Cross-border positions and amounts by reporting basis, sector and counterparty."
+bis-api,international,macro,reference,see-provider,,https://stats.bis.org/api-doc/v2/,,REST API documentation. WS_CBPOL bulk URL worked; REST returned 503 during implementation.
+imf-sdmx,international,macro,reference,see-provider,,https://data.imf.org/en/Resource-Pages/IMF-API,,SDMX 2.1/3.0 for broader IMF datasets. Not interchangeable with DataMapper.
+worldbank-sdmx,international,development,reference,see-provider,,https://datahelpdesk.worldbank.org/knowledgebase/articles/1886701-sdmx-api-queries,,Alternative structural API; direct Indicators client is already included.
+oecd-sdmx,international,macro,reference,see-provider,,https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html,,"GDP, employment, prices, trade, programme statistics; select series by SDMX dimensions."
+adb-kidb,Asia-Pacific,development,reference,see-provider,,https://kidb.adb.org/api,,"Asian Development Bank indicators by economy; development, debt, social and economic data."
+afdb-mapafrica,Africa,projects,reference,see-provider,,https://mapafrica.afdb.org/en/docs,,"African Development Bank projects, locations, sectors and financing."
+afdb-statistics,Africa,development,reference,see-provider,,https://www.afdb.org/en/knowledge/statistics,,African development statistics and country data.
+idb-data,Latin-America,development,reference,see-provider,,https://data.iadb.org/,,Inter-American Development Bank macro and social datasets; access varies by dataset.
+eib-data,Europe,projects,reference,see-provider,,https://www.eib.org/en/publications-research/eib-open-data,,European Investment Bank open-data catalog and project financing.
+ebrd-data,Europe-Asia-Africa,development,reference,see-provider,,https://www.ebrd.com/transition-report.html,,"Transition indicators and report datasets; reference, not a unified REST API."
+aiib-projects,Asia-Pacific,projects,reference,see-provider,,https://www.aiib.org/en/projects/list/index.html,,"Project lists by member, sector, and status; portal-only, not a verified API."
+isdb-projects,international,projects,reference,see-provider,,https://www.isdb.org/project-procurement/pproc-front,,Islamic Development Bank project and procurement data; portal-only.
+boe,GB,rates-macro,reference,see-provider,,https://www.bankofengland.co.uk/boeapps/database/Help.asp,,Interactive database and supported downloads; link only.
+snb,CH,macro,reference,see-provider,,https://data.snb.ch/en/help_api,,Swiss National Bank data portal API.
+riksbank,SE,rates-fx,reference,see-provider,,https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/retrieving-interest-rates-and-exchange-rates-via-api/,,SWEA rates API.
+cnb,CZ,fx,reference,see-provider,,https://www.cnb.cz/en/faq/Format-of-the-foreign-exchange-market-rates/,,"CNB FX reference rates, unit quantity and format."
+cbr,RU,fx,reference,see-provider,,https://www.cbr.ru/development/SXML/,,Public XML statistics documentation; access and local restrictions may vary.
+hkma,HK,monetary-fx,reference,see-provider,,https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/,,"Hong Kong monetary base, interest rates and exchange rate APIs."
+mas,SG,financial-statistics,reference,see-provider,,https://www.mas.gov.sg/statistics,,Singapore official financial statistics and linked data services.
+bot,TH,macro,reference,see-provider,,https://portal.api.bot.or.th/portal/catalogue-products/statistics-1,,Bank of Thailand statistical API catalog.
+rbi,IN,macro,reference,see-provider,,https://data.rbi.org.in/,,Reserve Bank of India DBIE database portal; no client here.
+bi,ID,macro,reference,see-provider,,https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Default.aspx,,"Bank Indonesia economic and financial statistics, SEKI."
+sarb,ZA,macro,reference,see-provider,,https://custom.resbank.co.za/SarbWebApi/swagger/index.html,,South African Reserve Bank statistical API documentation.
+cbk,KE,fx,reference,see-provider,,https://centralbank.go.ke/statistics/daily-kes-exchange-rates/,,Central Bank of Kenya daily exchange rate releases.
+cbn,NG,macro,reference,see-provider,,https://statistics.cbn.gov.ng/shop,,Central Bank of Nigeria statistical data portal.
+boi,IL,fx,reference,see-provider,,https://www.boi.org.il/media/mtqp3c0p/extracting-representative-exchange-rates-from-the-new-series-database.pdf,,Bank of Israel FX extraction specification.
+banxico,MX,macro,reference,see-provider,,https://www.banxico.org.mx/SieAPIRest/swagger/index.html,,"SIE API, user token."
+bcch,CL,macro,reference,see-provider,,https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/documentacion_en.html,,"Banco Central de Chile BDE API, registration and terms apply."
+krx-api,KR,markets,reference,see-provider,,https://openapi.krx.co.kr/contents/OPP/INFO/service/OPPINFO004.cmd,,Direct KRX APIs separate from the implemented FSC endpoint.
+jquants-pro,JP,markets,reference,see-provider,,https://www.jpx.co.jp/english/markets/other-data-services/j-quants-pro/,,Corporate product; redistribution depends on contract.
+yahoo-finance,international,markets,reference,see-provider,,https://help.yahoo.com/kb/account/account-security-sln2311.html,,Manual authorized CSV only; no scraper or undocumented endpoint.
+google-finance,international,markets,reference,see-provider,,https://support.google.com/docs/answer/3093281,,Sheets formula; historical results unavailable via Sheets API or Apps Script.
+tradingview,international,markets,reference,see-provider,,https://www.tradingview.com/support/solutions/43000474413-i-need-access-to-your-api-in-order-to-get-data-or-indicator-values/,,Widget for display only; no public market-data/indicator API.
+treasury,US,fiscal-debt-auctions,client,no-key-api,,https://fiscaldata.treasury.gov/api-documentation/,,Daily federal debt stock; individual Treasury auction offers and issue metadata.
+us-yield,US,bond-yields,client,no-key-api,,https://home.treasury.gov/treasury-daily-interest-rate-xml-feed,,"Nominal par curve, one month of XML per request."
+ecb-yield,EA,bond-yields,client,no-key-api,,https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html,,"Modelled AAA euro-area government bond spot curve, not a single country's sovereign yield."
+jgb,JP,bond-yields,client,official-download,,https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm,,Japanese Ministry of Finance historical JGB yields by maturity.
+jgb-auctions,JP,issuance,reference,portal-download,,https://www.mof.go.jp/english/policy/jgbs/auction/index.htm,,Japanese Ministry of Finance JGB auction calendar and results.
+kr-open-fiscal,KR,fiscal,reference,key-api,,https://www.openfiscaldata.go.kr/op/ko/ds/UOPKODSA01,,"Budget, settlement and public finance; choose a dataset and request its key."
+kr-govbond,KR,bond-market,reference,mixed,,https://openapi.krx.co.kr/contents/OPP/INFO/service/OPPINFO004.cmd,,KRX bond and government bond datasets; do not assume all traded OTC quotes are included.
+dmo-gilts,GB,fiscal-debt-auctions,reference,portal-download,,https://www.dmo.gov.uk/data/,,"Official gilt issuance, debt office data and rate reports."
+dmo-yields,GB,bond-yields,reference,portal-download,,https://www.dmo.gov.uk/data/gilt-market/aggregated-yields/,,Aggregated gilt yields; methodology differs from US Treasury and ECB curves.
+aft,FR,fiscal-debt-auctions,reference,portal-download,,https://www.aft.gouv.fr/en/debt-key-figures,,French OAT/bills and central government debt indicators.
+bundesbank-yields,DE,bond-yields,reference,no-key-api,,https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-yields-of-current-federal-securities-772220,,"Benchmark Bund yields, Bundesbank statistical series/API."
+aofm,AU,fiscal-debt-auctions,reference,portal-download,,https://www.aofm.gov.au/data-hub,,"Australian government securities, debt issuance and outstanding stock."
+brazil-treasury,BR,fiscal-debt-auctions,reference,mixed,,https://www.tesourotransparente.gov.br/temas/divida-publica-federal/estatisticas-e-relatorios-da-divida-publica-federal/,,"Federal public debt, issuance and debt bulletin; dataset downloads and CKAN links."
+canada-fiscal,CA,fiscal-debt-auctions,reference,portal-download,,https://www.canada.ca/en/department-finance/services/publications/debt-management-report.html,,Federal debt management reports and historical financing totals.
+nasdaq-data-link,US,exchange,reference,licensed-api,,https://www.nasdaq.com/products/data/data-link/api,,Market/historical APIs; free and contract datasets differ. Nasdaq-100 index licensing is separate.
+euronext-web-services,EU,exchange,reference,licensed-api,,https://www.euronext.com/en/data/how-access-market-data/web-services,,REST market and EOD summary products; rights depend on subscription.
+mts-bonds,EU,bond-market,reference,licensed-feed,,https://www.euronext.com/en/products-services/mts-data,,European sovereign bond trading and reference pricing datasets.
+lseg-equities,GB,exchange,reference,licensed-feed,,https://www.lseg.com/en/data-catalogue/equities/pricing/equities-london-stock-exchange-lse,,LSE quote and pricing products; commercial access/entitlements.
+hkex-historical,HK,exchange,reference,licensed-download,,https://www.hkex.com.hk/Global/Exchange/FAQ/Market-Data/Getting-Market-Data/Historical-Data?sc_lang=en,,"Historical securities/derivatives market data products, not a verified free bulk API."
+shanghai-exchange,CN,exchange,reference,licensed-feed,,https://english.sse.com.cn/markets/dataservice/products/,,SSE exchange quote/data feeds; terms and licensing vary.
+asx-data,AU,exchange,reference,licensed-feed,,https://www.asx.com.au/connectivity-and-data/information-services/price-data/how-to-access-asx-price-data,,ASX price data via information services and distributors.
+b3-historical,BR,exchange,reference,official-download,,https://www.b3.com.br/en_us/market-data-and-indices/data-services/market-data/historical-data/equities/historical-quote-data/,,"Historical equities quote files; download, not a verified REST API."
+moex-iss,RU,exchange,reference,mixed,,https://www.moex.com/a2920,,"ISS catalog: historical, current and reference data incl. bond boards; access and service restrictions vary."

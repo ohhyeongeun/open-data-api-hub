@@ -1,11 +1,20 @@
 # Open Data API Hub
 
-[English](README.en.md) · [简体中文](README.zh-CN.md) · [데이터 출처](sources.json)
+[English](README.en.md) · [简体中文](README.zh-CN.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md)
 
-금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다.
+금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 88개 중 25개를 이 도구에서 직접 조회할 수 있습니다.
 
 | 실행 명령 | 데이터 | 인증 |
 |---|---|---|
+| `bis` | 40개 이상 경제권의 중앙은행 정책금리 일별·월말 | 없음, BIS 공식 ZIP |
+| `imf` | IMF DataMapper v2 연간 경제 지표(전망 포함 가능) | 없음 |
+| `fred` | 미국 거시·금융 통계, 선택한 ALFRED 빈티지 | `FRED_API_KEY` |
+| `boj` | 일본은행 단칸·금리·환율 등 | 없음 |
+| `ecb`, `boc`, `bcb`, `bcra`, `nbp`, `nbu`, `norges`, `rba` | ECB·캐나다·브라질·아르헨티나·폴란드·우크라이나·노르웨이·호주 공식 통계 | 없음 |
+| `treasury` | 미국 재무부 국가채무 잔액·국채 입찰 | 없음 |
+| `us-yield`, `ecb-yield`, `jgb` | 미국·유로권·일본 국채 수익률 | 없음 |
+| `kr-stocks`, `jquants` | 국내·일본 주식 일봉 | `DATA_GO_KR_API_KEY`, `JQUANTS_API_KEY` |
+| `kosis` | 이용자가 등록한 국가통계포털 통계표 | `KOSIS_API_KEY` |
 | `worldbank` | 국가별 GDP·인구 등 World Bank 지표 | 없음 |
 | `bls` | 미국 BLS 월별 물가·고용 | 없음, 1회 3개 연도 이내 |
 | `nyfed` | 뉴욕연은 실효 연방기금금리(EFFR) | 없음 |
@@ -14,7 +23,11 @@
 | `dart` | 기업별 공시 제목·접수번호·공시 링크 | `DART_API_KEY` |
 
 ```sh
-python datahub.py catalog
+python datahub.py --format csv catalog > providers.csv
+python datahub.py --format csv bis ALL M 2024-01 2024-12 > policy-rates.csv
+python datahub.py --format csv jgb 10Y 2024-01-01 2024-01-31 > japan-bonds.csv
+python datahub.py treasury auctions 2024-01-02 2024-01-10
+python datahub.py imf NGDP_RPCH 2022 2025 --country KOR
 python datahub.py worldbank NY.GDP.MKTP.CD 2021 2023 --country KOR
 python datahub.py --format csv bls CUUR0000SA0 2023 2024 > us-cpi.csv
 python datahub.py nyfed 2024-01-02 2024-01-10

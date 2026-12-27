@@ -1,21 +1,842 @@
 {
-  "schema_version": 1,
-  "policy": "Review dataset and provider terms before redistribution. Catalog listing does not imply endorsement or permission.",
+  "schema_version": 2,
+  "policy": "Check dataset and provider terms before use or redistribution. Catalog listing is neither a licensing grant nor a guarantee of coverage.",
   "sources": [
-    {"id":"bls","mode":"client","category":"macro","auth":null,"origin":"nope2027/holiday-calendar","docs":"https://www.bls.gov/developers/api_signature_v2.htm"},
-    {"id":"nyfed","mode":"client","category":"rates","auth":null,"origin":"nope2027/holiday-calendar","docs":"https://markets.newyorkfed.org/static/docs/markets-api.html"},
-    {"id":"binance","mode":"client","category":"derivatives","auth":null,"origin":"nope2027/holiday-calendar","docs":"https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/24hr-Ticker-Price-Change-Statistics"},
-    {"id":"ecos","mode":"client","category":"macro","auth":"ECOS_API_KEY","origin":"ohhyeongeun/ecos-fiscal-research","docs":"https://ecos.bok.or.kr/api/"},
-    {"id":"dart","mode":"client","category":"filings","auth":"DART_API_KEY","docs":"https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"},
-    {"id":"worldbank","mode":"client","category":"general","auth":null,"docs":"https://datahelpdesk.worldbank.org/knowledgebase/articles/889392"},
-    {"id":"korea-law","mode":"reference","category":"law","origin":"nasdaq100-lab/nasdaq100-lab.github.io/scripts/watch-law.mjs","docs":"https://open.law.go.kr/","note":"The referenced project watches public law pages; this hub does not scrape them."},
-    {"id":"krx-data-go-kr","mode":"reference","category":"equities","origin":"nope2027/holiday-calendar","docs":"https://www.data.go.kr/data/15094808/openapi.do","note":"Official access and dataset conditions apply; no unofficial KRX endpoint is used."},
-    {"id":"oecd","mode":"reference","category":"macro","origin":"nope2027/holiday-calendar","docs":"https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html"},
-    {"id":"hyperliquid","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint"},
-    {"id":"lighter","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://apidocs.lighter.xyz/"},
-    {"id":"bitget","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://www.bitget.com/api-doc/contract/market/Get-Ticker"},
-    {"id":"gate","mode":"reference","category":"derivatives","origin":"nope2027/holiday-calendar","docs":"https://www.gate.com/docs/developers/apiv4/en/"},
-    {"id":"coinbase-fx","mode":"reference","category":"fx","origin":"nope2027/holiday-calendar","docs":"https://docs.cdp.coinbase.com/coinbase-business/track-apis/exchange-rates"},
-    {"id":"exchange-rate-api","mode":"reference","category":"fx","origin":"nope2027/holiday-calendar","docs":"https://www.exchangerate-api.com/docs/free"}
+    {
+      "id": "bls",
+      "mode": "client",
+      "category": "macro",
+      "auth": null,
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://www.bls.gov/developers/api_signature_v2.htm",
+      "area": "US",
+      "access": "no-key-api"
+    },
+    {
+      "id": "nyfed",
+      "mode": "client",
+      "category": "rates",
+      "auth": null,
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://markets.newyorkfed.org/static/docs/markets-api.html",
+      "area": "US",
+      "access": "no-key-api"
+    },
+    {
+      "id": "binance",
+      "mode": "client",
+      "category": "derivatives",
+      "auth": null,
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/24hr-Ticker-Price-Change-Statistics",
+      "area": "international",
+      "access": "no-key-api"
+    },
+    {
+      "id": "ecos",
+      "mode": "client",
+      "category": "macro",
+      "auth": "ECOS_API_KEY",
+      "origin": "ohhyeongeun/ecos-fiscal-research",
+      "docs": "https://ecos.bok.or.kr/api/",
+      "area": "KR",
+      "access": "key-api"
+    },
+    {
+      "id": "dart",
+      "mode": "client",
+      "category": "filings",
+      "auth": "DART_API_KEY",
+      "docs": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001",
+      "area": "KR",
+      "access": "key-api"
+    },
+    {
+      "id": "worldbank",
+      "mode": "client",
+      "category": "general",
+      "auth": null,
+      "docs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
+      "area": "international",
+      "access": "no-key-api"
+    },
+    {
+      "id": "korea-law",
+      "mode": "reference",
+      "category": "law",
+      "origin": "nasdaq100-lab/nasdaq100-lab.github.io/scripts/watch-law.mjs",
+      "docs": "https://open.law.go.kr/",
+      "note": "The referenced project watches public law pages; this hub does not scrape them.",
+      "area": "KR",
+      "access": "see-provider"
+    },
+    {
+      "id": "krx-data-go-kr",
+      "mode": "reference",
+      "category": "equities",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://www.data.go.kr/data/15094808/openapi.do",
+      "note": "Official access and dataset conditions apply; no unofficial KRX endpoint is used.",
+      "area": "KR",
+      "access": "see-provider"
+    },
+    {
+      "id": "oecd",
+      "mode": "reference",
+      "category": "macro",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "hyperliquid",
+      "mode": "reference",
+      "category": "derivatives",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "lighter",
+      "mode": "reference",
+      "category": "derivatives",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://apidocs.lighter.xyz/",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "bitget",
+      "mode": "reference",
+      "category": "derivatives",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://www.bitget.com/api-doc/contract/market/Get-Ticker",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "gate",
+      "mode": "reference",
+      "category": "derivatives",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://www.gate.com/docs/developers/apiv4/en/",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "coinbase-fx",
+      "mode": "reference",
+      "category": "fx",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://docs.cdp.coinbase.com/coinbase-business/track-apis/exchange-rates",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "exchange-rate-api",
+      "mode": "reference",
+      "category": "fx",
+      "origin": "nope2027/holiday-calendar",
+      "docs": "https://www.exchangerate-api.com/docs/free",
+      "area": "international",
+      "access": "see-provider"
+    },
+    {
+      "id": "bis",
+      "mode": "client",
+      "area": "international",
+      "category": "policy-rates",
+      "auth": null,
+      "docs": "https://data.bis.org/topics/CBPOL",
+      "note": "Official bulk CSV ZIP; daily or month-end. See BIS permitted-use terms.",
+      "access": "official-download"
+    },
+    {
+      "id": "imf",
+      "mode": "client",
+      "area": "international",
+      "category": "macro",
+      "auth": null,
+      "docs": "https://www.imf.org/external/datamapper/api/help",
+      "note": "DataMapper v2 only; includes forecasts and revisions, not a point-in-time archive.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "fred",
+      "mode": "client",
+      "area": "US",
+      "category": "macro",
+      "auth": "FRED_API_KEY",
+      "docs": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
+      "note": "Observation data; optional ALFRED vintage. Series rights vary.",
+      "access": "key-api"
+    },
+    {
+      "id": "ecb",
+      "mode": "client",
+      "area": "EA",
+      "category": "fx",
+      "auth": null,
+      "docs": "https://data.ecb.europa.eu/help/api/overview",
+      "note": "ECB daily reference FX, quote-currency units per EUR.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "boj",
+      "mode": "client",
+      "area": "JP",
+      "category": "macro",
+      "auth": null,
+      "docs": "https://www.stat-search.boj.or.jp/info/api_manual_en.pdf",
+      "note": "BOJ time series, JSON; use the supplied database and series code. Check commercial reuse terms.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "boc",
+      "mode": "client",
+      "area": "CA",
+      "category": "rates-fx",
+      "auth": null,
+      "docs": "https://www.bankofcanada.ca/valet/docs",
+      "note": "Valet observations for policy and market rates and FX.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "bcb",
+      "mode": "client",
+      "area": "BR",
+      "category": "macro",
+      "auth": null,
+      "docs": "https://dadosabertos.bcb.gov.br/",
+      "note": "SGS series, including Selic target (432).",
+      "access": "no-key-api"
+    },
+    {
+      "id": "bcra",
+      "mode": "client",
+      "area": "AR",
+      "category": "macro",
+      "auth": null,
+      "docs": "https://www.bcra.gob.ar/apis-banco-central/",
+      "note": "Monetary and financial variables v4.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "nbp",
+      "mode": "client",
+      "area": "PL",
+      "category": "fx",
+      "auth": null,
+      "docs": "https://api.nbp.pl/en.html",
+      "note": "Table A mean rates, PLN per currency.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "nbu",
+      "mode": "client",
+      "area": "UA",
+      "category": "fx",
+      "auth": null,
+      "docs": "https://bank.gov.ua/en/open-data/api-dev",
+      "note": "Official rates normalized to one foreign unit.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "norges",
+      "mode": "client",
+      "area": "NO",
+      "category": "fx",
+      "auth": null,
+      "docs": "https://www.norges-bank.no/en/topics/Statistics/open-data/",
+      "note": "NOK per one foreign currency unit; normalize the quotation multiplier.",
+      "access": "no-key-api"
+    },
+    {
+      "id": "rba",
+      "mode": "client",
+      "area": "AU",
+      "category": "policy-rates",
+      "auth": null,
+      "docs": "https://www.rba.gov.au/statistics/tables/",
+      "note": "F1 cash rate target, official download.",
+      "access": "official-download"
+    },
+    {
+      "id": "jquants",
+      "mode": "client",
+      "area": "JP",
+      "category": "equities",
+      "auth": "JQUANTS_API_KEY",
+      "docs": "https://jpx-jquants.com/en/spec/quickstart",
+      "note": "Personal local use. No public proxy, data bundle, or redistribution. Free tier is 12 weeks delayed.",
+      "access": "key-api"
+    },
+    {
+      "id": "kr-stocks",
+      "mode": "client",
+      "area": "KR",
+      "category": "equities",
+      "auth": "DATA_GO_KR_API_KEY",
+      "docs": "https://www.data.go.kr/data/15094808/openapi.do",
+      "note": "FSC/KRX V3 end-of-day unadjusted data, next business day update; third-party rights apply.",
+      "access": "key-api"
+    },
+    {
+      "id": "kosis",
+      "mode": "client",
+      "area": "KR",
+      "category": "general",
+      "auth": "KOSIS_API_KEY",
+      "docs": "https://kosis.kr/openapi/devGuide/devGuide_0201List.do",
+      "note": "Recent observations for a registered table selection; preserve classification codes.",
+      "access": "key-api"
+    },
+    {
+      "id": "bis-assets",
+      "mode": "reference",
+      "area": "international",
+      "category": "central-bank-assets",
+      "docs": "https://data.bis.org/topics/CBTA",
+      "note": "Balance sheets, distinct from the policy-rate source.",
+      "access": "see-provider"
+    },
+    {
+      "id": "bis-banking",
+      "mode": "reference",
+      "area": "international",
+      "category": "cross-border-banking",
+      "docs": "https://data.bis.org/topics/LBS",
+      "note": "Cross-border positions and amounts by reporting basis, sector and counterparty.",
+      "access": "see-provider"
+    },
+    {
+      "id": "bis-api",
+      "mode": "reference",
+      "area": "international",
+      "category": "macro",
+      "docs": "https://stats.bis.org/api-doc/v2/",
+      "note": "REST API documentation. WS_CBPOL bulk URL worked; REST returned 503 during implementation.",
+      "access": "see-provider"
+    },
+    {
+      "id": "imf-sdmx",
+      "mode": "reference",
+      "area": "international",
+      "category": "macro",
+      "docs": "https://data.imf.org/en/Resource-Pages/IMF-API",
+      "note": "SDMX 2.1/3.0 for broader IMF datasets. Not interchangeable with DataMapper.",
+      "access": "see-provider"
+    },
+    {
+      "id": "worldbank-sdmx",
+      "mode": "reference",
+      "area": "international",
+      "category": "development",
+      "docs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/1886701-sdmx-api-queries",
+      "note": "Alternative structural API; direct Indicators client is already included.",
+      "access": "see-provider"
+    },
+    {
+      "id": "oecd-sdmx",
+      "mode": "reference",
+      "area": "international",
+      "category": "macro",
+      "docs": "https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html",
+      "note": "GDP, employment, prices, trade, programme statistics; select series by SDMX dimensions.",
+      "access": "see-provider"
+    },
+    {
+      "id": "adb-kidb",
+      "mode": "reference",
+      "area": "Asia-Pacific",
+      "category": "development",
+      "docs": "https://kidb.adb.org/api",
+      "note": "Asian Development Bank indicators by economy; development, debt, social and economic data.",
+      "access": "see-provider"
+    },
+    {
+      "id": "afdb-mapafrica",
+      "mode": "reference",
+      "area": "Africa",
+      "category": "projects",
+      "docs": "https://mapafrica.afdb.org/en/docs",
+      "note": "African Development Bank projects, locations, sectors and financing.",
+      "access": "see-provider"
+    },
+    {
+      "id": "afdb-statistics",
+      "mode": "reference",
+      "area": "Africa",
+      "category": "development",
+      "docs": "https://www.afdb.org/en/knowledge/statistics",
+      "note": "African development statistics and country data.",
+      "access": "see-provider"
+    },
+    {
+      "id": "idb-data",
+      "mode": "reference",
+      "area": "Latin-America",
+      "category": "development",
+      "docs": "https://data.iadb.org/",
+      "note": "Inter-American Development Bank macro and social datasets; access varies by dataset.",
+      "access": "see-provider"
+    },
+    {
+      "id": "eib-data",
+      "mode": "reference",
+      "area": "Europe",
+      "category": "projects",
+      "docs": "https://www.eib.org/en/publications-research/eib-open-data",
+      "note": "European Investment Bank open-data catalog and project financing.",
+      "access": "see-provider"
+    },
+    {
+      "id": "ebrd-data",
+      "mode": "reference",
+      "area": "Europe-Asia-Africa",
+      "category": "development",
+      "docs": "https://www.ebrd.com/transition-report.html",
+      "note": "Transition indicators and report datasets; reference, not a unified REST API.",
+      "access": "see-provider"
+    },
+    {
+      "id": "aiib-projects",
+      "mode": "reference",
+      "area": "Asia-Pacific",
+      "category": "projects",
+      "docs": "https://www.aiib.org/en/projects/list/index.html",
+      "note": "Project lists by member, sector, and status; portal-only, not a verified API.",
+      "access": "see-provider"
+    },
+    {
+      "id": "isdb-projects",
+      "mode": "reference",
+      "area": "international",
+      "category": "projects",
+      "docs": "https://www.isdb.org/project-procurement/pproc-front",
+      "note": "Islamic Development Bank project and procurement data; portal-only.",
+      "access": "see-provider"
+    },
+    {
+      "id": "boe",
+      "mode": "reference",
+      "area": "GB",
+      "category": "rates-macro",
+      "docs": "https://www.bankofengland.co.uk/boeapps/database/Help.asp",
+      "note": "Interactive database and supported downloads; link only.",
+      "access": "see-provider"
+    },
+    {
+      "id": "snb",
+      "mode": "reference",
+      "area": "CH",
+      "category": "macro",
+      "docs": "https://data.snb.ch/en/help_api",
+      "note": "Swiss National Bank data portal API.",
+      "access": "see-provider"
+    },
+    {
+      "id": "riksbank",
+      "mode": "reference",
+      "area": "SE",
+      "category": "rates-fx",
+      "docs": "https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/retrieving-interest-rates-and-exchange-rates-via-api/",
+      "note": "SWEA rates API.",
+      "access": "see-provider"
+    },
+    {
+      "id": "cnb",
+      "mode": "reference",
+      "area": "CZ",
+      "category": "fx",
+      "docs": "https://www.cnb.cz/en/faq/Format-of-the-foreign-exchange-market-rates/",
+      "note": "CNB FX reference rates, unit quantity and format.",
+      "access": "see-provider"
+    },
+    {
+      "id": "cbr",
+      "mode": "reference",
+      "area": "RU",
+      "category": "fx",
+      "docs": "https://www.cbr.ru/development/SXML/",
+      "note": "Public XML statistics documentation; access and local restrictions may vary.",
+      "access": "see-provider"
+    },
+    {
+      "id": "hkma",
+      "mode": "reference",
+      "area": "HK",
+      "category": "monetary-fx",
+      "docs": "https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/",
+      "note": "Hong Kong monetary base, interest rates and exchange rate APIs.",
+      "access": "see-provider"
+    },
+    {
+      "id": "mas",
+      "mode": "reference",
+      "area": "SG",
+      "category": "financial-statistics",
+      "docs": "https://www.mas.gov.sg/statistics",
+      "note": "Singapore official financial statistics and linked data services.",
+      "access": "see-provider"
+    },
+    {
+      "id": "bot",
+      "mode": "reference",
+      "area": "TH",
+      "category": "macro",
+      "docs": "https://portal.api.bot.or.th/portal/catalogue-products/statistics-1",
+      "note": "Bank of Thailand statistical API catalog.",
+      "access": "see-provider"
+    },
+    {
+      "id": "rbi",
+      "mode": "reference",
+      "area": "IN",
+      "category": "macro",
+      "docs": "https://data.rbi.org.in/",
+      "note": "Reserve Bank of India DBIE database portal; no client here.",
+      "access": "see-provider"
+    },
+    {
+      "id": "bi",
+      "mode": "reference",
+      "area": "ID",
+      "category": "macro",
+      "docs": "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Default.aspx",
+      "note": "Bank Indonesia economic and financial statistics, SEKI.",
+      "access": "see-provider"
+    },
+    {
+      "id": "sarb",
+      "mode": "reference",
+      "area": "ZA",
+      "category": "macro",
+      "docs": "https://custom.resbank.co.za/SarbWebApi/swagger/index.html",
+      "note": "South African Reserve Bank statistical API documentation.",
+      "access": "see-provider"
+    },
+    {
+      "id": "cbk",
+      "mode": "reference",
+      "area": "KE",
+      "category": "fx",
+      "docs": "https://centralbank.go.ke/statistics/daily-kes-exchange-rates/",
+      "note": "Central Bank of Kenya daily exchange rate releases.",
+      "access": "see-provider"
+    },
+    {
+      "id": "cbn",
+      "mode": "reference",
+      "area": "NG",
+      "category": "macro",
+      "docs": "https://statistics.cbn.gov.ng/shop",
+      "note": "Central Bank of Nigeria statistical data portal.",
+      "access": "see-provider"
+    },
+    {
+      "id": "boi",
+      "mode": "reference",
+      "area": "IL",
+      "category": "fx",
+      "docs": "https://www.boi.org.il/media/mtqp3c0p/extracting-representative-exchange-rates-from-the-new-series-database.pdf",
+      "note": "Bank of Israel FX extraction specification.",
+      "access": "see-provider"
+    },
+    {
+      "id": "banxico",
+      "mode": "reference",
+      "area": "MX",
+      "category": "macro",
+      "docs": "https://www.banxico.org.mx/SieAPIRest/swagger/index.html",
+      "note": "SIE API, user token.",
+      "access": "see-provider"
+    },
+    {
+      "id": "bcch",
+      "mode": "reference",
+      "area": "CL",
+      "category": "macro",
+      "docs": "https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/documentacion_en.html",
+      "note": "Banco Central de Chile BDE API, registration and terms apply.",
+      "access": "see-provider"
+    },
+    {
+      "id": "krx-api",
+      "mode": "reference",
+      "area": "KR",
+      "category": "markets",
+      "docs": "https://openapi.krx.co.kr/contents/OPP/INFO/service/OPPINFO004.cmd",
+      "note": "Direct KRX APIs separate from the implemented FSC endpoint.",
+      "access": "see-provider"
+    },
+    {
+      "id": "jquants-pro",
+      "mode": "reference",
+      "area": "JP",
+      "category": "markets",
+      "docs": "https://www.jpx.co.jp/english/markets/other-data-services/j-quants-pro/",
+      "note": "Corporate product; redistribution depends on contract.",
+      "access": "see-provider"
+    },
+    {
+      "id": "yahoo-finance",
+      "mode": "reference",
+      "area": "international",
+      "category": "markets",
+      "docs": "https://help.yahoo.com/kb/account/account-security-sln2311.html",
+      "note": "Manual authorized CSV only; no scraper or undocumented endpoint.",
+      "access": "see-provider"
+    },
+    {
+      "id": "google-finance",
+      "mode": "reference",
+      "area": "international",
+      "category": "markets",
+      "docs": "https://support.google.com/docs/answer/3093281",
+      "note": "Sheets formula; historical results unavailable via Sheets API or Apps Script.",
+      "access": "see-provider"
+    },
+    {
+      "id": "tradingview",
+      "mode": "reference",
+      "area": "international",
+      "category": "markets",
+      "docs": "https://www.tradingview.com/support/solutions/43000474413-i-need-access-to-your-api-in-order-to-get-data-or-indicator-values/",
+      "note": "Widget for display only; no public market-data/indicator API.",
+      "access": "see-provider"
+    },
+    {
+      "id": "treasury",
+      "area": "US",
+      "category": "fiscal-debt-auctions",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "docs": "https://fiscaldata.treasury.gov/api-documentation/",
+      "note": "Daily federal debt stock; individual Treasury auction offers and issue metadata."
+    },
+    {
+      "id": "us-yield",
+      "area": "US",
+      "category": "bond-yields",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "docs": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
+      "note": "Nominal par curve, one month of XML per request."
+    },
+    {
+      "id": "ecb-yield",
+      "area": "EA",
+      "category": "bond-yields",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "docs": "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html",
+      "note": "Modelled AAA euro-area government bond spot curve, not a single country's sovereign yield."
+    },
+    {
+      "id": "jgb",
+      "area": "JP",
+      "category": "bond-yields",
+      "mode": "client",
+      "access": "official-download",
+      "auth": null,
+      "docs": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
+      "note": "Japanese Ministry of Finance historical JGB yields by maturity."
+    },
+    {
+      "id": "jgb-auctions",
+      "area": "JP",
+      "category": "issuance",
+      "mode": "reference",
+      "access": "portal-download",
+      "auth": null,
+      "docs": "https://www.mof.go.jp/english/policy/jgbs/auction/index.htm",
+      "note": "Japanese Ministry of Finance JGB auction calendar and results."
+    },
+    {
+      "id": "kr-open-fiscal",
+      "area": "KR",
+      "category": "fiscal",
+      "mode": "reference",
+      "access": "key-api",
+      "auth": null,
+      "docs": "https://www.openfiscaldata.go.kr/op/ko/ds/UOPKODSA01",
+      "note": "Budget, settlement and public finance; choose a dataset and request its key."
+    },
+    {
+      "id": "kr-govbond",
+      "area": "KR",
+      "category": "bond-market",
+      "mode": "reference",
+      "access": "mixed",
+      "auth": null,
+      "docs": "https://openapi.krx.co.kr/contents/OPP/INFO/service/OPPINFO004.cmd",
+      "note": "KRX bond and government bond datasets; do not assume all traded OTC quotes are included."
+    },
+    {
+      "id": "dmo-gilts",
+      "area": "GB",
+      "category": "fiscal-debt-auctions",
+      "mode": "reference",
+      "access": "portal-download",
+      "auth": null,
+      "docs": "https://www.dmo.gov.uk/data/",
+      "note": "Official gilt issuance, debt office data and rate reports."
+    },
+    {
+      "id": "dmo-yields",
+      "area": "GB",
+      "category": "bond-yields",
+      "mode": "reference",
+      "access": "portal-download",
+      "auth": null,
+      "docs": "https://www.dmo.gov.uk/data/gilt-market/aggregated-yields/",
+      "note": "Aggregated gilt yields; methodology differs from US Treasury and ECB curves."
+    },
+    {
+      "id": "aft",
+      "area": "FR",
+      "category": "fiscal-debt-auctions",
+      "mode": "reference",
+      "access": "portal-download",
+      "auth": null,
+      "docs": "https://www.aft.gouv.fr/en/debt-key-figures",
+      "note": "French OAT/bills and central government debt indicators."
+    },
+    {
+      "id": "bundesbank-yields",
+      "area": "DE",
+      "category": "bond-yields",
+      "mode": "reference",
+      "access": "no-key-api",
+      "auth": null,
+      "docs": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-yields-of-current-federal-securities-772220",
+      "note": "Benchmark Bund yields, Bundesbank statistical series/API."
+    },
+    {
+      "id": "aofm",
+      "area": "AU",
+      "category": "fiscal-debt-auctions",
+      "mode": "reference",
+      "access": "portal-download",
+      "auth": null,
+      "docs": "https://www.aofm.gov.au/data-hub",
+      "note": "Australian government securities, debt issuance and outstanding stock."
+    },
+    {
+      "id": "brazil-treasury",
+      "area": "BR",
+      "category": "fiscal-debt-auctions",
+      "mode": "reference",
+      "access": "mixed",
+      "auth": null,
+      "docs": "https://www.tesourotransparente.gov.br/temas/divida-publica-federal/estatisticas-e-relatorios-da-divida-publica-federal/",
+      "note": "Federal public debt, issuance and debt bulletin; dataset downloads and CKAN links."
+    },
+    {
+      "id": "canada-fiscal",
+      "area": "CA",
+      "category": "fiscal-debt-auctions",
+      "mode": "reference",
+      "access": "portal-download",
+      "auth": null,
+      "docs": "https://www.canada.ca/en/department-finance/services/publications/debt-management-report.html",
+      "note": "Federal debt management reports and historical financing totals."
+    },
+    {
+      "id": "nasdaq-data-link",
+      "area": "US",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "licensed-api",
+      "auth": null,
+      "docs": "https://www.nasdaq.com/products/data/data-link/api",
+      "note": "Market/historical APIs; free and contract datasets differ. Nasdaq-100 index licensing is separate."
+    },
+    {
+      "id": "euronext-web-services",
+      "area": "EU",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "licensed-api",
+      "auth": null,
+      "docs": "https://www.euronext.com/en/data/how-access-market-data/web-services",
+      "note": "REST market and EOD summary products; rights depend on subscription."
+    },
+    {
+      "id": "mts-bonds",
+      "area": "EU",
+      "category": "bond-market",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://www.euronext.com/en/products-services/mts-data",
+      "note": "European sovereign bond trading and reference pricing datasets."
+    },
+    {
+      "id": "lseg-equities",
+      "area": "GB",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://www.lseg.com/en/data-catalogue/equities/pricing/equities-london-stock-exchange-lse",
+      "note": "LSE quote and pricing products; commercial access/entitlements."
+    },
+    {
+      "id": "hkex-historical",
+      "area": "HK",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "licensed-download",
+      "auth": null,
+      "docs": "https://www.hkex.com.hk/Global/Exchange/FAQ/Market-Data/Getting-Market-Data/Historical-Data?sc_lang=en",
+      "note": "Historical securities/derivatives market data products, not a verified free bulk API."
+    },
+    {
+      "id": "shanghai-exchange",
+      "area": "CN",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://english.sse.com.cn/markets/dataservice/products/",
+      "note": "SSE exchange quote/data feeds; terms and licensing vary."
+    },
+    {
+      "id": "asx-data",
+      "area": "AU",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://www.asx.com.au/connectivity-and-data/information-services/price-data/how-to-access-asx-price-data",
+      "note": "ASX price data via information services and distributors."
+    },
+    {
+      "id": "b3-historical",
+      "area": "BR",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "official-download",
+      "auth": null,
+      "docs": "https://www.b3.com.br/en_us/market-data-and-indices/data-services/market-data/historical-data/equities/historical-quote-data/",
+      "note": "Historical equities quote files; download, not a verified REST API."
+    },
+    {
+      "id": "moex-iss",
+      "area": "RU",
+      "category": "exchange",
+      "mode": "reference",
+      "access": "mixed",
+      "auth": null,
+      "docs": "https://www.moex.com/a2920",
+      "note": "ISS catalog: historical, current and reference data incl. bond boards; access and service restrictions vary."
+    }
   ]
 }

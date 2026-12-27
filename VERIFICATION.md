@@ -4,3 +4,11 @@
 - Live examples checked: World Bank (3 rows), BLS (24), NY Fed (7), Binance (1). Results are not included in this repository. Counts reflect the example requests at the time of testing, not provider guarantees.
 - ECOS and OpenDART: tested against synthetic API responses. No private credential was used and live authenticated access is unverified.
 - Published source code contains no API keys or fetched market datasets.
+
+## Global expansion
+
+- 33 offline tests passed (original 12 + 21 expansion tests). Tests cover policy-rate bulk ZIP filtering, date ranges, real-time vintages, FX quote direction, 100-unit normalization, provider result paging, missing yields, and catalog CSV/JSON parity.
+- 15 newly enabled source clients successfully queried live: BIS, IMF, BOJ, ECB FX, BoC, BCB, BCRA, NBP, NBU, Norges Bank, RBA, US Treasury Fiscal Data (both debt and auctions), US Treasury par yields, ECB AAA yields, and Japan MOF JGB yields.
+- BIS historical sample: 78 monthly rows across 39 series for Jan–Feb 2024. That sample does not represent the maximum available coverage. BIS REST returned 503 during testing, but the official CSV ZIP returned 200 and parsed successfully.
+- New key-authenticated clients (FRED, J-Quants, FSC/KRX and KOSIS) were tested with synthetic response shapes; no user tokens were obtained or used. No provider dataset or live credentials are published.
+- Official reference URLs describe access choices; reference listings do not promise that their endpoints were live-tested.
