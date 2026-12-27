@@ -25,3 +25,9 @@
 - Official Waiker security-master endpoint returned HTTP 401 without a key. Authenticated data access and rights were not verified. No private website endpoint, session cookie or API key was used.
 
 - 46 offline tests passed, including five RSS checks for stable ordering, provenance, filters, input bounds and rejecting unsupported XML declarations.
+
+## Market and compute expansion
+
+- 53 offline tests passed. Six new commands: Azure GPU VM-hour retail pricing, BLS computer hardware PPI, Deribit, CFTC COT positions, EIA oil spot, Twelve Data global-equity OHLCV.
+- Live CLI checks: Azure eastus T4 hourly variants, BLS storage PPI (24 months), Deribit BTC options and ETH futures, CFTC WTI weekly positioning, and Twelve Data's documented AAPL demo key. EIA v2 personal key was not used; the web snapshot was separately verified against official public EIA pages. Other Twelve Data exchanges are plan-dependent and were not authenticated.
+- Web stored values were sourced at deploy time: 45 recent EIA observations each for WTI, Brent and Henry Hub, 24 US and 24 Japan 10-year yield observations, and three Microsoft Azure public retail VM prices. These are labeled observations, not auto-refreshed or execution quotes.

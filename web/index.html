@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="전 세계 시장·컴퓨팅 자원 데이터 조회. 공식 출처와 데이터 시점을 표시합니다.">
+<title>시장·컴퓨팅 관측소</title>
+<style>
+:root{font-family:system-ui,-apple-system,'Malgun Gothic',sans-serif;line-height:1.55;background:#f4f6f7;color:#142929;--muted:#435c60;--accent:#00665d;--line:#d8e3e2}*{box-sizing:border-box}body{margin:0}a{color:var(--accent);text-underline-offset:3px}header{background:#143231;color:#fff;padding:2.8rem 1rem 2.2rem}header a{color:#c1f4e7}header h1{margin:.65rem 0 .3rem;font-size:clamp(1.9rem,5vw,3rem);letter-spacing:-.06em}header p{margin:0;color:#cde2df}main,.shell{max-width:1040px;margin:auto}.shell{padding:0 1rem}main{padding:1rem 1rem 3rem}section{background:white;border:1px solid var(--line);border-radius:12px;margin:1rem 0;padding:clamp(.9rem,3vw,1.6rem)}h2{margin:0 0 .6rem;font-size:1.28rem;letter-spacing:-.025em}h3{font-size:1rem;margin:1.35rem 0 .45rem}.controls{display:flex;align-items:end;flex-wrap:wrap;gap:.65rem}[hidden]{display:none!important}label{display:flex;flex-direction:column;gap:.3rem;font-size:.94rem}select,button,input{font:inherit;color:inherit;max-width:100%;padding:.48rem .7rem;border:1px solid #91a8a3;border-radius:7px;background:white;min-height:42px}button{cursor:pointer}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.55;cursor:wait}button:hover:not(:disabled),a:hover{filter:brightness(.87)}:focus-visible{outline:3px solid #a45c00;outline-offset:3px}small,.muted{color:var(--muted)}.mono,td.num{font-variant-numeric:tabular-nums}.scroll{overflow:auto;max-width:100%;max-height:390px}table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}th,td{padding:.55rem .6rem;border-bottom:1px solid #e3ebea}thead{background:#edf4f2}td.num{text-align:right}td:first-child{white-space:nowrap}#plot svg,#trend svg{width:100%;height:auto;display:block}#plot,#trend{margin:.65rem 0}#plot:empty,#trend:empty{display:none}ul.links{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;padding:0;margin:.6rem 0}code{overflow-wrap:anywhere;background:#edf4f2;padding:.12rem .3rem;border-radius:4px}.chip{display:inline-block;padding:.24rem .5rem;background:#e8f3ef;color:#16574b;border-radius:6px;font-size:.79rem}.good{color:#07584a}.warn{color:#934709}footer{font-size:.85rem;color:var(--muted)}@media(max-width:520px){header{padding:1.5rem .5rem}.controls>label:first-child{width:100%}.controls>label:first-child select{width:100%}table{min-width:440px}}@media(prefers-reduced-motion:reduce){*,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="shell"><a href="../../">포트폴리오 홈</a><h1>시장·컴퓨팅 관측소</h1><p>채권, 주식, 파생상품, 원자재, 연산 비용을 같은 곳에서. 출처와 시점이 다른 숫자는 섞지 않습니다.</p></div></header>
+<main>
+<section aria-labelledby="markets-title">
+<h2 id="markets-title">세계 시장 데이터</h2>
+<form id="market" class="controls"><label>데이터
+<select id="dataset">
+<optgroup label="채권·금리"><option value="euro">유로권 AAA 국채 10년 모형수익률</option><option value="usyield">미국 국채 10년 수익률</option><option value="jpyield">일본 국채 10년 수익률</option><option value="debt">미국 연방채무 잔액</option></optgroup>
+<optgroup label="주식"><option value="equities">5개국 주식시장 연간 등락률</option></optgroup>
+<optgroup label="옵션·선물"><option value="options">BTC·ETH 옵션 (Deribit)</option><option value="futures">BTC·ETH 선물 (Deribit)</option><option value="position">미국 금융선물·옵션 포지션 (CFTC)</option></optgroup>
+<optgroup label="원자재"><option value="WTI">WTI 원유</option><option value="BRENT">브렌트 원유</option><option value="HENRY">헨리허브 천연가스</option></optgroup>
+<optgroup label="컴퓨터 부품 생산자물가"><option value="chips">반도체 생산자물가</option><option value="computer">컴퓨터 생산자물가</option><option value="storage">저장장치 생산자물가</option></optgroup>
+</select></label>
+<label id="asset-label" hidden>기초자산 <select id="asset"><option>BTC</option><option>ETH</option></select></label>
+<button class="primary" id="refresh" type="submit">데이터 조회</button></form>
+<p id="binding" class="muted"></p>
+<p id="market-status" role="status" aria-live="polite">데이터 출처를 선택하세요.</p>
+<div id="plot"></div><div id="market-table" class="scroll" tabindex="0" role="region" aria-label="시장 데이터 표"></div><p id="citation"></p>
+</section>
+<section aria-labelledby="compute-title">
+<h2 id="compute-title">컴퓨팅 비용</h2>
+<p>Azure 공개 정가 기준 <strong>미국 동부·Linux·온디맨드</strong> VM 요금입니다. GPU 한 장당 가격이 아닌 VM 전체 시간당 가격이며 세금·할인·전송비는 포함하지 않습니다.</p>
+<div id="compute-table" class="scroll" tabindex="0" role="region" aria-label="클라우드 GPU 요금 표"></div>
+<p class="muted">저장소의 표준 JSON을 가져오면 같은 상품의 관측 날짜가 쌓입니다. 서로 다른 SKU·지역·통화는 합치지 않습니다. 실제 관측이 두 번 이상일 때만 추이를 그립니다.</p>
+<div class="controls"><label>로컬 가격 기록 <select id="trend-series"><option value="">계열을 선택하세요</option></select></label><button type="button" id="clear-trend">이 기기의 기록 지우기</button></div>
+<div id="trend"></div><p id="trend-status" role="status"></p>
+</section>
+<section aria-labelledby="import-title">
+<h2 id="import-title">키가 필요한 시세 · 허브에서 가져오기</h2>
+<p>한국·일본을 포함한 종목 일봉, 국채, 유료 데이터 등은 <a href="https://github.com/ohhyeongeun/open-data-api-hub">API 허브</a>에서 본인 환경의 키로 조회하세요. 받아온 허브 JSON이나 <a href="https://github.com/ohhyeongeun/finance-classics-workbench/tree/main/factor-lab">팩터 실습기 결과 JSON</a>을 여기에서 열면 파일은 서버로 전송되지 않습니다. 제공자의 재사용 조건에 따라 사용하세요.</p>
+<p><code>python datahub.py bis ALL M 2024-01 2024-12 &gt; policy-rates.json</code></p>
+<div class="controls"><label>허브·팩터 결과 JSON 파일 <input id="json-file" type="file" accept=".json,application/json"></label><label>표에서 검색 <input id="search" type="search" placeholder="계열, 출처, 날짜"></label></div>
+<p id="import-status" role="status"></p><div id="import-table" class="scroll" tabindex="0" role="region" aria-label="가져온 데이터 표"></div>
+</section>
+<section><h2>브라우저에서 실습하기</h2>
+<ul class="links">
+<li><a href="https://nasdaq100-lab.github.io/apps/backtest/">전략 백테스트</a></li>
+<li><a href="https://nasdaq100-lab.github.io/apps/option-calc/">옵션 계산기</a></li>
+<li><a href="https://nasdaq100-lab.github.io/apps/options/">당일 만기 옵션 연습</a></li>
+<li><a href="https://ohhyeongeun.github.io/apps/quantscholar/">QuantScholar</a></li>
+<li><a href="https://ohhyeongeun.github.io/finance-classics-workbench/">금융 워크벤치</a></li>
+<li><a href="https://ohhyeongeun.github.io/apps/market12/">시장12</a></li>
+</ul><p class="muted">기존 웹 도구의 실행 링크입니다. 팩터 실습기처럼 네트워크 데이터와 Python 계산이 필요한 프로그램까지 이 페이지에서 직접 실행하는 것은 아닙니다.</p></section>
+<footer>조회 시각과 데이터 관측일을 구분합니다. 시세는 거래소별 지연·범위의 차이가 있으며 투자 권유가 아닙니다.</footer>
+</main>
+<script type="application/json" id="observed">{"date":"2026-12-27","energy":[{"id":"WTI","label":"WTI 원유","unit":"USD/배럴","url":"https://www.eia.gov/dnav/pet/hist/RWTCd.htm","values":[["2026-10-20",107.89],["2026-10-21",103.95],["2026-10-22",104.27],["2026-10-23",109.72],["2026-10-26",105.25],["2026-10-27",103.37],["2026-10-28",106.25],["2026-10-29",105.51],["2026-10-30",107.56],["2026-11-02",100.06],["2026-11-03",99.64],["2026-11-04",91.73],["2026-11-05",94.05],["2026-11-06",94.37],["2026-11-09",90.4],["2026-11-10",89.62],["2026-11-11",89.62],["2026-11-12",92.3],["2026-11-13",91.96],["2026-11-16",89.24],["2026-11-17",89.53],["2026-11-18",86.81],["2026-11-19",86.78],["2026-11-20",87.59],["2026-11-23",81.42],["2026-11-24",82.24],["2026-11-25",84.02],["2026-11-27",83.44],["2026-11-30",82.77],["2026-12-01",86.72],["2026-12-02",87.39],["2026-12-03",84.71],["2026-12-04",85.15],["2026-12-07",83.58],["2026-12-08",84.21],["2026-12-09",83.93],["2026-12-10",83.75],["2026-12-11",79.0],["2026-12-14",79.19],["2026-12-15",77.73],["2026-12-16",80.1],["2026-12-17",83.67],["2026-12-18",83.67],["2026-12-21",84.47],["2026-12-22",86.64]]},{"id":"BRENT","label":"브렌트 원유","unit":"USD/배럴","url":"https://www.eia.gov/dnav/pet/hist/RBRTEd.htm","values":[["2026-10-21",117.37],["2026-10-22",125.39],["2026-10-23",128.3],["2026-10-26",128.12],["2026-10-27",123.1],["2026-10-28",119.2],["2026-10-29",115.28],["2026-10-30",120.15],["2026-11-02",107.39],["2026-11-03",107.03],["2026-11-04",91.84],["2026-11-05",97.96],["2026-11-06",97.83],["2026-11-09",91.03],["2026-11-10",90.16],["2026-11-11",92.14],["2026-11-12",95.42],["2026-11-13",95.17],["2026-11-16",92.9],["2026-11-17",92.94],["2026-11-18",92.88],["2026-11-19",95.17],["2026-11-20",92.76],["2026-11-23",91.2],["2026-11-24",91.8],["2026-11-25",96.11],["2026-11-26",98.14],["2026-11-27",99.91],["2026-11-30",99.13],["2026-12-01",98.28],["2026-12-02",101.81],["2026-12-03",99.52],["2026-12-04",96.89],["2026-12-07",95.19],["2026-12-08",101.36],["2026-12-09",95.7],["2026-12-10",90.83],["2026-12-11",84.37],["2026-12-14",84.28],["2026-12-15",83.33],["2026-12-16",85.39],["2026-12-17",92.59],["2026-12-18",90.39],["2026-12-21",92.01],["2026-12-22",93.05]]},{"id":"HENRY","label":"헨리허브 천연가스","unit":"USD/MMBtu","url":"https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm","values":[["2026-10-20",3.1],["2026-10-21",3.01],["2026-10-22",2.95],["2026-10-23",2.78],["2026-10-26",2.52],["2026-10-27",2.76],["2026-10-28",2.86],["2026-10-29",2.68],["2026-10-30",2.42],["2026-11-02",2.54],["2026-11-03",2.63],["2026-11-04",2.63],["2026-11-05",2.61],["2026-11-06",2.6],["2026-11-09",2.89],["2026-11-10",3.0],["2026-11-11",3.0],["2026-11-12",3.0],["2026-11-13",3.26],["2026-11-16",3.2],["2026-11-17",3.1],["2026-11-18",3.24],["2026-11-19",3.31],["2026-11-20",3.29],["2026-11-23",3.28],["2026-11-24",3.3],["2026-11-25",3.29],["2026-11-27",3.29],["2026-11-30",3.1],["2026-12-01",3.14],["2026-12-02",3.1],["2026-12-03",2.84],["2026-12-04",2.54],["2026-12-07",2.54],["2026-12-08",3.09],["2026-12-09",2.9],["2026-12-10",2.95],["2026-12-11",2.87],["2026-12-14",3.16],["2026-12-15",3.29],["2026-12-16",3.55],["2026-12-17",3.26],["2026-12-18",3.22],["2026-12-21",2.99],["2026-12-22",2.7]]},{"id":"usyield","label":"미국 국채 10년","unit":"%/년","url":"https://home.treasury.gov/treasury-daily-interest-rate-xml-feed","values":[["2026-11-20",4.92],["2026-11-23",4.92],["2026-11-24",4.91],["2026-11-25",4.85],["2026-11-27",4.94],["2026-11-30",4.93],["2026-12-01",5.06],["2026-12-02",5.07],["2026-12-03",5.08],["2026-12-04",5.01],["2026-12-07",5.01],["2026-12-08",5.01],["2026-12-09",4.92],["2026-12-10",4.93],["2026-12-11",4.88],["2026-12-14",4.86],["2026-12-15",4.84],["2026-12-16",4.9],["2026-12-17",4.99],["2026-12-18",4.98],["2026-12-21",5.02],["2026-12-22",5.02],["2026-12-23",5.03],["2026-12-24",5.04]]},{"id":"jpyield","label":"일본 국채 10년","unit":"%/년","url":"https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm","values":[["2026-11-20",2.838],["2026-11-24",2.781],["2026-11-25",2.713],["2026-11-26",2.704],["2026-11-27",2.709],["2026-11-30",2.71],["2026-12-01",2.724],["2026-12-02",2.783],["2026-12-03",2.81],["2026-12-04",2.783],["2026-12-07",2.771],["2026-12-08",2.72],["2026-12-09",2.694],["2026-12-10",2.681],["2026-12-11",2.586],["2026-12-14",2.591],["2026-12-15",2.621],["2026-12-16",2.614],["2026-12-17",2.701],["2026-12-18",2.733],["2026-12-21",2.744],["2026-12-22",2.754],["2026-12-23",2.774],["2026-12-24",2.774]]}],"compute":[{"sku":"Standard_NC4as_T4_v3","label":"NVIDIA T4","region":"eastus","usd_hour":0.526,"effective":"2021-11-01"},{"sku":"Standard_NC24ads_A100_v4","label":"NVIDIA A100","region":"eastus","usd_hour":3.673,"effective":"2022-06-01"},{"sku":"Standard_ND96asr_v4","label":"NVIDIA A100 8-GPU","region":"eastus","usd_hour":27.197,"effective":"2021-03-01"}]}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), initial=JSON.parse($('observed').textContent);
+const svgNS='http://www.w3.org/2000/svg', iso=d=>d.toISOString().slice(0,10);
+const num=v=>v===null||v===undefined||String(v).trim()===''||!Number.isFinite(Number(v))?null:Number(v);
+const f=v=>v===null?'없음':typeof v==='number'?new Intl.NumberFormat('ko-KR',{maximumFractionDigits:9}).format(v):String(v);
+const heads=['관측일 / 계약','계열','값','단위','비고'];
+const configs={
+ euro:['https://data.ecb.europa.eu/datasets/YC','ECB 수익률 곡선에서 조회. 유로권 AAA 정부채의 명목 현물수익률 모형이며 독일 국채 단일 종목이 아닙니다.'],
+ usyield:['https://home.treasury.gov/treasury-daily-interest-rate-xml-feed','미국 재무부 명목 파수익률 저장본입니다.'],
+ jpyield:['https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm','일본 재무성 국채 만기별 수익률 저장본입니다.'],
+ debt:['https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/','미국 재무부 공시 기준 잔액입니다. 수익률이나 거래 가격이 아닙니다.'],
+ equities:['https://data.worldbank.org/indicator/CM.MKT.INDX.ZG','세계은행이 제공하는 S&P Global BMI 연간 등락률입니다. 개별 종목 일봉·실시간 시세가 아닙니다.'],
+ options:['https://docs.deribit.com/articles/options-data-collection-best-practices','Deribit 암호자산 옵션의 평가가격(mark), 계약별 호가 통화. 주식 옵션은 겸하지 않습니다.'],
+ futures:['https://docs.deribit.com/','Deribit 암호자산 선물의 평가가격(mark). 거래소 단일 출처입니다.'],
+ position:['https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm','CFTC 금융선물·옵션 합산 주간 미결제약정입니다. 호가나 가격이 아닙니다.'],
+ WTI:['https://www.eia.gov/dnav/pet/hist/RWTCd.htm','미국 EIA 공식 현물 시계열의 저장본입니다.'],
+ BRENT:['https://www.eia.gov/dnav/pet/hist/RBRTEd.htm','미국 EIA 공식 현물 시계열의 저장본입니다.'],
+ HENRY:['https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm','미국 EIA 공식 현물 시계열의 저장본입니다.'],
+ chips:['https://data.bls.gov/timeseries/PCU334413334413','미국 반도체 생산자물가지수. 상점의 GPU 소매가격과 다릅니다.'],
+ computer:['https://data.bls.gov/timeseries/PCU334111334111','미국 컴퓨터 생산자물가지수. 소비자가격과 다릅니다.'],
+ storage:['https://data.bls.gov/timeseries/PCU334112334112','미국 저장장치 생산자물가지수. SSD의 실제 소매가가 아닙니다.']
+};
+const points=(d,s,v,u,n='')=>[String(d),String(s),num(v),String(u),String(n)];
+function table(target,headers,rows){
+ target.replaceChildren();
+ if(!rows.length){target.textContent='표시할 데이터가 없습니다.';return}
+ const t=document.createElement('table'),h=t.createTHead().insertRow();
+ for(const x of headers){const th=document.createElement('th');th.scope='col';th.textContent=x;h.append(th)}
+ const b=t.createTBody();
+ for(const row of rows){const tr=b.insertRow();for(const x of row){const td=tr.insertCell();td.textContent=f(x);if(typeof x==='number')td.className='num'}}
+ target.append(t);
+}
+function chart(target,rows,unit){
+ target.replaceChildren();const vals=rows.filter(x=>x[2]!==null);
+ if(vals.length<2||new Set(vals.map(r=>r[1])).size!==1)return;
+ const seq=vals.slice().sort((a,b)=>a[0].localeCompare(b[0]));
+ const min=Math.min(...seq.map(r=>r[2])),max=Math.max(...seq.map(r=>r[2]));
+ const width=640,height=162,pad=22,span=(max-min)||1;
+ const svg=document.createElementNS(svgNS,'svg');svg.setAttribute('viewBox','0 0 '+width+' '+height);svg.setAttribute('role','img');svg.setAttribute('aria-label',seq[0][1]+' 추이, 최솟값 '+f(min)+' 최대 '+f(max)+' '+unit);
+ const line=document.createElementNS(svgNS,'polyline');
+ const xy=seq.map((r,i)=>[pad+i*(width-pad*2)/(seq.length-1),height-pad-(r[2]-min)*(height-pad*2)/span].map(x=>x.toFixed(1)).join(','));
+ line.setAttribute('points',xy.join(' '));line.setAttribute('fill','none');line.setAttribute('stroke','#00665d');line.setAttribute('stroke-width','3');
+ svg.append(line);target.append(svg);
+ const label=document.createElement('small');label.textContent=seq[0][0]+' → '+seq.at(-1)[0]+' · 범위 '+f(min)+' ~ '+f(max)+' '+unit;target.append(label);
+}
+async function api(url,asText=false){
+ const signal=AbortSignal.timeout(16000);
+ const r=await fetch(url,{signal,credentials:'omit',redirect:'error'});
+ if(!r.ok)throw Error('출처 서버 HTTP '+r.status);
+ return asText?r.text():r.json();
+}
+const u=(url,params)=>url+'?'+new URLSearchParams(params);
+async function marketData(key){
+ if(['WTI','BRENT','HENRY','usyield','jpyield'].includes(key)){
+   const x=initial.energy.find(o=>o.id===key);
+   return {rows:x.values.map(([d,v])=>points(d,x.label,v,x.unit,'공식 저장본')).reverse(),state:'공식 자료 저장본 · 수집일 '+initial.date,showChart:true};
+ }
+ if(key==='euro'){
+   const text=await api(u('https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y',{lastNObservations:32,format:'csvdata'}),true);
+   const [header,...lines]=text.trim().split(/\r?\n/), cols=header.split(','),ti=cols.indexOf('TIME_PERIOD'),vi=cols.indexOf('OBS_VALUE');
+   if(ti<0||vi<0)throw Error('ECB 응답 형식이 바뀌었습니다.');
+   return {rows:lines.map(x=>x.split(',')).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x[ti]||'')).map(x=>points(x[ti],'유로권 AAA 10년',x[vi],'%','모형 현물수익률')).reverse(),showChart:true};
+ }
+ if(key==='debt'){
+   const p=await api(u('https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny',{sort:'-record_date','page[size]':30}));
+   return {rows:p.data.map(x=>[x.record_date,'미 연방 총채무',String(x.tot_pub_debt_out_amt),'USD','일별 잔액']),showChart:false};
+ }
+ if(key==='equities'){
+   const y=new Date().getUTCFullYear();
+   const p=await api(u('https://api.worldbank.org/v2/country/USA;JPN;KOR;GBR;DEU/indicator/CM.MKT.INDX.ZG',{format:'json',date:(y-8)+':'+y,per_page:100}));
+   if(!Array.isArray(p?.[1])||Number(p[0].pages)!==1)throw Error('주식시장 통계 응답이 불완전합니다.');
+   const names={USA:'미국',JPN:'일본',KOR:'한국',GBR:'영국',DEU:'독일'};
+   return {rows:p[1].filter(x=>x.value!==null&&names[x.countryiso3code]).map(x=>points(x.date,names[x.countryiso3code],x.value,'%','S&P Global BMI')).sort((a,b)=>b[0].localeCompare(a[0])||a[1].localeCompare(b[1]))};
+ }
+ if(key==='options'||key==='futures'){
+   const x=await api(u('https://www.deribit.com/api/v2/public/get_book_summary_by_currency',{currency:$('asset').value,kind:key==='options'?'option':'future'}));
+   if(!Array.isArray(x.result))throw Error('Deribit 응답에 계약이 없습니다.');
+   return {rows:x.result.filter(r=>num(r.mark_price)!==null).sort((a,b)=>(num(b.volume_usd)||0)-(num(a.volume_usd)||0)).slice(0,30)
+     .map(r=>points(r.instrument_name,key==='options'?'암호자산 옵션':'암호자산 선물',r.mark_price,r.quote_currency||'출처 미기재','mark · 미결제약정 '+f(num(r.open_interest)))),state:'거래소 응답 시점 · 24시간 USD 거래량 기준 최대 30개'};
+ }
+ if(key==='position'){
+   const p=await api(u('https://publicreporting.cftc.gov/resource/yw9f-hn96.json',{'$limit':40,'$order':'report_date_as_yyyy_mm_dd DESC, open_interest_all DESC','$select':'report_date_as_yyyy_mm_dd,market_and_exchange_names,open_interest_all'}));
+   return {rows:p.map(x=>points(x.report_date_as_yyyy_mm_dd.slice(0,10),x.market_and_exchange_names,x.open_interest_all,'계약','선물·옵션 합산'))};
+ }
+ const codes={chips:'PCU334413334413',computer:'PCU334111334111',storage:'PCU334112334112'};
+ const y=new Date().getUTCFullYear();
+ const p=await api(u('https://api.bls.gov/publicAPI/v2/timeseries/data/'+codes[key],{startyear:y-2,endyear:y}));
+ const series=p?.Results?.series?.[0];
+ if(p.status!=='REQUEST_SUCCEEDED'||series?.seriesID!==codes[key])throw Error('BLS 조회가 완료되지 않았습니다.');
+ return {rows:series.data.filter(x=>/^M(0[1-9]|1[0-2])$/.test(x.period)).map(x=>points(x.year+'-'+x.period.slice(1),codes[key],x.value,'지수','계절조정 없음')),showChart:true};
+}
+const dataset=$('dataset');
+function showNote(){
+ const k=dataset.value; $('asset-label').hidden=!['futures','options'].includes(k);
+ $('binding').textContent=configs[k][1];
+}
+let request=0;
+dataset.addEventListener('change',()=>{request++;$('refresh').disabled=false;showNote();$('market-table').replaceChildren();$('plot').replaceChildren();$('citation').replaceChildren();$('market-status').textContent='데이터 조회를 누르세요.'});
+$('asset').addEventListener('change',()=>{request++;$('refresh').disabled=false;$('market-table').replaceChildren();$('plot').replaceChildren();$('citation').replaceChildren();$('market-status').textContent='데이터 조회를 누르세요.'});
+$('market').addEventListener('submit',async e=>{
+ e.preventDefault();const id=++request,key=dataset.value;$('refresh').disabled=true;$('market-status').className='';
+ $('market-status').textContent='공식 출처에서 조회 중…';$('market-table').replaceChildren();$('plot').replaceChildren();$('citation').replaceChildren();
+ try{
+   const d=await marketData(key);if(id!==request)return;
+   table($('market-table'),heads,d.rows);
+   if(d.showChart)chart($('plot'),d.rows,d.rows[0]?.[3]||'');
+   $('market-status').textContent=(d.state||'공식 출처 조회')+' · '+d.rows.length+'건';
+ }catch(err){if(id===request){$('market-status').className='warn';$('market-status').textContent=(err.message||'연결 실패')+' 원본이나 API 허브의 JSON 가져오기를 이용하세요.'}}
+ finally {if(id===request){
+   const a=document.createElement('a');a.href=configs[key][0];a.textContent='공식 출처와 이용 조건';$('citation').replaceChildren(a);$('refresh').disabled=false;
+ }}
+});
+const STORAGE='data-observatory-azure-v1';
+function loadLocal(){try{let v=JSON.parse(localStorage.getItem(STORAGE)||'[]');return Array.isArray(v)?v.slice(0,1500):[]}catch{return []}}
+let snapshots=loadLocal(),imported=[];
+const trim=(x,n)=>String(x??'').slice(0,n);
+function computeKey(x){return JSON.stringify([x.source,x.series,x.unit])}
+function storeCompute(rows){
+ const map=new Map(snapshots.map(x=>[JSON.stringify([computeKey(x),x.day]),x]));
+ for(const x of rows)map.set(JSON.stringify([computeKey(x),x.day]),x);
+ snapshots=[...map.values()].sort((a,b)=>a.day.localeCompare(b.day)).slice(-1500);
+ try{localStorage.setItem(STORAGE,JSON.stringify(snapshots));return true}catch{return false}
+}
+function showTrend(){
+ const key=$('trend-series').value,e=snapshots.filter(x=>computeKey(x)===key);
+ chart($('trend'),e.map(x=>points(x.day,x.series,x.value,x.unit)),e[0]?.unit||'');
+ $('trend-status').textContent=e.length>=2?e.length+'일의 로컬 관측 기록':(e.length===1?'관측 1건. 같은 계열의 다른 날 기록을 가져오면 그래프가 생깁니다.':'로컬에 저장된 계열이 없습니다.');
+}
+function trendOptions(){
+ const select=$('trend-series'),at=select.value;select.replaceChildren(new Option('계열을 선택하세요',''));
+ const uniq=new Map(snapshots.map(x=>[computeKey(x),x]));
+ for(const [k,x] of uniq)select.add(new Option(x.series+' · '+x.unit,k));
+ if(uniq.has(at))select.value=at;else if(uniq.size)select.selectedIndex=1;showTrend();
+}
+$('trend-series').addEventListener('change',showTrend);
+$('clear-trend').addEventListener('click',()=>{if(!snapshots.length||!confirm('이 기기의 GPU 가격 기록을 지울까요?'))return;snapshots=[];try{localStorage.removeItem(STORAGE)}catch{}trendOptions()});
+function renderImport(){
+ const q=$('search').value.trim().toLowerCase();
+ table($('import-table'),['관측일','출처','계열','값','단위'],imported.filter(x=>[x.period,x.source,x.series].some(v=>v.toLowerCase().includes(q))).slice(0,200).map(x=>[x.period,x.source,x.series,x.value,x.unit]));
+}
+$('search').addEventListener('input',renderImport);
+$('json-file').addEventListener('change',async()=>{
+ const file=$('json-file').files[0];if(!file)return;
+ try{
+   if(file.size>4*1024*1024)throw Error('4MB 이하 JSON을 선택하세요.');
+   const data=JSON.parse(await file.text());
+   if(data&&data.schema==='finance-factor-lab/v1'&&data.coefficients&&data.training&&data.held_out){
+     imported=[];
+     const keys=['alpha_pct_per_month','Mkt-RF','SMB','HML','Mom'];
+     table($('import-table'),['요약','값'],[
+       ['훈련 월 수',num(data.training.months)],['검증 월 수',num(data.held_out.months)],
+       ['검증 RMSE (%p)',num(data.held_out.rmse_pct)],['훈련 평균 기준선 RMSE (%p)',num(data.held_out.training_mean_baseline_rmse_pct)],
+       ...keys.map(k=>[k,num(data.coefficients[k])])]);
+     $('import-status').textContent='팩터 실습기 결과 · 주식 수익률 설명력 요약 (미래 예측 아님)';
+     return;
+   }
+   if(!Array.isArray(data)||data.length>20000)throw Error('최대 20,000행의 허브 JSON 배열을 선택하세요.');
+   imported=data.map(r=>{
+     if(!r||typeof r!=='object'||typeof r.source!=='string'||typeof r.series!=='string'||typeof r.period!=='string'||!('value' in r))throw Error('source, series, period, value가 있는 허브 JSON이 필요합니다.');
+     return {source:trim(r.source,80),series:trim(r.series,200),period:trim(r.period,50),unit:trim(r.unit,80),value:r.value===null?null:trim(r.value,140),metadata:r.metadata&&typeof r.metadata==='object'?r.metadata:{}};
+   });
+   const prices=imported.filter(r=>['azure-retail','azure-gpu','azure'].includes(r.source)&&num(r.value)!==null)
+     .map(r=>({...r,series:[r.series,trim(r.metadata.region||r.metadata.armRegionName,60),trim(r.metadata.os_variant||r.metadata.os,60),trim(r.metadata.tier||r.metadata.plan||r.metadata.purchase,60),trim(r.metadata.meter_id,60),trim(r.metadata.provider_sku_id,70),trim(r.metadata.minimum_units,20)].filter(Boolean).join(' · '),
+     day:String(r.metadata.retrieved_at||r.metadata.observed_at||r.period).slice(0,10),value:num(r.value)}))
+     .filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&x.unit&&x.value>=0)
+     .map(({source,series,unit,day,value})=>({source,series,unit,day,value}));
+   const saved=prices.length?storeCompute(prices):true;
+   $('import-status').textContent=imported.length+'행 로드 · 표는 검색 결과 중 최대 200행 표시'+(prices.length?(saved?' · Azure 기록 로컬 저장':' · 브라우저 저장 불가 (이번 탭에서만 표시)'):'');
+   renderImport();trendOptions();
+ }catch(e){imported=[];$('import-table').replaceChildren();$('import-status').textContent=e.message||'JSON을 읽지 못했습니다.'}
+});
+table($('compute-table'),['VM SKU','GPU','지역','USD/시간','가격 적용일','조회일'],initial.compute.map(x=>[x.sku,x.label,x.region,x.usd_hour,x.effective,initial.date]));
+if(initial.compute.length){
+ const link=document.createElement('a');link.href='https://learn.microsoft.com/rest/api/cost-management/retail-prices/azure-retail-prices';link.textContent='Microsoft Azure Retail Prices 사양';
+ $('compute-table').after(link);
+}
+showNote();trendOptions();
+</script>
+</body></html>

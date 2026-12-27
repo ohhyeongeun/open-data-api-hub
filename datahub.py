@@ -599,9 +599,144 @@ def waedge_news(a, fetch, raw):
 
 RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news)}
 
+HARDWARE_SERIES = {
+    "computers": ("PCU334111334111","electronic computer manufacturing"),
+    "storage": ("PCU334112334112","computer storage device manufacturing"),
+    "semiconductors": ("PCU334413334413","semiconductors and related device manufacturing"),
+}
+
+def hardware_ppi(a, fetch):
+    code,label=HARDWARE_SERIES[a.component]
+    out=bls(argparse.Namespace(series=code,start=a.start,end=a.end),fetch)
+    for r in out:
+        r["source"]="hardware-ppi"
+        r["unit"]="index (series-specific base)"
+        r["metadata"].update(component=a.component,label=label,
+                             scope="US producer prices; not retail component prices")
+    return out
+
+def azure_gpu(a, fetch):
+    sku=period(a.sku,r"Standard_[A-Za-z0-9_]{2,80}","Azure ARM SKU")
+    region=period(a.region,r"[a-z0-9]{2,40}","Azure ARM region")
+    if not sku.startswith(("Standard_NC","Standard_ND","Standard_NV")):
+        raise DataError("Choose an Azure NC, ND or NV GPU SKU.")
+    url="https://prices.azure.com/api/retail/prices"
+    params={"$filter":f"serviceName eq 'Virtual Machines' and armRegionName eq '{region}' and armSkuName eq '{sku}'"}
+    checked=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    seen=set()
+    out=[]
+    for _ in range(5):
+        d=fetch(url,params)
+        for r in d["Items"]:
+            if (r["armSkuName"]!=sku or r["armRegionName"]!=region or r.get("unitOfMeasure")!="1 Hour"
+                or r.get("type") not in ("Consumption","DevTestConsumption") or r.get("currencyCode")!="USD"):
+                continue
+            label=r["skuName"]
+            if r["type"]=="DevTestConsumption": tier="dev-test"
+            elif "low priority" in label.casefold(): tier="low-priority"
+            elif "spot" in label.casefold(): tier="spot"
+            else: tier="pay-as-you-go"
+            os_name="windows" if "windows" in r["productName"].casefold() else "base VM (no Windows label)"
+            effective=r["effectiveStartDate"]
+            rate=number(r["retailPrice"])
+            if rate is None: continue
+            ident=(r["meterId"],r["skuId"],effective,r["type"],str(r.get("tierMinimumUnits")),rate)
+            if ident in seen: continue
+            seen.add(ident)
+            out.append(row("azure-gpu",sku,checked,rate,"USD/VM-hour",
+                region=region,tier=tier,os_variant=os_name,tariff_effective_start=effective,
+                meter_id=r["meterId"],provider_sku_id=r["skuId"],minimum_units=number(r.get("tierMinimumUnits")),
+                scope="retail list snapshot; not billed price or historical observation"))
+        next_page=d.get("NextPageLink")
+        if not next_page:return out
+        path=urlsplit(next_page)
+        if path.scheme!="https" or path.netloc!="prices.azure.com" or path.path!="/api/retail/prices":
+            raise DataError("Azure returned an unexpected continuation URL.")
+        url,params=next_page,None
+    raise DataError("Azure result exceeds five pages; refusing truncated output.")
+
+def deribit(a, fetch):
+    data=fetch("https://www.deribit.com/api/v2/public/get_book_summary_by_currency",
+               {"currency":a.currency,"kind":a.kind})
+    if data.get("error"):raise DataError("Deribit rejected the market-data request.")
+    out=[]
+    for r in data["result"]:
+        if r.get("base_currency") and r["base_currency"]!=a.currency: continue
+        name=r["instrument_name"]
+        if not re.fullmatch(r"[A-Z0-9_.-]{1,80}",name): raise DataError("Invalid Deribit instrument.")
+        quote_currency=period(r["quote_currency"],r"[A-Z0-9]{2,12}","Deribit quote currency")
+        timestamp=dt.datetime.fromtimestamp(int(r["creation_timestamp"])/1000,dt.timezone.utc).isoformat()
+        out.append(row("deribit",name,timestamp,r["mark_price"],quote_currency,
+                       instrument_type=a.kind,base_currency=r.get("base_currency") or a.currency,
+                       measure="mark price",bid=number(r.get("bid_price")),ask=number(r.get("ask_price")),
+                       implied_volatility_pct=number(r.get("mark_iv")),
+                       open_interest_provider_units=number(r.get("open_interest")),scope="crypto derivatives"))
+    return out
+
+def cftc_cot(a, fetch):
+    days(a.start,a.end,3660)
+    code=period(a.code,r"[0-9A-Z]{6}","CFTC contract market code")
+    mode="FutOnly" if a.report=="futures" else "Combined"
+    where=(f"cftc_contract_market_code='{code}' AND futonly_or_combined='{mode}' "
+           f"AND report_date_as_yyyy_mm_dd between '{a.start}T00:00:00' and '{a.end}T23:59:59'")
+    data=fetch("https://publicreporting.cftc.gov/resource/rxbv-e226.json",
+               {"$where":where,"$order":"report_date_as_yyyy_mm_dd","$limit":600})
+    if len(data)>=600:raise DataError("CFTC result may exceed the row limit.")
+    out=[]
+    for r in data:
+        if r["cftc_contract_market_code"]!=code or r["futonly_or_combined"]!=mode:
+            raise DataError("CFTC returned a different contract or report.")
+        date=r["report_date_as_yyyy_mm_dd"][:10]
+        out.append(row("cftc-cot",code,date,r["open_interest_all"],"contracts",
+                       label=r.get("market_and_exchange_names"),report=a.report,
+                       measure="total open interest (weekly positioning, not futures price)",
+                       managed_money_long=number(r.get("m_money_positions_long_all")),
+                       managed_money_short=number(r.get("m_money_positions_short_all"))))
+    return out
+
+def eia_oil(a, fetch):
+    days(a.start,a.end,3660)
+    code={"wti":"RWTC","brent":"RBRTE"}[a.series]
+    data=fetch("https://api.eia.gov/v2/petroleum/pri/spt/data/",
+               {"api_key":key("EIA_API_KEY"),"frequency":"daily","data[0]":"value",
+                "facets[series][]":code,"start":a.start,"end":a.end,"length":5000,
+                "sort[0][column]":"period","sort[0][direction]":"asc"})
+    if data.get("error"):raise DataError("EIA rejected the data request.")
+    response=data["response"]
+    if len(response["data"])!=int(response["total"]):
+        raise DataError("EIA returned an incomplete result.")
+    out=[]
+    for r in response["data"]:
+        if r["series"]!=code or str(r.get("units","$/BBL")).upper().replace(" ","") not in ("$/BARRELS","$/BARREL","$/BBL","DOLLARSPERBARREL"):
+            raise DataError("EIA returned an unexpected series or unit.")
+        out.append(row("eia-oil",code,r["period"],r["value"],"USD/barrel",
+                       benchmark=a.series,measure="daily crude oil spot price; not futures"))
+    return out
+
+def twelve_equity(a, fetch):
+    days(a.start,a.end,3660)
+    symbol=period(a.symbol.upper(),r"[A-Z0-9][A-Z0-9._-]{0,23}","equity symbol")
+    exchange=period(a.exchange.upper(),r"[A-Z0-9][A-Z0-9 ._-]{0,23}","exchange")
+    data=fetch("https://api.twelvedata.com/time_series",
+               {"symbol":symbol,"exchange":exchange,"interval":"1day","start_date":a.start,"end_date":a.end,
+                "outputsize":5000},headers={"Authorization":"apikey "+key("TWELVE_DATA_API_KEY")})
+    if data.get("status")!="ok":raise DataError("Twelve Data rejected the request or the plan does not cover this market.")
+    meta=data["meta"]
+    if meta["symbol"].upper()!=symbol or exchange not in (str(meta.get("exchange","")).upper(),str(meta.get("mic_code","")).upper()):
+        raise DataError("Twelve Data returned a different symbol or exchange.")
+    if meta.get("type","").casefold() not in ("common stock","preferred stock","etf","depositary receipt","adr","reit"):
+        raise DataError("Twelve Data did not identify this symbol as an equity or ETF.")
+    currency=period(meta["currency"],r"[A-Za-z]{3}","equity quote currency")
+    return [row("twelve-equity",symbol,r["datetime"],r["close"],currency,
+                exchange=meta.get("exchange"),mic=meta.get("mic_code"),measure="daily close",
+                open=number(r.get("open")), high=number(r.get("high")),low=number(r.get("low")),
+                volume=number(r.get("volume")),scope="provider plan/license applies; no implied adjustment convention")
+            for r in data["values"]]
+
 HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart,fred,boj,boc,bcb,bcra,nbp,nbu,imf,jquants,kosis,treasury)}
 HANDLERS.update(RAW_HANDLERS)
 HANDLERS.update({"kr-stocks":kr_stocks,"sovereign":sovereign,"sovereign-events":sovereign_events})
+HANDLERS.update({f.__name__.replace("_","-"):f for f in (hardware_ppi,azure_gpu,deribit,cftc_cot,eia_oil,twelve_equity)})
 FIELDS = ("source","series","period","value","unit","metadata")
 def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
@@ -617,6 +752,27 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             p.add_argument("end",type=int)
             if provider in ("worldbank","imf"):
                 p.add_argument("--country",default="KOR")
+        elif provider == "hardware-ppi":
+            p.add_argument("component",choices=tuple(HARDWARE_SERIES))
+            p.add_argument("start",type=int)
+            p.add_argument("end",type=int)
+        elif provider == "azure-gpu":
+            p.add_argument("sku")
+            p.add_argument("region")
+        elif provider == "deribit":
+            p.add_argument("currency",choices=("BTC","ETH"))
+            p.add_argument("kind",choices=("option","future"))
+        elif provider in ("cftc-cot","eia-oil","twelve-equity"):
+            if provider=="cftc-cot":
+                p.add_argument("code")
+                p.add_argument("--report",choices=("futures","combined"),default="combined")
+            elif provider=="eia-oil":
+                p.add_argument("series",choices=("wti","brent"))
+            else:
+                p.add_argument("symbol")
+                p.add_argument("exchange")
+            p.add_argument("start")
+            p.add_argument("end")
         elif provider == "binance":
             p.add_argument("symbol")
         elif provider == "waedge-news":

@@ -977,6 +977,126 @@
       "auth": null,
       "docs": "https://www.waiker.ai/service/dataset/omnibook-market-price",
       "note": "Vendor dataset for quotes, executions, order book and flows. Access and data reuse depend on product terms."
+    },
+    {
+      "id": "azure-gpu",
+      "area": "international",
+      "category": "compute",
+      "mode": "client",
+      "access": "public-api",
+      "auth": null,
+      "docs": "https://learn.microsoft.com/rest/api/cost-management/retail-prices/azure-retail-prices",
+      "note": "GPU VM retail list snapshot, separates base/Windows and PAYG/spot/low-priority; local CLI."
+    },
+    {
+      "id": "hardware-ppi",
+      "area": "US",
+      "category": "hardware",
+      "mode": "client",
+      "access": "public-api",
+      "auth": null,
+      "docs": "https://www.bls.gov/mxp/publications/industry-pamphlets/charts/computer-price-indexes.htm",
+      "note": "US monthly producer price index for computers, storage, semiconductors, not retail parts prices."
+    },
+    {
+      "id": "deribit",
+      "area": "international",
+      "category": "derivatives",
+      "mode": "client",
+      "access": "public-api",
+      "auth": null,
+      "docs": "https://docs.deribit.com/articles/options-data-collection-best-practices",
+      "note": "BTC/ETH futures or options market summary. Mark quote currency is provider-defined; crypto only."
+    },
+    {
+      "id": "cftc-cot",
+      "area": "US",
+      "category": "derivatives-positioning",
+      "mode": "client",
+      "access": "public-api",
+      "auth": null,
+      "docs": "https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated_All/rxbv-e226",
+      "note": "Weekly commodity futures/options open interest and managed money positions; not quotes."
+    },
+    {
+      "id": "eia-oil",
+      "area": "US/EU",
+      "category": "commodities",
+      "mode": "client",
+      "access": "provider-key-api",
+      "auth": "EIA_API_KEY",
+      "docs": "https://www.eia.gov/opendata/browser/petroleum/pri/spt",
+      "note": "WTI/Brent daily spot in USD/barrel; not futures settlement."
+    },
+    {
+      "id": "twelve-equity",
+      "area": "international",
+      "category": "equities",
+      "mode": "client",
+      "access": "provider-key-api",
+      "auth": "TWELVE_DATA_API_KEY",
+      "docs": "https://twelvedata.com/stocks/",
+      "note": "Daily equity OHLCV; exchange coverage, use and redistribution depend on plan."
+    },
+    {
+      "id": "aws-pricing",
+      "area": "international",
+      "category": "compute",
+      "mode": "reference",
+      "access": "official-price-list",
+      "auth": null,
+      "docs": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/using-the-aws-price-list-bulk-api.html",
+      "note": "Official regional SKU files, list prices not invoice history."
+    },
+    {
+      "id": "gcp-pricing",
+      "area": "international",
+      "category": "compute",
+      "mode": "reference",
+      "access": "provider-key-api",
+      "auth": null,
+      "docs": "https://cloud.google.com/billing/docs/how-to/catalog-api",
+      "note": "Cloud Billing Catalog SKU metadata and public list price schedules."
+    },
+    {
+      "id": "worldbank-pink-sheet",
+      "area": "international",
+      "category": "commodities",
+      "mode": "reference",
+      "access": "official-download",
+      "auth": null,
+      "docs": "https://www.worldbank.org/en/research/commodity-markets",
+      "note": "Energy, metals and agricultural monthly observation files; item units differ."
+    },
+    {
+      "id": "cme-datamine",
+      "area": "international",
+      "category": "listed-options-futures",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://www.cmegroup.com/market-data/datamine-historical-data.html",
+      "note": "CME historical exchange datasets; automated access and distribution require permissions."
+    },
+    {
+      "id": "eurex-data",
+      "area": "EU",
+      "category": "listed-options-futures",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://www.eurex.com/ex-en/data",
+      "note": "Eurex official market datasets for listed derivatives; usage depends on service contract."
+    },
+    {
+      "id": "cboe-datashop",
+      "area": "US",
+      "category": "listed-options-futures",
+      "mode": "reference",
+      "access": "licensed-feed",
+      "auth": null,
+      "docs": "https://datashop.cboe.com/",
+      "note": "Cboe official U.S. options data provider; entitlement and usage terms apply."
     }
   ]
 }

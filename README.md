@@ -1,11 +1,14 @@
 # Open Data API Hub
 
-[English](README.en.md) · [简体中文](README.zh-CN.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md)
+[English](README.en.md) · [简体中文](README.zh-CN.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md) · [시장·컴퓨팅 데이터](MARKET-COMPUTE.md)
 
-금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 102개 중 28개를 이 도구에서 직접 조회할 수 있습니다.
+금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 114개 중 34개를 이 도구에서 직접 조회할 수 있습니다.
 
 | 실행 명령 | 데이터 | 인증 |
 |---|---|---|
+| `azure-gpu`, `hardware-ppi` | Azure GPU VM 정가 스냅샷과 미국 생산자물가지수 | 없음 |
+| `deribit`, `cftc-cot` | BTC/ETH 옵션·선물 스냅샷과 미국 상품 포지션 | 없음 |
+| `eia-oil`, `twelve-equity` | WTI·브렌트 현물, 거래소별 주식 일봉 | 본인 키 |
 | `waedge-news` | WAEDGE NEWS 공식 RSS: 제목·링크·시각·분류 | 없음 |
 | `sovereign`, `sovereign-events` | 국가 재정·외채 지표 및 지급중단/IMF/채무조정 공개 사례 | 없음 |
 | `bis` | 40개 이상 경제권의 중앙은행 정책금리 일별·월말 | 없음, BIS 공식 ZIP |
@@ -41,7 +44,11 @@ python -m unittest -v
 
 ECOS와 OpenDART는 각 기관에서 발급한 **본인 키**를 로컬 환경변수로 설정한 뒤 실행합니다. PowerShell에서는 `$env:ECOS_API_KEY = '본인 키'`, bash에서는 `export ECOS_API_KEY='본인 키'` 형식입니다. 키를 커밋하거나 GitHub Pages 같은 브라우저 앱에 넣지 마세요. 결과를 화면에 붙일 때는 해당 데이터의 재사용 조건을 먼저 확인하세요.
 
-### 어느 프로젝트에서 찾았나요?
+### 시장·컴퓨팅 웹앱
+
+[시장·컴퓨팅 관측소](https://ohhyeongeun.github.io/apps/data-observatory/) · [웹 소스](web/index.html) · [조회 범위와 단위](MARKET-COMPUTE.md)
+
+## 어느 프로젝트에서 찾았나요?
 
 - [nope2027/holiday-calendar](https://github.com/nope2027/holiday-calendar): BLS·뉴욕연은·Binance 등 출처를 파악했습니다. 공개 소스에 재사용 라이선스를 확인하지 못해 **소스·설정·스냅샷을 복사하지 않고** 제공자 사양에 맞춰 신규 구현했습니다. 가상자산 선물의 주식 연동 상품과 실제 주식·지수 현물 가격은 대체 관계가 아닙니다.
 - [ECOS 재정 연구](https://github.com/ohhyeongeun/ecos-fiscal-research): 한국은행 ECOS 통계표·항목 선택의 참고 자료입니다.
