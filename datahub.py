@@ -87,6 +87,8 @@ def worldbank(a, fetch):
         raise DataError("Use ordered years between 1960 and 2100.")
     data = fetch(f"https://api.worldbank.org/v2/country/{country}/indicator/{indicator}",
                  {"format":"json", "date":f"{a.start}:{a.end}", "per_page":200})
+    if isinstance(data,list) and len(data)==2 and data[1] is None and isinstance(data[0],dict) and data[0].get("total")==0:
+        return []
     if not isinstance(data, list) or len(data) != 2 or not isinstance(data[1], list):
         raise DataError("World Bank returned no observations or an API error.")
     if int(data[0]["pages"]) > 1:
@@ -362,7 +364,7 @@ def imf(a, fetch):
     years=[str(i) for i in range(a.start,a.end+1)]
     data=fetch(f"https://www.imf.org/external/datamapper/api/v2/{ind}/{c}",{"periods":",".join(years)})
     rows=data["values"][ind].get(c)
-    if rows is None: raise DataError("IMF returned no data for the specified economy.")
+    if rows is None: return []
     meta=data.get("indicators",{}).get(ind,{})
     projection=meta.get("projection-year")
     return [row("imf",ind,y,rows[y],meta.get("unit"),
@@ -502,11 +504,67 @@ def us_yield(a, fetch, raw):
         cursor=(cursor.replace(day=28)+dt.timedelta(days=4)).replace(day=1)
     return rows
 
+def sovereign(a, fetch):
+    c=codes(a.country)
+    if not 1980<=a.start<=a.end<=2100 or a.end-a.start>30:
+        raise DataError("Use an ordered range of at most 31 years since 1980.")
+    specs=json.loads((ROOT/"sovereign_metrics.json").read_text(encoding="utf-8"))
+    if a.metric:
+        wanted=set(a.metric)
+        specs=[s for s in specs if s["id"] in wanted]
+        if len(specs)!=len(wanted):
+            raise DataError("Unknown sovereign metric; see sovereign_metrics.json.")
+    countries = fetch("https://api.worldbank.org/v2/country/"+c,{"format":"json"})
+    if (not isinstance(countries,list) or len(countries)!=2 or not isinstance(countries[1],list)
+            or not any(r.get("id")==c and r.get("region",{}).get("id") not in (None,"","NA") for r in countries[1])):
+        raise DataError("Country/economy code is unknown or is a regional aggregate.")
+    output=[]
+    for spec in specs:
+        provider = spec["provider"]
+        args=argparse.Namespace(country=c,series=spec["series"],start=a.start,end=a.end)
+        try:
+            got=(imf if provider=="imf" else worldbank)(args,fetch)
+        except (DataError, KeyError, ValueError, TypeError, AttributeError, OverflowError):
+            got=None
+        if got is None:
+            raise DataError(f"{provider}/{spec['series']} failed; no partial data exported. Retry or use --metric.")
+        by_year={r["period"]:r for r in got}
+        if len(by_year)!=len(got) or any(
+            not re.fullmatch(r"[0-9]{4}",year) or not a.start<=int(year)<=a.end
+            for year in by_year
+        ):
+            raise DataError("Sovereign source returned duplicate or out-of-range years.")
+        for year in map(str,range(a.start,a.end+1)):
+            obs=by_year.get(year,{})
+            metadata=obs.get("metadata",{})
+            value=obs.get("value")
+            output.append(row(provider,spec["series"],year,value,spec["unit"],**{
+                **metadata,"country":c,"metric":spec["id"],"topic":spec["topic"],"scope":spec["scope"],
+                "coverage":"reported" if value is not None else "not_reported",
+                "vintage_controlled":False
+            }))
+    return output
+
+def sovereign_events(a, fetch):
+    c = None if a.country.upper()=="ALL" else codes(a.country)
+    if a.start or a.end:
+        days(a.start or "1900-01-01",a.end or "2100-12-31",74000)
+    reg=json.loads((ROOT/"sovereign_events.json").read_text(encoding="utf-8"))
+    return [row("sovereign-events",r["id"],r["date"],r["amount_millions"],
+                f"million {r['currency']}" if r["currency"] else None,
+                country=r["country"],event_type=r["type"],actor=r["actor"],
+                program=r.get("program"),scope=r["scope"],source_url=r["source_url"],
+                coverage="selected historical example")
+            for r in reg["events"]
+            if (c is None or r["country"]==c) and (not a.start or r["date"]>=a.start)
+            and (not a.end or r["date"]<=a.end) and (not a.event_type or r["type"]==a.event_type)]
+
+
 RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in (bis,ecb,norges,rba,ecb_yield,jgb,us_yield)}
 
 HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart,fred,boj,boc,bcb,bcra,nbp,nbu,imf,jquants,kosis,treasury)}
 HANDLERS.update(RAW_HANDLERS)
-HANDLERS["kr-stocks"]=kr_stocks
+HANDLERS.update({"kr-stocks":kr_stocks,"sovereign":sovereign,"sovereign-events":sovereign_events})
 FIELDS = ("source","series","period","value","unit","metadata")
 def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
@@ -524,6 +582,18 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
                 p.add_argument("--country",default="KOR")
         elif provider == "binance":
             p.add_argument("symbol")
+        elif provider == "sovereign":
+            p.add_argument("country")
+            p.add_argument("start",type=int)
+            p.add_argument("end",type=int)
+            p.add_argument("--metric",action="append")
+        elif provider == "sovereign-events":
+            p.add_argument("country",nargs="?",default="ALL")
+            p.add_argument("--start")
+            p.add_argument("--end")
+            p.add_argument("--event-type",choices=("payment_suspension_announced",
+                "staff_agreement_announced","program_approved","disbursement_available",
+                "disbursement_recorded","restructuring_agreement_announced"))
         elif provider == "kosis":
             p.add_argument("user_stats_id")
             p.add_argument("frequency",choices=("Y","Q","M"))

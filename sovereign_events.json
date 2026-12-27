@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "coverage": "Selected historical examples only. Missing records do not imply absence. Amounts in millions of stated currency. Not a live alert feed.",
+  "events": [
+    {
+      "id": "lka-2022-external-debt-pause",
+      "country": "LKA",
+      "date": "2022-04-12",
+      "type": "payment_suspension_announced",
+      "actor": "Government of Sri Lanka",
+      "scope": "Normal servicing of affected external public debts was suspended pending restructuring; not all liabilities.",
+      "amount_millions": null,
+      "currency": null,
+      "source_url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/publications/annual_report/2022/en/10_Chapter_06.pdf#page=19"
+    },
+    {
+      "id": "gha-2022-external-debt-pause",
+      "country": "GHA",
+      "date": "2022-12-19",
+      "type": "payment_suspension_announced",
+      "actor": "Ghana Ministry of Finance",
+      "scope": "Suspension on selected external debts, with stated exceptions.",
+      "amount_millions": null,
+      "currency": null,
+      "source_url": "https://mofep.gov.gh/index.php/press-release/2022-12-19/suspension-of-payments-on-selected-external-debts-of-the-government-of-ghana"
+    },
+    {
+      "id": "lka-2023-first-draw-available",
+      "country": "LKA",
+      "date": "2023-03-20",
+      "type": "disbursement_available",
+      "actor": "IMF Executive Board",
+      "program": "EFF",
+      "scope": "Amount made immediately available by Board decision. This row does not certify the transfer date or amount actually drawn.",
+      "amount_millions": "254",
+      "currency": "SDR",
+      "source_url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka"
+    },
+    {
+      "id": "lka-2023-eff-approval",
+      "country": "LKA",
+      "date": "2023-03-20",
+      "type": "program_approved",
+      "actor": "IMF Executive Board",
+      "program": "EFF",
+      "scope": "Full 48-month arrangement approved; not the amount transferred at approval.",
+      "amount_millions": "2286",
+      "currency": "SDR",
+      "source_url": "https://www.imf.org/en/news/articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka"
+    },
+    {
+      "id": "gha-2023-first-draw-available",
+      "country": "GHA",
+      "date": "2023-05-17",
+      "type": "disbursement_available",
+      "actor": "IMF Executive Board",
+      "program": "ECF",
+      "scope": "Amount made immediately available by Board decision. This row does not certify the transfer date or amount actually drawn.",
+      "amount_millions": "451.4",
+      "currency": "SDR",
+      "source_url": "https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana"
+    },
+    {
+      "id": "gha-2023-ecf-approval",
+      "country": "GHA",
+      "date": "2023-05-17",
+      "type": "program_approved",
+      "actor": "IMF Executive Board",
+      "program": "ECF",
+      "scope": "Full 36-month arrangement approved; not the amount transferred at approval.",
+      "amount_millions": "2242",
+      "currency": "SDR",
+      "source_url": "https://www.imf.org/en/news/articles/2023/05/17/pr23151-ghana-imf-executive-board-approves-extended-credit-facility-arrangement-for-ghana"
+    },
+    {
+      "id": "zmb-2023-official-debt-treatment",
+      "country": "ZMB",
+      "date": "2023-06-22",
+      "type": "restructuring_agreement_announced",
+      "actor": "Zambia and Official Creditor Committee",
+      "scope": "Debt treatment under the G20 Common Framework, with China and France co-chairing the committee. This is not a new cash disbursement.",
+      "amount_millions": null,
+      "currency": null,
+      "source_url": "https://www.imf.org/en/news/articles/2023/06/22/pr23235-imf-welcomes-debt-treatment-agreement-reached-by-zambia"
+    }
+  ]
+}

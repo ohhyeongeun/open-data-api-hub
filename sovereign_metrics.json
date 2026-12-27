@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gross_debt_gdp",
+    "provider": "imf",
+    "series": "GGXWDG_NGDP",
+    "unit": "% of GDP",
+    "scope": "general government gross debt",
+    "topic": "public_finance"
+  },
+  {
+    "id": "fiscal_balance_gdp",
+    "provider": "imf",
+    "series": "GGXCNL_NGDP",
+    "unit": "% of GDP",
+    "scope": "general government net lending/borrowing",
+    "topic": "public_finance"
+  },
+  {
+    "id": "primary_balance_gdp",
+    "provider": "imf",
+    "series": "GGXONLB_G01_GDP_PT",
+    "unit": "% of GDP",
+    "scope": "general government primary net lending/borrowing",
+    "topic": "public_finance"
+  },
+  {
+    "id": "expenditure_gdp",
+    "provider": "imf",
+    "series": "G_X_G01_GDP_PT",
+    "unit": "% of GDP",
+    "scope": "general government expenditure",
+    "topic": "public_finance"
+  },
+  {
+    "id": "revenue_gdp",
+    "provider": "imf",
+    "series": "GGR_G01_GDP_PT",
+    "unit": "% of GDP",
+    "scope": "general government revenue",
+    "topic": "public_finance"
+  },
+  {
+    "id": "current_account_gdp",
+    "provider": "worldbank",
+    "series": "BN.CAB.XOKA.GD.ZS",
+    "unit": "% of GDP",
+    "scope": "economy-wide current account balance",
+    "topic": "external_liquidity"
+  },
+  {
+    "id": "official_reserves",
+    "provider": "worldbank",
+    "series": "FI.RES.TOTL.CD",
+    "unit": "USD",
+    "scope": "total reserves including gold",
+    "topic": "external_liquidity"
+  },
+  {
+    "id": "short_term_debt_to_reserves",
+    "provider": "worldbank",
+    "series": "DT.DOD.DSTC.IR.ZS",
+    "unit": "% of total reserves",
+    "scope": "economy-wide short-term external debt divided by total reserves",
+    "topic": "external_liquidity"
+  },
+  {
+    "id": "external_debt_service_to_exports",
+    "provider": "worldbank",
+    "series": "DT.TDS.DECT.EX.ZS",
+    "unit": "% of exports of goods, services and primary income",
+    "scope": "total economy-wide external debt service",
+    "topic": "external_liquidity"
+  },
+  {
+    "id": "ppg_external_debt_stock",
+    "provider": "worldbank",
+    "series": "DT.DOD.DPPG.CD",
+    "unit": "USD",
+    "scope": "public and publicly guaranteed external debt stock",
+    "topic": "external_public_debt"
+  },
+  {
+    "id": "ppg_external_debt_service",
+    "provider": "worldbank",
+    "series": "DT.TDS.DPPG.CD",
+    "unit": "USD",
+    "scope": "public and publicly guaranteed external debt service flows",
+    "topic": "external_public_debt"
+  },
+  {
+    "id": "imf_credit_stock",
+    "provider": "worldbank",
+    "series": "DT.DOD.DIMF.CD",
+    "unit": "USD",
+    "scope": "use of IMF credit: outstanding stock, not new commitment or disbursement",
+    "topic": "official_financing"
+  }
+]

@@ -12,3 +12,9 @@
 - BIS historical sample: 78 monthly rows across 39 series for Jan–Feb 2024. That sample does not represent the maximum available coverage. BIS REST returned 503 during testing, but the official CSV ZIP returned 200 and parsed successfully.
 - New key-authenticated clients (FRED, J-Quants, FSC/KRX and KOSIS) were tested with synthetic response shapes; no user tokens were obtained or used. No provider dataset or live credentials are published.
 - Official reference URLs describe access choices; reference listings do not promise that their endpoints were live-tested.
+
+## Sovereign public finance
+
+- 41 offline tests passed. Eight new tests cover point missingness, blocking partial exports on provider error, scope and aggregate checks, separation of approved arrangements from amounts made available, and CSV reproducibility.
+- Live 2020–2024 profile requests: Ghana and Sri Lanka reported all 60 metric-year values each. Korea reported 35 of 60, with the remaining 25 explicitly emitted as unreported; no zeros were imputed. These are checks of provider responses, not an assessment of sovereign risk.
+- Seven selected event rows cite public announcements from the relevant government, central bank or IMF; no row asserts a disbursement was received when the source states only that it was made available.

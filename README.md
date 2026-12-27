@@ -1,11 +1,12 @@
 # Open Data API Hub
 
-[English](README.en.md) · [简体中文](README.zh-CN.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md)
+[English](README.en.md) · [简体中文](README.zh-CN.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md)
 
-금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 88개 중 25개를 이 도구에서 직접 조회할 수 있습니다.
+금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 98개 중 27개를 이 도구에서 직접 조회할 수 있습니다.
 
 | 실행 명령 | 데이터 | 인증 |
 |---|---|---|
+| `sovereign`, `sovereign-events` | 국가 재정·외채 지표 및 지급중단/IMF/채무조정 공개 사례 | 없음 |
 | `bis` | 40개 이상 경제권의 중앙은행 정책금리 일별·월말 | 없음, BIS 공식 ZIP |
 | `imf` | IMF DataMapper v2 연간 경제 지표(전망 포함 가능) | 없음 |
 | `fred` | 미국 거시·금융 통계, 선택한 ALFRED 빈티지 | `FRED_API_KEY` |
