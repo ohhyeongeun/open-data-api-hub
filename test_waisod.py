@@ -135,7 +135,8 @@ class WaisodTests(unittest.TestCase):
             {"WAISOD_AUTHORIZATION": "synthetic\tvalue"},
             {"WAISOD_AUTHORIZATION": "synthetic\x7fvalue"},
             {"WAISOD_AUTHORIZATION": "합성"},
-            {"WAISOD_AUTHORIZATION": "x" * 100000},
+            # Exceed the application's 8192-character cap while fitting Windows' environment limit.
+            {"WAISOD_AUTHORIZATION": "x" * 8193},
         )
         for env in invalid:
             with self.subTest(env_name=next(iter(env)), size=len(next(iter(env.values())))):
