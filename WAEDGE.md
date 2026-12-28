@@ -13,6 +13,8 @@ python datahub.py --format csv waedge-news --category 국내 --limit 20 > waedge
 
 ## 계정과 데이터 권한이 필요한 것: 주식·호가
 
+2026-12-28에 로그인 후 WAISOD 카탈로그와 공식 API Viewer를 확인했습니다. Viewer가 공개한 `oapi.waiker.ai`의 종목 기본정보·종가·재무제표 경로로 [WAISOD 클라이언트 3개](WAISOD.md)를 추가했습니다. [카탈로그 143개 문서 목록](WAISOD-CATALOG.md)은 별도로 제공합니다. 개인 키를 사용한 실서버 호출과 각 상품의 데이터 이용 권한은 미검증이며, API 상품과 BookViewer 구독의 권한을 동일하게 취급하지 않습니다.
+
 | 경로 | 확인한 사항 |
 |---|---|
 | [WAEDGE Nasdaq BookViewer](https://www.nasdaq.com/products/data/equities/nasdaq-bookviewer) | Nasdaq TotalView 기반 화면. 해당 웹 화면에서 시세를 자동 수집하는 공개 API나 재사용 가능한 내보내기 권한은 확인하지 못했습니다. 화면에 보이는 가격을 긁는 코드는 넣지 않았습니다. |

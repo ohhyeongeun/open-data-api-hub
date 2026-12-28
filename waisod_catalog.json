@@ -1,0 +1,933 @@
+{
+  "schema_version": 1,
+  "provider": "WAISOD AI",
+  "documentation_version": "2.4.0",
+  "checked_at": "2026-12-28",
+  "timezone": "Asia/Seoul",
+  "source_url": "https://www.waisod.ai/developer?innerPath=/en/docs/api-guide/basic-common-identifier-ticker-history-list",
+  "verification": "Navigation labels, category membership and documentation links observed. Individual API contracts were not all reviewed. This registry contains documentation references, not executable request URLs or market observations.",
+  "entry_count": 143,
+  "categories": [
+    {
+      "id": "entity-identification-and-linkage",
+      "title": "Entity identification & linkage",
+      "count": 17,
+      "entries": [
+        {
+          "id": "basic-common-identifier-ticker-history-list",
+          "title": "Ticker Change History",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-ticker-history-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-identifier-change-history-list",
+          "title": "Identifier Change History",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-change-history-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-listing-status-change-list",
+          "title": "Listing Status Change",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-listing-status-change-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-company-name-history-list",
+          "title": "Company Name Change History",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-company-name-history-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-identifier-wic-list",
+          "title": "WIC",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-wic-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-identifier-ticker-list",
+          "title": "Ticker",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-ticker-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-identifier-isin-list",
+          "title": "ISIN",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-isin-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-identifier-cusip-list",
+          "title": "CUSIP",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-cusip-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-common-identifier-ric-list",
+          "title": "RIC",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-ric-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-taxonomy-theme-mapping-list",
+          "title": "Theme",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-theme-mapping-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-taxonomy-industry-list",
+          "title": "Industry taxonomy",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-industry-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-taxonomy-gics-list",
+          "title": "GICS",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-gics-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-taxonomy-ksic-list",
+          "title": "KSIC",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-ksic-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-relation-similar-embedding-list",
+          "title": "Similar Companies (3D Embedding)",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-relation-similar-embedding-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-relation-peer-list",
+          "title": "Peer",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-relation-peer-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-relation-supply-chain-list",
+          "title": "Supply Chain",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-relation-supply-chain-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-relation-competitor-list",
+          "title": "Competitor",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-relation-competitor-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "market-trading",
+      "title": "Market trading",
+      "count": 18,
+      "entries": [
+        {
+          "id": "basic-price-ohlcv-list-by-date",
+          "title": "OHLCV",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-price-ohlcv-list-by-date",
+          "status": "reference"
+        },
+        {
+          "id": "basic-price-eod-list-by-date",
+          "title": "EOD",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-price-eod-list-by-date",
+          "status": "reference"
+        },
+        {
+          "id": "basic-price-historical-list-by-date",
+          "title": "Historical",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-price-historical-list-by-date",
+          "status": "reference"
+        },
+        {
+          "id": "basic-price-intraday-list",
+          "title": "Intraday",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-price-intraday-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-price-tick-list",
+          "title": "Tick",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-price-tick-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-orderbook-totalview-list",
+          "title": "TotalView",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-orderbook-totalview-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-orderbook-itch-list",
+          "title": "ITCH",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-orderbook-itch-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-orderbook-noii-list",
+          "title": "NOII",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-orderbook-noii-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-quote-nbbo-list",
+          "title": "NBBO",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-quote-nbbo-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-orderbook-depth-list",
+          "title": "Depth",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-orderbook-depth-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-orderbook-omnibook-list",
+          "title": "OmniBook Pro",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-orderbook-omnibook-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-orderbook-participant-list",
+          "title": "Market Participant",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-orderbook-participant-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-market-mpid-list",
+          "title": "MPID",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-market-mpid-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-short-interest-list-by-updated",
+          "title": "Short Interest",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-short-interest-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-securities-lending-balance-list",
+          "title": "Securities Lending Balance",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-securities-lending-balance-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-market-metric-volatility-list",
+          "title": "Volatility",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-market-metric-volatility-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-market-metric-beta-list",
+          "title": "Beta",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-market-metric-beta-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-market-metric-liquidity-list",
+          "title": "Liquidity",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-market-metric-liquidity-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "financials-and-valuation",
+      "title": "Financials & valuation",
+      "count": 14,
+      "entries": [
+        {
+          "id": "basic-financial-balance-sheet-list",
+          "title": "BS",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-balance-sheet-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-income-statement-list",
+          "title": "IS",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-income-statement-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-cash-flow-list",
+          "title": "CF",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-cash-flow-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-footnotes-list",
+          "title": "Footnotes",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-footnotes-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-ratio-profitability-list",
+          "title": "Profitability",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-profitability-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-ratio-stability-list",
+          "title": "Stability",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-stability-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-ratio-growth-list",
+          "title": "Growth",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-growth-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-ratio-activity-list",
+          "title": "Activity",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-activity-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-earnings-list-by-reported",
+          "title": "Earnings",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-earnings-list-by-reported",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-business-segment-list",
+          "title": "Business Segment",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-business-segment-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-transcript-list",
+          "title": "Transcript",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-transcript-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-financial-operating-metric-list",
+          "title": "KPI",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-financial-operating-metric-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-esg-score-list",
+          "title": "ESG",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-esg-score-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-sentiment-market-list",
+          "title": "Sentiment",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-sentiment-market-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "estimates",
+      "title": "Estimates",
+      "count": 14,
+      "entries": [
+        {
+          "id": "basic-estimate-consensus-list",
+          "title": "Consensus",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-consensus-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-revision-list",
+          "title": "Revision",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-revision-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-mean-list",
+          "title": "Mean",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-mean-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-median-list",
+          "title": "Median",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-median-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-dispersion-list",
+          "title": "Dispersion",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-dispersion-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-guidance-list",
+          "title": "Guidance",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-guidance-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-revenue-list",
+          "title": "Revenue",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-revenue-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-estimate-eps-list",
+          "title": "EPS",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-estimate-eps-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-guidance-capex-list",
+          "title": "Company CAPEX outlook",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-guidance-capex-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-kpi-operating-list",
+          "title": "Operating KPI",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-kpi-operating-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-kpi-segment-list",
+          "title": "Segment KPI",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-kpi-segment-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-kpi-consensus-list",
+          "title": "KPI Consensus",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-kpi-consensus-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-earnings-surprise-list",
+          "title": "Actual vs. Consensus Gap",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-earnings-surprise-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-price-reaction-list",
+          "title": "Price Reaction",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-price-reaction-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "corporate-actions-and-disclosures",
+      "title": "Corporate actions & disclosures",
+      "count": 20,
+      "entries": [
+        {
+          "id": "basic-filing-dart-list-by-reported",
+          "title": "DART",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-filing-dart-list-by-reported",
+          "status": "reference"
+        },
+        {
+          "id": "basic-filing-edgar-list-by-reported",
+          "title": "EDGAR",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-filing-edgar-list-by-reported",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-dividend-list",
+          "title": "Cash Dividend",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-dividend-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-buyback-list",
+          "title": "Share Buyback",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-buyback-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-share-cancellation-list",
+          "title": "Share Cancellation",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-share-cancellation-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-filing-list-by-reported",
+          "title": "Periodic·current disclosures",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-filing-list-by-reported",
+          "status": "reference"
+        },
+        {
+          "id": "basic-governance-management-change-list",
+          "title": "Management Change",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-governance-management-change-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-governance-board-list",
+          "title": "Board of Directors",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-governance-board-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-governance-insider-major-holder-list",
+          "title": "Insider · Major Holder Transactions",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-governance-insider-major-holder-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-legal-litigation-list",
+          "title": "Litigation",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-legal-litigation-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-legal-regulatory-list",
+          "title": "Regulatory & Sanctions",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-legal-regulatory-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-split-list",
+          "title": "Stock Split",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-split-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-merger-list",
+          "title": "M&A · Merger",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-merger-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-spinoff-list",
+          "title": "Spin-off",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-spinoff-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-split-off-list",
+          "title": "Spin-off",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-split-off-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-rights-issue-list",
+          "title": "Rights Issue",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-rights-issue-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-bonus-issue-list",
+          "title": "Bonus Issue",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-bonus-issue-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-capital-reduction-list",
+          "title": "Capital Reduction",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-capital-reduction-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-ipo-list",
+          "title": "Listing",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-ipo-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-corporate-action-delisting-list",
+          "title": "Delisting",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-delisting-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "ownership-and-flows",
+      "title": "Ownership & flows",
+      "count": 12,
+      "entries": [
+        {
+          "id": "basic-insider-transaction-list-by-updated",
+          "title": "Insider Transaction",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-insider-transaction-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-political-transaction-list-by-updated",
+          "title": "Politician Transaction",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-political-transaction-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-major-holder-transaction-list-by-updated",
+          "title": "Major Holder Transaction",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-major-holder-transaction-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-institution-stock-transaction-list-by-updated",
+          "title": "Institutional Investor",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-institution-stock-transaction-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-flow-foreign-list",
+          "title": "Foreign Trading Flow",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-flow-foreign-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-flow-member-firm-list",
+          "title": "Member firm trading",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-flow-member-firm-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-holding-13-f-list-by-reported",
+          "title": "13F",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-holding-13-f-list-by-reported",
+          "status": "reference"
+        },
+        {
+          "id": "basic-holding-fund-list-by-updated",
+          "title": "Fund Holdings",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-holding-fund-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-institution-target-transaction-list-by-updated",
+          "title": "Manager Changes",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-institution-target-transaction-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-major-holder-status-list-by-updated",
+          "title": "Major Shareholder",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-major-holder-status-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-voting-authority-list-by-reported",
+          "title": "Voting Authority",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-voting-authority-list-by-reported",
+          "status": "reference"
+        },
+        {
+          "id": "basic-ownership-cross-holding-list",
+          "title": "Cross-holding",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-ownership-cross-holding-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Events",
+      "count": 13,
+      "entries": [
+        {
+          "id": "basic-news-reuters-list-by-updated",
+          "title": "News",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-news-reuters-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-news-press-release-list-by-updated",
+          "title": "Press release",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-news-press-release-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-news-media-list-by-updated",
+          "title": "Media",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-news-media-list-by-updated",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-conference-call-list",
+          "title": "Conference Call",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-conference-call-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-transcript-list",
+          "title": "Transcript",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-transcript-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-ir-list",
+          "title": "IR Materials",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-ir-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-product-launch-list",
+          "title": "New Product",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-product-launch-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-partnership-list",
+          "title": "Partnership",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-partnership-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-order-contract-list",
+          "title": "Orders & Contracts",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-order-contract-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-business-expansion-list",
+          "title": "Business Expansion",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-business-expansion-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-regulation-list",
+          "title": "Regulatory Sanctions",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-regulation-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-litigation-list",
+          "title": "Litigation",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-litigation-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-event-recall-list",
+          "title": "Recall",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-event-recall-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "cross-asset",
+      "title": "Cross-asset",
+      "count": 18,
+      "entries": [
+        {
+          "id": "basic-fx-rate-list",
+          "title": "FX Rate",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-fx-rate-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-rate-short-term-list",
+          "title": "Short-term Rates",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-rate-short-term-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-rate-long-term-list",
+          "title": "Long-term rates",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-rate-long-term-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-rate-term-structure-list",
+          "title": "Term Structure",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-rate-term-structure-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-fixed-income-govt-bond-list",
+          "title": "Government Bond",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-fixed-income-govt-bond-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-fixed-income-spread-list",
+          "title": "Spread",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-fixed-income-spread-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-fixed-income-corporate-bond-list",
+          "title": "Corporate Bond",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-fixed-income-corporate-bond-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-credit-rating-list",
+          "title": "Credit Rating",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-credit-rating-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-credit-cds-list",
+          "title": "CDS",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-credit-cds-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-derivative-option-list",
+          "title": "Options",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-derivative-option-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-derivative-future-list",
+          "title": "Futures",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-derivative-future-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-derivative-irs-list",
+          "title": "Swap",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-derivative-irs-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-derivative-implied-volatility-list",
+          "title": "IV",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-derivative-implied-volatility-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-derivative-greeks-list",
+          "title": "Greeks",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-derivative-greeks-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-commodity-spot-list",
+          "title": "Spot",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-commodity-spot-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-commodity-future-list",
+          "title": "Futures",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-commodity-future-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-commodity-inventory-list",
+          "title": "Inventory",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-commodity-inventory-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-commodity-supply-demand-list",
+          "title": "Supply & Demand",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-commodity-supply-demand-list",
+          "status": "reference"
+        }
+      ]
+    },
+    {
+      "id": "macro",
+      "title": "Macro",
+      "count": 17,
+      "entries": [
+        {
+          "id": "basic-macro-indicator-gdp-list",
+          "title": "GDP",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-gdp-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-indicator-cpi-list",
+          "title": "CPI",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-cpi-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-indicator-employment-list",
+          "title": "Employment",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-employment-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-indicator-pmi-list",
+          "title": "PMI",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-pmi-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-indicator-industrial-production-list",
+          "title": "Industrial Production",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-industrial-production-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-fomc-list",
+          "title": "FOMC",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-fomc-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-fedwatch-list",
+          "title": "FedWatch",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-fedwatch-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-dot-plot-list",
+          "title": "Dot Plot",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-dot-plot-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-bok-rate-list",
+          "title": "BOK",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-bok-rate-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-fed-speech-list",
+          "title": "Fed remarks",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-fed-speech-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-fomc-statement-list",
+          "title": "FOMC statements",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-fomc-statement-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-bok-speech-list",
+          "title": "BOK Statements",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-bok-speech-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-central-bank-list",
+          "title": "Central Bank Commentary",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-central-bank-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-growth-gdp-list",
+          "title": "Business Cycle (GDP)",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-growth-gdp-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-inflation-cpi-list",
+          "title": "Prices (CPI)",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-inflation-cpi-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-employment-list",
+          "title": "Employment",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-employment-list",
+          "status": "reference"
+        },
+        {
+          "id": "basic-macro-pmi-list",
+          "title": "PMI",
+          "docs": "https://document.waiker.ai/en/docs/api-guide/basic-macro-pmi-list",
+          "status": "reference"
+        }
+      ]
+    }
+  ]
+}

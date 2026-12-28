@@ -733,10 +733,156 @@ def twelve_equity(a, fetch):
                 volume=number(r.get("volume")),scope="provider plan/license applies; no implied adjustment convention")
             for r in data["values"]]
 
+WAISOD_ORIGIN = "https://oapi.waiker.ai"
+WAISOD_WINDOW = "provider-returned window; full history not guaranteed"
+WAISOD_SECURITY_FIELDS = (
+    "ticker", "securityName", "securityNameKo", "headQuarterCountryCode",
+    "exchangeCountryCode", "isin", "sedol", "cusip", "ric", "cik",
+    "economicSector", "businessSector", "industryGroup", "industry", "subIndustry",
+    "listingStatus", "foundationDt", "listedDt", "delistedDt", "exchange", "exchangeKo",
+    "listedMarket", "listedMarketKo", "lsegListedMarketCode", "lsegListedMarket",
+)
+WAISOD_PRICE_FIELDS = (
+    "close", "open", "high", "low", "closeAdj", "openAdj", "highAdj", "lowAdj",
+    "closeDivAdj", "openDivAdj", "highDivAdj", "lowDivAdj", "volume",
+)
+
+def waisod_headers():
+    product_key = key("WAISOD_PRODUCT_KEY")
+    authorization = os.environ.get("WAISOD_AUTHORIZATION", "")
+    # This is the exact provider-issued Authorization value, not a key in a URL.
+    if (not 1 <= len(authorization) <= 8192 or authorization != authorization.strip()
+            or any(ord(c) < 32 or ord(c) > 126 for c in authorization)):
+        raise DataError("Set WAISOD_AUTHORIZATION to your provider-issued Authorization header value.")
+    return {"Waiker-Product-Key": product_key, "Authorization": authorization}
+
+def waisod_records(payload):
+    """Accept a v1 data array or a complete, documented success envelope."""
+    if isinstance(payload, list):
+        records = payload
+    elif isinstance(payload, dict):
+        allowed = {"code", "status", "message", "timestamp", "data",
+                   "page", "size", "totalPage", "totalCount"}
+        if (set(payload) - allowed or payload.get("code") != "OK"
+                or type(payload.get("status")) is not int or payload["status"] != 200
+                or payload.get("message") != "SUCCESS"):
+            raise DataError("WAISOD rejected the request or returned an unsupported response envelope.")
+        records = payload.get("data")
+        paging = {"page", "size", "totalPage", "totalCount"}
+        if paging.intersection(payload):
+            if (not paging.issubset(payload)
+                    or any(type(payload[k]) is not int for k in paging)
+                    or not isinstance(records, list)
+                    or payload["page"] not in (0, 1) or payload["size"] < 1
+                    or payload["totalPage"] not in (0, 1)
+                    or (payload["totalPage"] == 0 and records)
+                    or payload["totalCount"] != len(records)
+                    or payload["size"] < len(records)):
+                raise DataError("WAISOD returned a paginated or incomplete result; refusing partial output.")
+    else:
+        raise DataError("WAISOD returned an unsupported response shape.")
+    if not isinstance(records, list) or any(not isinstance(r, dict) for r in records):
+        raise DataError("WAISOD did not return a list of records.")
+    return records
+
+def waisod_symbol(value):
+    return period(value.upper(), r"[A-Z0-9][A-Z0-9._:-]{0,63}", "WAISOD ticker")
+
+def waisod_get(path, symbol, fetch):
+    records = waisod_records(fetch(WAISOD_ORIGIN + path, {"ticker": symbol}, headers=waisod_headers()))
+    for record in records:
+        if not isinstance(record.get("ticker"), str) or record["ticker"].upper() != symbol:
+            raise DataError("WAISOD returned a different or missing ticker.")
+    return records
+
+def waisod_date(value):
+    if not isinstance(value, str):
+        raise DataError("WAISOD returned an invalid observation date.")
+    try:
+        parsed = dt.date.fromisoformat(value)
+    except ValueError:
+        raise DataError("WAISOD returned an invalid observation date.") from None
+    if parsed.isoformat() != value:
+        raise DataError("WAISOD returned an invalid observation date.")
+    return value
+
+def waisod_security(a, fetch):
+    symbol = waisod_symbol(a.ticker)
+    records = waisod_get("/v1/basic/common/security/master", symbol, fetch)
+    checked = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    out = []
+    for record in records:
+        if "securityName" not in record:
+            raise DataError("WAISOD returned an incomplete security-master record.")
+        details = {field: record.get(field) for field in WAISOD_SECURITY_FIELDS}
+        for field, value in details.items():
+            expected = bool if field == "listingStatus" else str
+            if value is not None and not isinstance(value, expected):
+                raise DataError("WAISOD returned an invalid security-master field.")
+        out.append(row("waisod-security", symbol, checked, None, None, **details,
+                       date_basis="retrieval time; not a historical as-of date",
+                       scope="current security-master snapshot; no point-in-time guarantee"))
+    return out
+
+def waisod_prices(a, fetch):
+    symbol = waisod_symbol(a.ticker)
+    start, end = getattr(a, "start", None), getattr(a, "end", None)
+    if (start is None) != (end is None):
+        raise DataError("Provide both --start and --end for a local date filter.")
+    if start is not None:
+        try:
+            first, last = dt.date.fromisoformat(start), dt.date.fromisoformat(end)
+        except (TypeError, ValueError):
+            raise DataError("Use ordered YYYY-MM-DD dates for the local filter.") from None
+        if first.isoformat() != start or last.isoformat() != end or first > last:
+            raise DataError("Use ordered YYYY-MM-DD dates for the local filter.")
+    field = getattr(a, "field", "close")
+    if field not in ("close", "closeAdj", "closeDivAdj"):
+        raise DataError("Choose close, closeAdj or closeDivAdj for the price field.")
+    records = waisod_get("/v1/basic/common/close-price", symbol, fetch)
+    out, seen = [], set()
+    for record in records:
+        date = waisod_date(record.get("tradeDate"))
+        if date in seen:
+            raise DataError("WAISOD returned duplicate price dates; refusing ambiguous observations.")
+        seen.add(date)
+        if field not in record:
+            raise DataError("WAISOD did not return the selected price field.")
+        values = {name: number(record.get(name)) for name in WAISOD_PRICE_FIELDS}
+        if start is not None and not start <= date <= end:
+            continue
+        out.append(row("waisod-prices", symbol, date, values[field], None, **values,
+                       ticker=record["ticker"], field=field, currency=None,
+                       date_basis="provider tradeDate", scope=WAISOD_WINDOW,
+                       local_filter_start=start, local_filter_end=end))
+    return out
+
+def waisod_financials(a, fetch):
+    symbol = waisod_symbol(a.ticker)
+    records = waisod_get("/v1/basic/common/financial-statement", symbol, fetch)
+    out = []
+    for record in records:
+        date = waisod_date(record.get("issuedDt"))
+        ledger = record.get("ledgerAccount")
+        if (not isinstance(ledger, (str, int)) or isinstance(ledger, bool)
+                or not str(ledger).strip() or "valueAccount" not in record):
+            raise DataError("WAISOD returned an invalid financial-statement record.")
+        details = {field: record.get(field) for field in
+                   ("statement", "currency", "filingLink", "filingType")}
+        if any(value is not None and not isinstance(value, str) for value in details.values()):
+            raise DataError("WAISOD returned an invalid financial-statement field.")
+        out.append(row("waisod-financials", f"{symbol}:{details['statement'] or ''}:{ledger}",
+                       date, record["valueAccount"], None, ticker=record["ticker"],
+                       ledgerAccount=str(ledger), **details, measure="valueAccount",
+                       date_basis="provider issuedDt; not a fiscal period or point-in-time guarantee",
+                       scope=WAISOD_WINDOW))
+    return out
+
 HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart,fred,boj,boc,bcb,bcra,nbp,nbu,imf,jquants,kosis,treasury)}
 HANDLERS.update(RAW_HANDLERS)
 HANDLERS.update({"kr-stocks":kr_stocks,"sovereign":sovereign,"sovereign-events":sovereign_events})
 HANDLERS.update({f.__name__.replace("_","-"):f for f in (hardware_ppi,azure_gpu,deribit,cftc_cot,eia_oil,twelve_equity)})
+HANDLERS.update({f.__name__.replace("_", "-"):f for f in (waisod_security,waisod_prices,waisod_financials)})
 FIELDS = ("source","series","period","value","unit","metadata")
 def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
@@ -775,6 +921,12 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             p.add_argument("end")
         elif provider == "binance":
             p.add_argument("symbol")
+        elif provider in ("waisod-security", "waisod-prices", "waisod-financials"):
+            p.add_argument("ticker")
+            if provider == "waisod-prices":
+                p.add_argument("--field", choices=("close", "closeAdj", "closeDivAdj"), default="close")
+                p.add_argument("--start", help="Local inclusive filter on returned tradeDate; requires --end")
+                p.add_argument("--end", help="Local inclusive filter on returned tradeDate; requires --start")
         elif provider == "waedge-news":
             p.add_argument("--limit",type=int,default=20)
             p.add_argument("--category")

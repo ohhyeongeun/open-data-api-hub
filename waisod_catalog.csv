@@ -1,0 +1,144 @@
+category,id,title,docs,status
+entity-identification-and-linkage,basic-common-identifier-ticker-history-list,Ticker Change History,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-ticker-history-list,reference
+entity-identification-and-linkage,basic-common-identifier-change-history-list,Identifier Change History,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-change-history-list,reference
+entity-identification-and-linkage,basic-common-listing-status-change-list,Listing Status Change,https://document.waiker.ai/en/docs/api-guide/basic-common-listing-status-change-list,reference
+entity-identification-and-linkage,basic-common-company-name-history-list,Company Name Change History,https://document.waiker.ai/en/docs/api-guide/basic-common-company-name-history-list,reference
+entity-identification-and-linkage,basic-common-identifier-wic-list,WIC,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-wic-list,reference
+entity-identification-and-linkage,basic-common-identifier-ticker-list,Ticker,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-ticker-list,reference
+entity-identification-and-linkage,basic-common-identifier-isin-list,ISIN,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-isin-list,reference
+entity-identification-and-linkage,basic-common-identifier-cusip-list,CUSIP,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-cusip-list,reference
+entity-identification-and-linkage,basic-common-identifier-ric-list,RIC,https://document.waiker.ai/en/docs/api-guide/basic-common-identifier-ric-list,reference
+entity-identification-and-linkage,basic-taxonomy-theme-mapping-list,Theme,https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-theme-mapping-list,reference
+entity-identification-and-linkage,basic-taxonomy-industry-list,Industry taxonomy,https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-industry-list,reference
+entity-identification-and-linkage,basic-taxonomy-gics-list,GICS,https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-gics-list,reference
+entity-identification-and-linkage,basic-taxonomy-ksic-list,KSIC,https://document.waiker.ai/en/docs/api-guide/basic-taxonomy-ksic-list,reference
+entity-identification-and-linkage,basic-relation-similar-embedding-list,Similar Companies (3D Embedding),https://document.waiker.ai/en/docs/api-guide/basic-relation-similar-embedding-list,reference
+entity-identification-and-linkage,basic-relation-peer-list,Peer,https://document.waiker.ai/en/docs/api-guide/basic-relation-peer-list,reference
+entity-identification-and-linkage,basic-relation-supply-chain-list,Supply Chain,https://document.waiker.ai/en/docs/api-guide/basic-relation-supply-chain-list,reference
+entity-identification-and-linkage,basic-relation-competitor-list,Competitor,https://document.waiker.ai/en/docs/api-guide/basic-relation-competitor-list,reference
+market-trading,basic-price-ohlcv-list-by-date,OHLCV,https://document.waiker.ai/en/docs/api-guide/basic-price-ohlcv-list-by-date,reference
+market-trading,basic-price-eod-list-by-date,EOD,https://document.waiker.ai/en/docs/api-guide/basic-price-eod-list-by-date,reference
+market-trading,basic-price-historical-list-by-date,Historical,https://document.waiker.ai/en/docs/api-guide/basic-price-historical-list-by-date,reference
+market-trading,basic-price-intraday-list,Intraday,https://document.waiker.ai/en/docs/api-guide/basic-price-intraday-list,reference
+market-trading,basic-price-tick-list,Tick,https://document.waiker.ai/en/docs/api-guide/basic-price-tick-list,reference
+market-trading,basic-orderbook-totalview-list,TotalView,https://document.waiker.ai/en/docs/api-guide/basic-orderbook-totalview-list,reference
+market-trading,basic-orderbook-itch-list,ITCH,https://document.waiker.ai/en/docs/api-guide/basic-orderbook-itch-list,reference
+market-trading,basic-orderbook-noii-list,NOII,https://document.waiker.ai/en/docs/api-guide/basic-orderbook-noii-list,reference
+market-trading,basic-quote-nbbo-list,NBBO,https://document.waiker.ai/en/docs/api-guide/basic-quote-nbbo-list,reference
+market-trading,basic-orderbook-depth-list,Depth,https://document.waiker.ai/en/docs/api-guide/basic-orderbook-depth-list,reference
+market-trading,basic-orderbook-omnibook-list,OmniBook Pro,https://document.waiker.ai/en/docs/api-guide/basic-orderbook-omnibook-list,reference
+market-trading,basic-orderbook-participant-list,Market Participant,https://document.waiker.ai/en/docs/api-guide/basic-orderbook-participant-list,reference
+market-trading,basic-market-mpid-list,MPID,https://document.waiker.ai/en/docs/api-guide/basic-market-mpid-list,reference
+market-trading,basic-short-interest-list-by-updated,Short Interest,https://document.waiker.ai/en/docs/api-guide/basic-short-interest-list-by-updated,reference
+market-trading,basic-securities-lending-balance-list,Securities Lending Balance,https://document.waiker.ai/en/docs/api-guide/basic-securities-lending-balance-list,reference
+market-trading,basic-market-metric-volatility-list,Volatility,https://document.waiker.ai/en/docs/api-guide/basic-market-metric-volatility-list,reference
+market-trading,basic-market-metric-beta-list,Beta,https://document.waiker.ai/en/docs/api-guide/basic-market-metric-beta-list,reference
+market-trading,basic-market-metric-liquidity-list,Liquidity,https://document.waiker.ai/en/docs/api-guide/basic-market-metric-liquidity-list,reference
+financials-and-valuation,basic-financial-balance-sheet-list,BS,https://document.waiker.ai/en/docs/api-guide/basic-financial-balance-sheet-list,reference
+financials-and-valuation,basic-financial-income-statement-list,IS,https://document.waiker.ai/en/docs/api-guide/basic-financial-income-statement-list,reference
+financials-and-valuation,basic-financial-cash-flow-list,CF,https://document.waiker.ai/en/docs/api-guide/basic-financial-cash-flow-list,reference
+financials-and-valuation,basic-financial-footnotes-list,Footnotes,https://document.waiker.ai/en/docs/api-guide/basic-financial-footnotes-list,reference
+financials-and-valuation,basic-financial-ratio-profitability-list,Profitability,https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-profitability-list,reference
+financials-and-valuation,basic-financial-ratio-stability-list,Stability,https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-stability-list,reference
+financials-and-valuation,basic-financial-ratio-growth-list,Growth,https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-growth-list,reference
+financials-and-valuation,basic-financial-ratio-activity-list,Activity,https://document.waiker.ai/en/docs/api-guide/basic-financial-ratio-activity-list,reference
+financials-and-valuation,basic-earnings-list-by-reported,Earnings,https://document.waiker.ai/en/docs/api-guide/basic-earnings-list-by-reported,reference
+financials-and-valuation,basic-financial-business-segment-list,Business Segment,https://document.waiker.ai/en/docs/api-guide/basic-financial-business-segment-list,reference
+financials-and-valuation,basic-financial-transcript-list,Transcript,https://document.waiker.ai/en/docs/api-guide/basic-financial-transcript-list,reference
+financials-and-valuation,basic-financial-operating-metric-list,KPI,https://document.waiker.ai/en/docs/api-guide/basic-financial-operating-metric-list,reference
+financials-and-valuation,basic-esg-score-list,ESG,https://document.waiker.ai/en/docs/api-guide/basic-esg-score-list,reference
+financials-and-valuation,basic-sentiment-market-list,Sentiment,https://document.waiker.ai/en/docs/api-guide/basic-sentiment-market-list,reference
+estimates,basic-estimate-consensus-list,Consensus,https://document.waiker.ai/en/docs/api-guide/basic-estimate-consensus-list,reference
+estimates,basic-estimate-revision-list,Revision,https://document.waiker.ai/en/docs/api-guide/basic-estimate-revision-list,reference
+estimates,basic-estimate-mean-list,Mean,https://document.waiker.ai/en/docs/api-guide/basic-estimate-mean-list,reference
+estimates,basic-estimate-median-list,Median,https://document.waiker.ai/en/docs/api-guide/basic-estimate-median-list,reference
+estimates,basic-estimate-dispersion-list,Dispersion,https://document.waiker.ai/en/docs/api-guide/basic-estimate-dispersion-list,reference
+estimates,basic-estimate-guidance-list,Guidance,https://document.waiker.ai/en/docs/api-guide/basic-estimate-guidance-list,reference
+estimates,basic-estimate-revenue-list,Revenue,https://document.waiker.ai/en/docs/api-guide/basic-estimate-revenue-list,reference
+estimates,basic-estimate-eps-list,EPS,https://document.waiker.ai/en/docs/api-guide/basic-estimate-eps-list,reference
+estimates,basic-guidance-capex-list,Company CAPEX outlook,https://document.waiker.ai/en/docs/api-guide/basic-guidance-capex-list,reference
+estimates,basic-kpi-operating-list,Operating KPI,https://document.waiker.ai/en/docs/api-guide/basic-kpi-operating-list,reference
+estimates,basic-kpi-segment-list,Segment KPI,https://document.waiker.ai/en/docs/api-guide/basic-kpi-segment-list,reference
+estimates,basic-kpi-consensus-list,KPI Consensus,https://document.waiker.ai/en/docs/api-guide/basic-kpi-consensus-list,reference
+estimates,basic-earnings-surprise-list,Actual vs. Consensus Gap,https://document.waiker.ai/en/docs/api-guide/basic-earnings-surprise-list,reference
+estimates,basic-event-price-reaction-list,Price Reaction,https://document.waiker.ai/en/docs/api-guide/basic-event-price-reaction-list,reference
+corporate-actions-and-disclosures,basic-filing-dart-list-by-reported,DART,https://document.waiker.ai/en/docs/api-guide/basic-filing-dart-list-by-reported,reference
+corporate-actions-and-disclosures,basic-filing-edgar-list-by-reported,EDGAR,https://document.waiker.ai/en/docs/api-guide/basic-filing-edgar-list-by-reported,reference
+corporate-actions-and-disclosures,basic-corporate-action-dividend-list,Cash Dividend,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-dividend-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-buyback-list,Share Buyback,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-buyback-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-share-cancellation-list,Share Cancellation,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-share-cancellation-list,reference
+corporate-actions-and-disclosures,basic-filing-list-by-reported,Periodic·current disclosures,https://document.waiker.ai/en/docs/api-guide/basic-filing-list-by-reported,reference
+corporate-actions-and-disclosures,basic-governance-management-change-list,Management Change,https://document.waiker.ai/en/docs/api-guide/basic-governance-management-change-list,reference
+corporate-actions-and-disclosures,basic-governance-board-list,Board of Directors,https://document.waiker.ai/en/docs/api-guide/basic-governance-board-list,reference
+corporate-actions-and-disclosures,basic-governance-insider-major-holder-list,Insider · Major Holder Transactions,https://document.waiker.ai/en/docs/api-guide/basic-governance-insider-major-holder-list,reference
+corporate-actions-and-disclosures,basic-legal-litigation-list,Litigation,https://document.waiker.ai/en/docs/api-guide/basic-legal-litigation-list,reference
+corporate-actions-and-disclosures,basic-legal-regulatory-list,Regulatory & Sanctions,https://document.waiker.ai/en/docs/api-guide/basic-legal-regulatory-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-split-list,Stock Split,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-split-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-merger-list,M&A · Merger,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-merger-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-spinoff-list,Spin-off,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-spinoff-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-split-off-list,Spin-off,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-split-off-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-rights-issue-list,Rights Issue,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-rights-issue-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-bonus-issue-list,Bonus Issue,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-bonus-issue-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-capital-reduction-list,Capital Reduction,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-capital-reduction-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-ipo-list,Listing,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-ipo-list,reference
+corporate-actions-and-disclosures,basic-corporate-action-delisting-list,Delisting,https://document.waiker.ai/en/docs/api-guide/basic-corporate-action-delisting-list,reference
+ownership-and-flows,basic-insider-transaction-list-by-updated,Insider Transaction,https://document.waiker.ai/en/docs/api-guide/basic-insider-transaction-list-by-updated,reference
+ownership-and-flows,basic-political-transaction-list-by-updated,Politician Transaction,https://document.waiker.ai/en/docs/api-guide/basic-political-transaction-list-by-updated,reference
+ownership-and-flows,basic-major-holder-transaction-list-by-updated,Major Holder Transaction,https://document.waiker.ai/en/docs/api-guide/basic-major-holder-transaction-list-by-updated,reference
+ownership-and-flows,basic-institution-stock-transaction-list-by-updated,Institutional Investor,https://document.waiker.ai/en/docs/api-guide/basic-institution-stock-transaction-list-by-updated,reference
+ownership-and-flows,basic-flow-foreign-list,Foreign Trading Flow,https://document.waiker.ai/en/docs/api-guide/basic-flow-foreign-list,reference
+ownership-and-flows,basic-flow-member-firm-list,Member firm trading,https://document.waiker.ai/en/docs/api-guide/basic-flow-member-firm-list,reference
+ownership-and-flows,basic-holding-13-f-list-by-reported,13F,https://document.waiker.ai/en/docs/api-guide/basic-holding-13-f-list-by-reported,reference
+ownership-and-flows,basic-holding-fund-list-by-updated,Fund Holdings,https://document.waiker.ai/en/docs/api-guide/basic-holding-fund-list-by-updated,reference
+ownership-and-flows,basic-institution-target-transaction-list-by-updated,Manager Changes,https://document.waiker.ai/en/docs/api-guide/basic-institution-target-transaction-list-by-updated,reference
+ownership-and-flows,basic-major-holder-status-list-by-updated,Major Shareholder,https://document.waiker.ai/en/docs/api-guide/basic-major-holder-status-list-by-updated,reference
+ownership-and-flows,basic-voting-authority-list-by-reported,Voting Authority,https://document.waiker.ai/en/docs/api-guide/basic-voting-authority-list-by-reported,reference
+ownership-and-flows,basic-ownership-cross-holding-list,Cross-holding,https://document.waiker.ai/en/docs/api-guide/basic-ownership-cross-holding-list,reference
+events,basic-news-reuters-list-by-updated,News,https://document.waiker.ai/en/docs/api-guide/basic-news-reuters-list-by-updated,reference
+events,basic-news-press-release-list-by-updated,Press release,https://document.waiker.ai/en/docs/api-guide/basic-news-press-release-list-by-updated,reference
+events,basic-news-media-list-by-updated,Media,https://document.waiker.ai/en/docs/api-guide/basic-news-media-list-by-updated,reference
+events,basic-event-conference-call-list,Conference Call,https://document.waiker.ai/en/docs/api-guide/basic-event-conference-call-list,reference
+events,basic-event-transcript-list,Transcript,https://document.waiker.ai/en/docs/api-guide/basic-event-transcript-list,reference
+events,basic-event-ir-list,IR Materials,https://document.waiker.ai/en/docs/api-guide/basic-event-ir-list,reference
+events,basic-event-product-launch-list,New Product,https://document.waiker.ai/en/docs/api-guide/basic-event-product-launch-list,reference
+events,basic-event-partnership-list,Partnership,https://document.waiker.ai/en/docs/api-guide/basic-event-partnership-list,reference
+events,basic-event-order-contract-list,Orders & Contracts,https://document.waiker.ai/en/docs/api-guide/basic-event-order-contract-list,reference
+events,basic-event-business-expansion-list,Business Expansion,https://document.waiker.ai/en/docs/api-guide/basic-event-business-expansion-list,reference
+events,basic-event-regulation-list,Regulatory Sanctions,https://document.waiker.ai/en/docs/api-guide/basic-event-regulation-list,reference
+events,basic-event-litigation-list,Litigation,https://document.waiker.ai/en/docs/api-guide/basic-event-litigation-list,reference
+events,basic-event-recall-list,Recall,https://document.waiker.ai/en/docs/api-guide/basic-event-recall-list,reference
+cross-asset,basic-fx-rate-list,FX Rate,https://document.waiker.ai/en/docs/api-guide/basic-fx-rate-list,reference
+cross-asset,basic-rate-short-term-list,Short-term Rates,https://document.waiker.ai/en/docs/api-guide/basic-rate-short-term-list,reference
+cross-asset,basic-rate-long-term-list,Long-term rates,https://document.waiker.ai/en/docs/api-guide/basic-rate-long-term-list,reference
+cross-asset,basic-rate-term-structure-list,Term Structure,https://document.waiker.ai/en/docs/api-guide/basic-rate-term-structure-list,reference
+cross-asset,basic-fixed-income-govt-bond-list,Government Bond,https://document.waiker.ai/en/docs/api-guide/basic-fixed-income-govt-bond-list,reference
+cross-asset,basic-fixed-income-spread-list,Spread,https://document.waiker.ai/en/docs/api-guide/basic-fixed-income-spread-list,reference
+cross-asset,basic-fixed-income-corporate-bond-list,Corporate Bond,https://document.waiker.ai/en/docs/api-guide/basic-fixed-income-corporate-bond-list,reference
+cross-asset,basic-credit-rating-list,Credit Rating,https://document.waiker.ai/en/docs/api-guide/basic-credit-rating-list,reference
+cross-asset,basic-credit-cds-list,CDS,https://document.waiker.ai/en/docs/api-guide/basic-credit-cds-list,reference
+cross-asset,basic-derivative-option-list,Options,https://document.waiker.ai/en/docs/api-guide/basic-derivative-option-list,reference
+cross-asset,basic-derivative-future-list,Futures,https://document.waiker.ai/en/docs/api-guide/basic-derivative-future-list,reference
+cross-asset,basic-derivative-irs-list,Swap,https://document.waiker.ai/en/docs/api-guide/basic-derivative-irs-list,reference
+cross-asset,basic-derivative-implied-volatility-list,IV,https://document.waiker.ai/en/docs/api-guide/basic-derivative-implied-volatility-list,reference
+cross-asset,basic-derivative-greeks-list,Greeks,https://document.waiker.ai/en/docs/api-guide/basic-derivative-greeks-list,reference
+cross-asset,basic-commodity-spot-list,Spot,https://document.waiker.ai/en/docs/api-guide/basic-commodity-spot-list,reference
+cross-asset,basic-commodity-future-list,Futures,https://document.waiker.ai/en/docs/api-guide/basic-commodity-future-list,reference
+cross-asset,basic-commodity-inventory-list,Inventory,https://document.waiker.ai/en/docs/api-guide/basic-commodity-inventory-list,reference
+cross-asset,basic-commodity-supply-demand-list,Supply & Demand,https://document.waiker.ai/en/docs/api-guide/basic-commodity-supply-demand-list,reference
+macro,basic-macro-indicator-gdp-list,GDP,https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-gdp-list,reference
+macro,basic-macro-indicator-cpi-list,CPI,https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-cpi-list,reference
+macro,basic-macro-indicator-employment-list,Employment,https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-employment-list,reference
+macro,basic-macro-indicator-pmi-list,PMI,https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-pmi-list,reference
+macro,basic-macro-indicator-industrial-production-list,Industrial Production,https://document.waiker.ai/en/docs/api-guide/basic-macro-indicator-industrial-production-list,reference
+macro,basic-macro-fomc-list,FOMC,https://document.waiker.ai/en/docs/api-guide/basic-macro-fomc-list,reference
+macro,basic-macro-fedwatch-list,FedWatch,https://document.waiker.ai/en/docs/api-guide/basic-macro-fedwatch-list,reference
+macro,basic-macro-dot-plot-list,Dot Plot,https://document.waiker.ai/en/docs/api-guide/basic-macro-dot-plot-list,reference
+macro,basic-macro-bok-rate-list,BOK,https://document.waiker.ai/en/docs/api-guide/basic-macro-bok-rate-list,reference
+macro,basic-macro-fed-speech-list,Fed remarks,https://document.waiker.ai/en/docs/api-guide/basic-macro-fed-speech-list,reference
+macro,basic-macro-fomc-statement-list,FOMC statements,https://document.waiker.ai/en/docs/api-guide/basic-macro-fomc-statement-list,reference
+macro,basic-macro-bok-speech-list,BOK Statements,https://document.waiker.ai/en/docs/api-guide/basic-macro-bok-speech-list,reference
+macro,basic-macro-central-bank-list,Central Bank Commentary,https://document.waiker.ai/en/docs/api-guide/basic-macro-central-bank-list,reference
+macro,basic-macro-growth-gdp-list,Business Cycle (GDP),https://document.waiker.ai/en/docs/api-guide/basic-macro-growth-gdp-list,reference
+macro,basic-macro-inflation-cpi-list,Prices (CPI),https://document.waiker.ai/en/docs/api-guide/basic-macro-inflation-cpi-list,reference
+macro,basic-macro-employment-list,Employment,https://document.waiker.ai/en/docs/api-guide/basic-macro-employment-list,reference
+macro,basic-macro-pmi-list,PMI,https://document.waiker.ai/en/docs/api-guide/basic-macro-pmi-list,reference

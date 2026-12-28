@@ -2,7 +2,9 @@
 
 [CSV 출처 목록](sources.csv) · [JSON 출처 목록](sources.json) · [실행과 검증](VERIFICATION.md)
 
-**114개 출처**를 국가·지역(`area`), 데이터 종류(`category`), 조회 지원 여부(`mode`), 접근 방식(`access`), 인증 환경변수, 공식 문서로 구분했습니다. `client` 34개는 실행 가능하고, `reference` 80개는 출처 안내입니다. 거래소 라이선스·지역 제한·재배포 조건은 출처별로 다릅니다.
+**119개 출처**를 국가·지역(`area`), 데이터 종류(`category`), 조회 지원 여부(`mode`), 접근 방식(`access`), 인증 정보, 공식 문서로 구분했습니다. `client` 37개는 클라이언트 구현이 있고, `reference` 82개는 출처 안내입니다. 인증 서비스는 별도 키와 데이터 이용 권한이 필요하며, 거래소 라이선스·지역 제한·재배포 조건은 출처별로 다릅니다.
+
+[WAISOD 연동](WAISOD.md)은 종목 기본정보·종가·재무제표 클라이언트 3개와 [9개 분류·143개 문서 목록](WAISOD-CATALOG.md)을 제공합니다. 카탈로그 문서 수는 실행 가능한 클라이언트 수와 별개입니다. 티커 변경 이력은 요청·응답 필드를 확인했지만 실제 API 요청 경로가 확인되지 않아 참고 항목입니다.
 
 ## 1. 여러 나라를 한 번에 비교
 
@@ -15,7 +17,7 @@
 | 목적 | 직접 수집 | 더 찾아볼 공식 출처 |
 |---|---|---|
 | 국내·일본 현물 일봉 | 금융위 주식시세 V3, JPX J-Quants | 직접 KRX Open API, J-Quants Pro |
-| 다른 거래소 현물·파생 | 출처 안내만 | Nasdaq Data Link, Euronext, LSEG, HKEX, SSE, ASX, B3, MOEX |
+| 다른 거래소 현물·파생 | WAISOD·Twelve Data 주식(상품 권한 필요), Deribit 가상자산 파생 | Nasdaq Data Link, Euronext, LSEG, HKEX, SSE, ASX, B3, MOEX |
 | 국채 수익률 | 미국 재무부 명목 파수익률, ECB 유로권 AAA 모형 현물수익률, 일본 재무성 JGB 만기별 수익률 | 영국 DMO 길트 수익률, 독일 Bundesbank 연방채 수익률, 한국 ECOS 국고채 수익률 |
 | 국채 발행·입찰 | 미국 재무부 Fiscal Data 입찰 데이터 | 일본 재무성, 영국 DMO, 프랑스 AFT, 호주 AOFM, 브라질 Tesouro |
 | 국가채무·재정 | 미국 재무부 총연방채무와 보유 주체별 잔액 | 한국 열린재정, 캐나다 재무부, 프랑스 AFT, 브라질 Tesouro 및 IMF |

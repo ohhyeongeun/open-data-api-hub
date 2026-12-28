@@ -966,7 +966,57 @@
       "access": "vendor-key-api",
       "auth": "provider-issued key",
       "docs": "https://www.waiker.ai/developer/api-viewer/get-security-master-by-ticker",
-      "note": "Waiker official API viewer; documented security master endpoint returned HTTP 401 without API key. Separate from consumer BookViewer; authenticated calls not verified."
+      "note": "Waiker/WAISOD official API Viewer. Executable security, close-price and financial-statement clients are listed as waisod-security, waisod-prices and waisod-financials. Personal-key authenticated access remains unverified; separate from consumer BookViewer."
+    },
+    {
+      "id": "waisod-ticker-history",
+      "area": "international",
+      "category": "market-reference",
+      "mode": "reference",
+      "access": "documented-schema-only",
+      "auth": "unverified for this dataset",
+      "docs": "https://www.waisod.ai/developer?innerPath=/en/docs/api-guide/basic-common-identifier-ticker-history-list",
+      "note": "WAISOD catalog v2.4.0: ticker-history query fields and response schema reviewed after sign-in on 2026-12-28. Actual HTTP request route not shown; no executable history client. Coverage and sample data are provider claims, not independently verified. See WAISOD.md."
+    },
+    {
+      "id": "waisod-security",
+      "area": "international",
+      "category": "market-reference",
+      "mode": "client",
+      "access": "vendor-key-api",
+      "auth": "WAISOD_PRODUCT_KEY + WAISOD_AUTHORIZATION",
+      "docs": "https://www.waisod.ai/developer/api-viewer/get-security-master-by-ticker",
+      "note": "Security-master snapshot using the official Viewer request URL. Credentials/registered IP and product entitlement required; authenticated live access unverified. Snapshot is not a historical or point-in-time master."
+    },
+    {
+      "id": "waisod-prices",
+      "area": "international",
+      "category": "cash-equity",
+      "mode": "client",
+      "access": "vendor-key-api",
+      "auth": "WAISOD_PRODUCT_KEY + WAISOD_AUTHORIZATION",
+      "docs": "https://www.waisod.ai/developer/api-viewer/get-close-price",
+      "note": "Provider-returned close-price/OHLCV window. Raw, adjusted and dividend-adjusted field names remain distinct; currency is not supplied by the reviewed response. Optional dates filter locally. Personal-key live access and full-history completeness unverified."
+    },
+    {
+      "id": "waisod-financials",
+      "area": "international",
+      "category": "financial-statements",
+      "mode": "client",
+      "access": "vendor-key-api",
+      "auth": "WAISOD_PRODUCT_KEY + WAISOD_AUTHORIZATION",
+      "docs": "https://www.waisod.ai/developer/api-viewer/get-financial-statement-by-ticker",
+      "note": "Financial ledger account values from the official Viewer request URL and field headings; the viewed sample was empty. issuedDt is not assumed to be a fiscal period; currency metadata does not establish a universal unit. Authenticated live access unverified."
+    },
+    {
+      "id": "waisod-catalog",
+      "area": "international",
+      "category": "market-data-catalog",
+      "mode": "reference",
+      "access": "developer-catalog",
+      "auth": "portal sign-in; data entitlement is separate",
+      "docs": "https://www.waisod.ai/developer?innerPath=/en/docs/api-guide/basic-common-identifier-ticker-history-list",
+      "note": "Local index of 143 documentation links across nine catalog categories (v2.4.0, checked 2026-12-28). Navigation metadata only; not 143 verified executable endpoints. See WAISOD-CATALOG.md and waisod_catalog.json."
     },
     {
       "id": "waiker-omnibook",
