@@ -909,7 +909,7 @@
       "access": "official-download",
       "auth": null,
       "docs": "https://www.bankofcanada.ca/2025/10/staff-analytical-note-2025-24/",
-      "note": "BoC\u2013BoE historical sovereign defaults and debt affected, 2025 edition; definition may differ from a unilateral moratorium."
+      "note": "BoC–BoE historical sovereign defaults and debt affected, 2025 edition; definition may differ from a unilateral moratorium."
     },
     {
       "id": "china-cidca",
@@ -1150,6 +1150,27 @@
       "auth": null,
       "docs": "https://datashop.cboe.com/",
       "note": "Cboe official U.S. options data provider; entitlement and usage terms apply."
+    },
+    {
+      "id": "finance-rss",
+      "area": "international",
+      "category": "financial-releases",
+      "mode": "client",
+      "access": "no-key-rss",
+      "auth": null,
+      "docs": "https://www.federalreserve.gov/feeds/feeds.htm",
+      "note": "Curated official RSS1/RSS2/Atom release, policy, regulatory, calendar and data-registration metadata; see financial_feeds.json. No article bodies or inferred numeric data."
+    },
+    {
+      "id": "rss-rates",
+      "area": "international",
+      "category": "fx",
+      "mode": "client",
+      "access": "no-key-rss",
+      "auth": null,
+      "docs": "https://www.rba.gov.au/updates/rss-feeds.html",
+      "note": "Structured RSS-CB FX values from RBA, Bank of Canada and ECB USD. Provider-specific quote direction and reported-date semantics; recent feed window only."
     }
-  ]
+  ],
+  "financial_feed_catalog": "financial_feeds.json"
 }

@@ -97,7 +97,7 @@ class AccessCheckTests(unittest.TestCase):
             for probe in item["probes"]:
                 if item["delivery"] == "local":
                     continue
-                expected = "metadata" if item["scope"] == "news" else "numeric"
+                expected = "metadata" if item["scope"] in ("news", "releases") else "numeric"
                 self.assertEqual(probe["expectation"], expected)
 
     def test_default_reads_finance_snapshot_without_requests(self):

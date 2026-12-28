@@ -597,7 +597,22 @@ def waedge_news(a, fetch, raw):
     return sorted(rows.values(),key=lambda r:(r["period"],r["series"]),reverse=True)[:a.limit]
 
 
-RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news)}
+def finance_rss(a, fetch, raw):
+    from financial_feeds import FeedError, read_feed
+    try:
+        return read_feed(a.feed, limit=a.limit, since=a.since, category=a.category, raw=raw)
+    except FeedError as exc:
+        raise DataError(str(exc)) from None
+
+def rss_rates(a, fetch, raw):
+    from financial_feeds import FeedError, read_numeric_feed
+    try:
+        return read_numeric_feed(a.feed, since=a.since, raw=raw)
+    except FeedError as exc:
+        raise DataError(str(exc)) from None
+
+RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in
+                (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news,finance_rss,rss_rates)}
 
 HARDWARE_SERIES = {
     "computers": ("PCU334111334111","electronic computer manufacturing"),
@@ -885,9 +900,18 @@ HANDLERS.update({f.__name__.replace("_","-"):f for f in (hardware_ppi,azure_gpu,
 HANDLERS.update({f.__name__.replace("_", "-"):f for f in (waisod_security,waisod_prices,waisod_financials)})
 FIELDS = ("source","series","period","value","unit","metadata")
 
+def _probe_evidence(report):
+    if (not isinstance(report, dict) or report.get("schema_version") != 1
+            or report.get("personal_credentials_used") is not False
+            or not isinstance(report.get("results"), list)):
+        return {}
+    return {(r["provider"], r.get("probe_id")): r for r in report["results"]
+            if isinstance(r, dict) and isinstance(r.get("provider"), str)
+            and (r.get("probe_id") is None or isinstance(r["probe_id"], str))}
+
 def catalog_availability(profiles, report):
     """Join saved probe evidence to the exact checked command, without networking."""
-    evidence = {(r["provider"], r.get("probe_id")): r for r in report.get("results", [])}
+    evidence = _probe_evidence(report)
     result = {}
     for profile in profiles:
         group = ("local" if profile["delivery"] == "local" else
@@ -943,6 +967,39 @@ def filtered_catalog(a, catalog):
             "Filters use saved checks, not a new request. See access_checks.json for commands, dates and limitations.",
             "sources": entries}
 
+def feed_catalog(a):
+    """List fixed public feeds and the evidence for each exact curated command."""
+    document = json.loads((ROOT / "financial_feeds.json").read_text(encoding="utf-8"))
+    profiles = json.loads((ROOT / "access_profiles.json").read_text(encoding="utf-8"))["profiles"]
+    probes = {(profile["id"], probe["id"]): probe for profile in profiles for probe in profile["probes"]}
+    path = ROOT / "access_checks.json"
+    report = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    evidence = _probe_evidence(report)
+    entries = []
+    for feed in document["feeds"]:
+        if a.category and feed["category"].casefold() != a.category.casefold():
+            continue
+        if a.region and feed["region"].casefold() != a.region.casefold():
+            continue
+        if a.kind and feed["data_kind"] != a.kind:
+            continue
+        provider = "rss-rates" if feed["data_kind"] == "fx_rates" else "finance-rss"
+        key_ = (provider, feed["id"])
+        probe, check = probes.get(key_), evidence.get(key_)
+        if not probe or not check or probe["args"] != check.get("args"):
+            check = {}
+        status = ("reference_only" if feed["access"] == "reference" else
+                  check.get("status", "not_tested"))
+        if a.verified and status != "verified_live":
+            continue
+        entries.append({**feed, "command": provider, "verification_status": status,
+                        "checked_at": check.get("checked_at"), "checked_rows": check.get("row_count"),
+                        "prior_failure": any(previous.get("status") in ("failed", "empty", "no_numeric_data")
+                                             for previous in check.get("previous_checks", []))})
+    return {**document, "verification_note":
+            "Saved checks only; numeric FX, release metadata and scheduled events have different meanings.",
+            "feeds": entries}
+
 def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
     parser = argparse.ArgumentParser(description=__doc__)
@@ -951,13 +1008,24 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     catalog_parser = sub.add_parser("catalog")
     catalog_parser.add_argument("--access", choices=("no-key", "personal-setup", "reference", "local"),
                                 help="Separate remote keyless clients, personal setup, references and local records")
-    catalog_parser.add_argument("--scope", choices=("finance", "news", "compute"),
+    catalog_parser.add_argument("--scope", choices=("finance", "news", "compute", "releases"),
                                 help="Filter implemented clients; finance includes macroeconomic and sovereign data")
     catalog_parser.add_argument("--verified", action="store_true",
                                 help="Only clients whose saved example checks all succeeded; does not call APIs")
+    feed_parser = sub.add_parser("feeds", help="List official RSS/Atom feeds and saved live checks")
+    feed_parser.add_argument("--category", help="Exact category from financial_feeds.json")
+    feed_parser.add_argument("--region", help="Region code, such as KR, US, JP, EU or international")
+    feed_parser.add_argument("--kind", choices=("fx_rates", "release_metadata", "calendar_metadata"))
+    feed_parser.add_argument("--verified", action="store_true", help="Filter using saved checks without networking")
     for provider in HANDLERS:
         p = sub.add_parser(provider)
-        if provider in ("worldbank","bls","imf"):
+        if provider in ("finance-rss", "rss-rates"):
+            p.add_argument("feed", help="Feed ID from the feeds command")
+            p.add_argument("--since", help="Inclusive YYYY-MM-DD filter on the feed's reported date")
+            if provider == "finance-rss":
+                p.add_argument("--limit", type=int, default=20)
+                p.add_argument("--category", help="Case-insensitive filter on item categories")
+        elif provider in ("worldbank","bls","imf"):
             p.add_argument("series")
             p.add_argument("start",type=int)
             p.add_argument("end",type=int)
@@ -1039,6 +1107,17 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             p.add_argument("end")
     a = parser.parse_args(argv)
     try:
+        if a.provider == "feeds":
+            document = feed_catalog(a)
+            if a.format == "json":
+                print(json.dumps(document, ensure_ascii=False, indent=2), file=out)
+            else:
+                cols = ("id", "title", "provider", "region", "category", "data_kind", "format", "access",
+                        "feed_url", "discovery_url", "command", "verification_status", "checked_at", "checked_rows", "prior_failure")
+                writer = csv.DictWriter(out, cols, lineterminator="\n", extrasaction="ignore")
+                writer.writeheader()
+                writer.writerows(document["feeds"])
+            return 0
         if a.provider == "catalog":
             payload=(ROOT / "sources.json").read_text(encoding="utf-8")
             filtered = bool(a.access or a.scope or a.verified)
@@ -1059,7 +1138,7 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             return 0
         fn=HANDLERS[a.provider]
         rows = sorted(fn(a,fetch,raw) if a.provider in RAW_HANDLERS else fn(a,fetch),
-                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider=="waedge-news"))
+                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider in ("waedge-news", "finance-rss")))
         if a.format == "json":
             print(json.dumps(rows,ensure_ascii=True,indent=2),file=out)
         else:

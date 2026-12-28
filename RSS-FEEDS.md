@@ -1,0 +1,214 @@
+# 금융·경제 RSS/Atom 피드
+
+[21개 피드 일괄 구독 OPML](financial_feeds.opml) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
+
+**개인 API 키 없이 읽는 공식 피드 21개**를 등록했습니다. 한국·미국·일본·유럽·호주·캐나다와 국제기구의 **발표 메타데이터 17개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
+
+등록 범위: 뉴욕연은 공개시장운영 피드는 조사 당시 HTTP 503을 반환해 참고 항목으로 남겼으며 활성 목록과 OPML에서 제외했습니다. **KDI Economic Bulletin은 HTTP 200이어도 RSS/Atom이 아닌 자체 `<response>` XML**이어서 이번 일반 피드 목록에 포함하지 않았습니다. 구체적인 근거는 [등록 정보](financial_feeds.json)에 있습니다.
+
+## 1. 바로 구독하거나 조회하기
+
+### RSS 리더에서 일괄 구독
+
+1. [financial_feeds.opml](financial_feeds.opml)을 내려받습니다.
+2. 사용하는 RSS 리더의 가져오기 기능에서 OPML/XML 파일을 선택합니다.
+3. 필요한 기관만 남기거나, 아래 표의 공식 피드 주소를 개별 구독합니다.
+
+OPML에는 활성 피드 **21개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
+
+### CLI에서 바로 실행
+
+저장소 디렉터리에서 실행합니다. Python 3.10 이상과 인터넷 연결이 필요합니다.
+
+```sh
+# 저장된 실호출 점검에서 성공한 피드 목록
+python datahub.py feeds --verified
+
+# 한국은행 경제통계 발표 3개
+python datahub.py finance-rss bok-stats --limit 3
+
+# 미국 고용상황 발표 3개
+python datahub.py finance-rss bls-employment --limit 3
+
+# ECB 피드가 제공하는 EUR 1단위당 USD 기준환율
+python datahub.py rss-rates ecb-fx-usd
+
+# 캐나다은행 피드의 외화 1단위당 CAD 환율
+python datahub.py rss-rates boc-fx
+```
+
+`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 피드 21개는 두 조회 명령이 읽는 구독 주소의 수이며, 서로 다른 데이터 API 21개를 추가했다는 뜻은 아닙니다.
+
+## 2. 구독 가능한 공식 피드 21개
+
+아래 피드는 모두 **개인 키·로그인 설정 없이** 조회하도록 등록돼 있습니다. 구독 열은 실제 공식 RSS/Atom 주소로 연결됩니다. 분류 문자열은 `feeds --category`에서 그대로 사용할 수 있습니다. 점검 행 수는 **2026-12-28 15:33:35 KST에 갱신한 최종 RSS 검사 보고서** 기준입니다. 발표·일정은 `--limit 3`, 환율은 현재 피드 전체를 조회했으며 제공자가 담은 전체 항목 수와는 다를 수 있습니다.
+
+| 피드 ID | 지역 | 분류 | 담긴 내용 | 공식 구독 주소 | CLI 점검 행 수 |
+|---|---|---|---|---|---:|
+| `bok-stats` | KR | `statistics` | 한국은행 경제통계 발표 제목·원문 링크 | [RSS](https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264) | 3 |
+| `bok-policy` | KR | `monetary_policy` | 한국은행 통화정책 관련 발표 | [RSS](https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690) | 3 |
+| `bok-minutes` | KR | `monetary_policy` | 금융통화위원회 의사록 게시 알림 | [RSS](https://www.bok.or.kr/portal/bbs/B0000245/news.rss?menuNo=200789) | 3 |
+| `fed-monetary` | US | `monetary_policy` | 미 연준 통화정책 발표 | [RSS](https://www.federalreserve.gov/feeds/press_monetary.xml) | 3 |
+| `fed-press` | US | `institutional_news` | 미 연준 보도자료 | [RSS](https://www.federalreserve.gov/feeds/press_all.xml) | 3 |
+| `bls-cpi` | US | `statistics` | 미국 소비자물가지수 발표 | [Atom](https://www.bls.gov/feed/cpi.rss) | 3 |
+| `bls-employment` | US | `statistics` | 미국 고용상황 발표 | [Atom](https://www.bls.gov/feed/empsit.rss) | 3 |
+| `bls-latest` | US | `statistics` | 미국 주요 경제지표 발표 알림 | [RSS](https://www.bls.gov/feed/bls_latest.rss) | 1 |
+| `bea-news` | US | `statistics` | 미국 GDP·소득·무역 등 발표 | [RSS](https://apps.bea.gov/rss/rss.xml) | 3 |
+| `sec-press` | US | `regulation` | 미국 SEC의 규제·집행 등 기관 보도자료 | [RSS](https://www.sec.gov/news/pressreleases.rss) | 3 |
+| `ecb-press` | EU | `institutional_news` | ECB 발표·연설·인터뷰 | [RSS](https://www.ecb.europa.eu/rss/press.html) | 3 |
+| `ecb-statistics` | EU | `statistics` | ECB 통계 발표 | [RSS](https://www.ecb.europa.eu/rss/statpress.html) | 3 |
+| `ecb-fx-usd` | EU | `fx` | EUR 1단위당 USD 기준환율 수치 | [RSS](https://www.ecb.europa.eu/rss/fxref-usd.html) | 5 |
+| `boj-stats` | JP | `statistics` | 일본은행 통계 발표 | [RSS](https://www.boj.or.jp/en/rss/statistics.xml) | 3 |
+| `boj-news` | JP | `institutional_news` | 일본은행 새 소식 | [RSS](https://www.boj.or.jp/en/rss/whatsnew.xml) | 3 |
+| `rba-policy` | AU | `monetary_policy` | 호주중앙은행 정책·보도자료 | [RSS](https://www.rba.gov.au/rss/rss-cb-media-releases.xml) | 1 (재검 성공) |
+| `rba-fx` | AU | `fx` | AUD 1단위당 외화 환율 수치 | [RSS](https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml) | 20 |
+| `boc-fx` | CA | `fx` | 외화 1단위당 CAD 환율 수치 | [RSS](https://www.bankofcanada.ca/valet/fx_rss/) | 24 |
+| `bis-press` | international | `institutional_news` | BIS 국제금융 보도자료 | [RSS](https://www.bis.org/doclist/all_pressrels.rss) | 3 |
+| `bis-statistics` | international | `release_calendar` | BIS의 과거·미래 통계 발표 일정 | [RSS](https://data.bis.org/feed.xml) | 3 |
+| `imf-sdmx-updates` | international | `data_updates` | IMF SDMX 데이터·구조 등록, 변경, 삭제 알림 | [RSS](https://sdmxcentral.imf.org/rss.xml) | 3 |
+
+주소는 각 기관의 공식 안내에서 확인했습니다: [한국은행](https://www.bok.or.kr/static/view/popup/rss_popup.html), [미 연준](https://www.federalreserve.gov/feeds/feeds.htm), [BLS](https://www.bls.gov/feed/), [BEA 공식 홈페이지의 RSS 링크](https://www.bea.gov/), [SEC](https://www.sec.gov/newsroom/press-releases), [ECB](https://www.ecb.europa.eu/home/html/rss.en.html), [일본은행](https://www.boj.or.jp/en/tips.htm), [호주중앙은행](https://www.rba.gov.au/updates/rss-feeds.html), [캐나다은행](https://www.bankofcanada.ca/rss-feeds/), [BIS 보도자료](https://www.bis.org/rss), [BIS 발표 달력](https://data.bis.org/help/tools), [IMF SDMX Central 매뉴얼](https://dsbb.imf.org/content/pdfs/IMFSDMXCentralUserGuide.pdf).
+
+## 3. 발표·일정·환율을 구분해서 쓰기
+
+| `data_kind` | 피드 수 | 명령 | 반환 내용과 의미 |
+|---|---:|---|---|
+| `release_metadata` | 17 | `finance-rss` | 제목, 원문 링크, 항목 ID, 게시·갱신 시각, 분류. `value`와 `unit`은 `null` |
+| `calendar_metadata` | 1 | `finance-rss` | 통계 발표 일정. 날짜는 발표 예정 시각이며 미래 항목도 포함 |
+| `fx_rates` | 3 | `rss-rates` | 문서화된 RSS-CB 구조의 환율 값, 통화 방향, 단위, 제공자 날짜 정보 |
+
+일반 피드 파서는 **RSS 2.0, RSS 1.0/RDF, Atom 1.0을 XML 구조로 판별**합니다. URL의 확장자에 기대지 않습니다. 예를 들어 BLS의 `cpi.rss`와 `empsit.rss`는 실제로 Atom입니다.
+
+### 발표 메타데이터
+
+`finance-rss`는 제목·링크·식별자·날짜·분류를 반환합니다. 기사·보고서 전문을 따라가서 수집하지 않으며, 피드의 `description`·`content`나 그 안의 숫자를 결과에 넣지 않습니다. 따라서 다음과 같이 해석해야 합니다.
+
+- 한국은행 통계 발표 목록은 ECOS의 수치 시계열이 아닙니다.
+- BLS의 CPI·고용 발표 피드는 발표 확인용입니다. 지수·고용 수치 시계열은 기존 `bls` 명령 등 해당 통계 API를 사용합니다.
+- BEA의 자체 `data`, `current`, `previous`, `percentChange` 확장 필드는 일반 뉴스 파서에서 경제지표 값으로 해석하지 않습니다. 오래된 발표도 들어 있을 수 있습니다.
+- SEC 피드는 **기관 보도자료**입니다. 개별 기업의 EDGAR 제출 공시 피드가 아닙니다.
+- IMF 피드는 **SDMX 등록·구조 변경 알림**입니다. IMF 보도자료나 경제지표 관측값 자체가 아닙니다.
+
+잘못된 날짜·링크를 보완해 만들지 않습니다. 사용할 수 없는 항목과 중복 항목의 제외 건수는 `metadata.skipped_entries`에 남깁니다. 예를 들어 BEA 조사에서는 scheme이 없는 모호한 링크가 관찰됐으며, 이를 임의 주소로 바꾸는 대신 해당 항목을 제외합니다.
+
+### BIS 발표 달력
+
+`bis-statistics`에는 과거 일정과 미래 예정일이 함께 있습니다. 출력의 `data_kind="calendar_metadata"`, `timestamp_semantics="scheduled_release"`, `scheduled_at`을 확인하세요. 미래 날짜가 있다는 사실은 해당 통계가 이미 발표됐다는 뜻이 아닙니다.
+
+날짜 내림차순으로 정렬하므로 `--limit 3`이 “지금부터 가장 가까운 다음 세 일정”을 뜻하지는 않습니다. 서로 다른 일정이 같은 데이터셋 URL을 사용할 수 있어, 제공자의 GUID를 우선 식별자로 보존합니다. [공식 달력 설명](https://data.bis.org/help/tools)도 예정일과 지난 발표를 구분합니다.
+
+### 실제 환율 수치
+
+```sh
+python datahub.py rss-rates ecb-fx-usd
+python datahub.py rss-rates rba-fx
+python datahub.py rss-rates boc-fx
+python datahub.py --format csv rss-rates boc-fx
+```
+
+| 피드 | 값의 방향 | 출력 단위 | `period`의 근거 |
+|---|---|---|---|
+| `ecb-fx-usd` | EUR 1단위당 USD | `USD/EUR` | 피드 `dc:date`. `date_basis="feed_dc_date"`이며 별도의 거래·평가 시각으로 단정하지 않음 |
+| `rba-fx` | AUD 1단위당 대상 외화 | 예: `USD/AUD` | `cb:observationPeriod/cb:period`의 날짜. 날짜에 없는 시각·시간대를 추가하지 않음 |
+| `boc-fx` | 대상 외화 1단위당 CAD | 예: `CAD/USD` | `cb:observationPeriod`에 명시된 관측 기간. 별도의 피드 게시 시각과 구분 |
+
+호주와 캐나다의 원문 필드 이름이 비슷해도 환율 방향은 다릅니다. 캐나다는 [공식 환율 정의](https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/)에 맞춰 외화 1단위당 CAD로 표시하며 숫자를 임의로 역수 변환하지 않습니다. 출력의 `base_currency`, `quote_currency`, `unit`을 함께 확인하세요.
+
+RBA의 `targetCurrency="XXX"`는 무역가중지수(TWI)여서 통화쌍 출력에서 제외하고 `skipped_non_currency_count`에 기록합니다. `XDR`은 특별인출권입니다. 실제 CLI 점검에서 RBA는 통화쌍 20개를 반환하고 TWI 1개를 제외했으며, BoC는 24개, ECB는 5개의 수치값을 반환했습니다. 세 피드 합계 49개 수치값을 확인했고, 실행 조건과 기간은 아래 점검 표에 있습니다.
+
+세 피드는 제공자가 현재 피드에 담은 범위를 반환합니다. 과거 전체 이력이나 거래 가능한 매수·매도 호가를 보장하지 않습니다. 환율 값은 정밀도를 보존하는 숫자 문자열이며, 제공자 단위·기간이 명확하지 않으면 다른 숫자로 추정하지 않습니다.
+
+## 4. 목록·기간·분류 필터
+
+```sh
+# 실제 환율 피드만 보기
+python datahub.py feeds --kind fx_rates
+
+# 한국의 통계 발표 피드만 보기
+python datahub.py feeds --region KR --category statistics
+
+# 검증된 통화정책 발표 피드만 보기
+python datahub.py feeds --category monetary_policy --verified
+
+# 2026년 12월 이후 피드 항목 중 최근 10개
+python datahub.py finance-rss fed-monetary --since 2026-12-01 --limit 10
+
+# 항목 자체의 분류에 Monetary가 들어 있는 발표
+python datahub.py finance-rss fed-press --category Monetary --limit 10
+
+# 반환된 환율 관측 기간에 날짜 필터 적용
+python datahub.py rss-rates ecb-fx-usd --since 2026-12-01
+```
+
+`feeds --category`는 표에 있는 **등록 분류의 정확한 일치**를 확인합니다. `finance-rss --category`는 공급자가 개별 항목에 붙인 분류를 대소문자 구분 없이 **부분 검색**합니다. 공급자가 항목 분류를 제공하지 않으면 이 필터의 결과가 비어 있을 수 있습니다. 제목이나 본문 검색 옵션은 아닙니다.
+
+`finance-rss --limit`의 기본값은 20이며 허용 범위는 1~100입니다. `--since YYYY-MM-DD`는 출력 `period`의 날짜를 기준으로 해당 날짜를 포함해 걸러냅니다. 시간대가 있는 값은 UTC 정규화 후의 날짜를 쓰고, 날짜만 있는 값은 원본 날짜를 씁니다. 이미 받은 피드에서 걸러낼 뿐, 서버에서 더 오래된 이력을 추가로 요청하지 않습니다. 필터 결과가 비어 있는 것과 연결 실패는 구분합니다.
+
+`feeds --region`에 사용하는 지역은 `KR`, `US`, `JP`, `EU`, `AU`, `CA`, `international`입니다. `feeds --verified`는 저장된 동일 피드·동일 인수의 점검 결과를 사용하며, 다음 호출의 성공을 보장하지는 않습니다.
+
+## 5. 날짜와 실호출 점검 읽기
+
+시각에 시간대가 있으면 출력에서 UTC로 정규화하고, 날짜만 있는 값은 날짜 정밀도를 유지합니다. 분 단위 시각은 초를 추가하지 않고 `date_precision="minute"`으로 보존합니다. RSS의 `pubDate`·`dc:date`, Atom의 `published`·`updated`, 환율의 관측 기간은 서로 다른 의미일 수 있습니다.
+
+Atom은 유효한 `published`·`updated` 중 더 늦은 시각을 정렬·필터 기준으로 쓰며, 두 시각이 있으면 메타데이터에 각각 보존합니다. `period`가 최초 게시일이라고 가정하지 말고 `date_basis`, `published_at`, `updated_at`, `date_precision`, `timestamp_semantics`를 함께 확인하세요. 환율 피드는 위 표의 제공자별 기간 근거를 사용합니다.
+
+<!-- RSS_FEED_CHECK_RESULTS_START -->
+**최종 RSS CLI 점검: 2026-12-28 15:33:35 KST.** [실행 보고서](financial_feed_checks.json)에서 **21개 피드 모두** 정상화된 결과를 반환했습니다. 첫 전수 점검은 15:32:13에 끝났으며 20개가 성공했습니다. 나머지 `rba-policy`는 분 단위 날짜 형식을 지원하도록 파서를 보완한 뒤 한 차례 재검에서 성공했습니다.
+
+이번 표의 범위는 RSS 피드 21개입니다. 개별 검사 시각을 보존하므로, 보고서의 최종 갱신 시각을 모든 피드나 기존 API의 동시 실행 시각으로 읽지 않습니다.
+
+| 종류 | 성공 / 대상 | 반환 행 수 | 검사 조건 |
+|---|---:|---:|---|
+| 발표·변경 알림 메타데이터 | 17 / 17 | 47 | 피드마다 `finance-rss FEED_ID --limit 3` |
+| BIS 발표 달력 | 1 / 1 | 3 | `finance-rss bis-statistics --limit 3` |
+| 구조화된 환율 | 3 / 3 | 49 | `rss-rates FEED_ID`, 날짜 필터 없이 현재 피드 조회 |
+
+발표·일정의 성공 결과 **50행은 수치값이 없는 메타데이터**이며, 환율의 성공 결과 **49행은 실제 수치 관측값**입니다. `bls-latest`와 `rba-policy`는 각각 1행을 반환했고, 나머지 메타데이터 피드는 지정한 최대 3행을 반환했습니다.
+
+| 환율 피드 | 수치 행 수 | 반환된 `period` 범위 | 검사 시각(KST) |
+|---|---:|---|---|
+| `ecb-fx-usd` | 5 | `2026-12-18T13:15:00+00:00` ~ `2026-12-24T13:15:00+00:00` | 2026-12-28 15:32:09 |
+| `rba-fx` | 20 | `2026-12-24` | 2026-12-28 15:32:10 |
+| `boc-fx` | 24 | `2026-12-24T21:30:00+00:00` | 2026-12-28 15:32:13 |
+
+위 `period`는 반환값 그대로이며, 시간대가 있는 값은 UTC입니다. RBA처럼 날짜만 있는 값에 시각을 추가하지 않습니다. BIS 달력의 검사 결과 3행은 모두 **2027-05-27 19:00 KST의 예정 일정**입니다. 이를 2026년의 최신 발표 뉴스로 세지 않습니다.
+
+`rba-policy`의 첫 실패는 제공자 장애가 아니라 **초가 없는 유효한 ISO 분 단위 시각을 초기 파서가 지원하지 못한 문제**였습니다. 해당 정밀도를 보존하도록 수정했고 다음 기록을 남겼습니다.
+
+| 검사 시각(KST) | 결과 | 기록 |
+|---|---|---|
+| 2026-12-28 15:32:04 | 첫 CLI 파싱 실패 | HTTP 200인 공식 피드의 분 단위 날짜 형식을 처리하지 못함 |
+| 2026-12-28 15:33:35 | 한 차례 재검 성공, 1행 | 반환 `period`: `2026-12-10T05:45+00:00`, 분 단위 정밀도 유지 |
+
+이전 실패는 보고서의 `previous_checks`에 보존하고 `feeds` 출력에도 `prior_failure: true`로 표시합니다. 개인 키를 추가하거나 원문 날짜에 임의의 초를 넣어 해결한 것이 아닙니다.
+<!-- RSS_FEED_CHECK_RESULTS_END -->
+
+점검 시각은 데이터를 확인한 시각이고, 반환된 `period`는 제공자의 게시·갱신·관측·예정 시점입니다. 최신 접속이 성공했다고 피드의 모든 항목이 최신 자료이거나 일정이 이미 실현됐다고 해석하지 않습니다. 현재 실행 환경에서의 접속 성공은 다른 지역·브라우저의 접속 정책이나 CORS 허용 여부와도 별개입니다.
+
+### 직접 다시 점검하기
+
+발표·일정 메타데이터는 새 `releases` 범위에서, 실제 환율은 `finance` 범위에서 점검합니다.
+
+```sh
+# 발표·일정 피드만 실제 조회
+python check_access.py --live --scope releases --provider finance-rss --output rss_checks.local.json
+
+# 수치 환율 피드만 실제 조회
+python check_access.py --live --scope finance --provider rss-rates --output rss_rate_checks.local.json
+
+# 두 종류를 함께 실제 조회
+python check_access.py --live --scope all --provider finance-rss --provider rss-rates --output rss_checks.local.json
+```
+
+위 명령은 새 요청을 보내며 결과를 개인 점검 파일에 기록합니다. 일부 피드만 점검한 파일로 공유 기준인 `access_checks.json`을 덮어쓰면 다른 클라이언트의 저장된 근거가 빠질 수 있으므로 별도 파일을 사용하세요. `python check_access.py --scope releases --provider finance-rss`처럼 `--live` 없이 실행하면 저장된 결과만 읽습니다.
+
+## 6. 참고·제외 항목과 사용 범위
+
+| 항목 | 상태 | 이유 |
+|---|---|---|
+| `nyfed-pomo` | 참고 전용, 실행·OPML 제외 | [공식 공개시장운영 안내](https://www.newyorkfed.org/markets/pomo_landing.html)의 피드 링크는 확인했으나 실제 요청은 HTTP 503. 이를 인증키가 필요하다는 뜻으로 분류하지 않음 |
+| KDI Economic Bulletin | 일반 피드 등록에서 제외 | [공식 자료 목록](https://www.kdi.re.kr/eng/research/reportList?pub_cd=P&pub_cd=R)의 응답이 RSS/Atom이 아닌 자체 XML. 별도 어댑터가 필요 |
+
+개인 키가 필요 없다는 사실은 원문·데이터의 무제한 재배포 권한을 뜻하지 않습니다. 이 저장소는 고정된 공식 주소의 읽기 전용 조회와 메타데이터·명시된 환율 필드의 해석을 제공합니다. 코드의 MIT 라이선스와 기관별 자료 이용 조건은 구분해야 합니다. SEC 기업 공시를 별도로 연동할 경우에는 [공식 EDGAR 자동 접근 안내](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)의 User-Agent·요청 빈도 정책을 확인하세요.
+
+공유하는 검증 보고서는 피드 ID·실행 인수·상태·검사 시각·행 수·기간 등 요약입니다. 실제 환율 관측값, 피드 기사 본문, 개인 키·연락처를 검증 자료에 추가하지 않습니다. 파서·목록의 자동 테스트 이력은 [VERIFICATION.md](VERIFICATION.md), 다른 데이터의 인증 설정은 [ACCESS.md](ACCESS.md), WAISOD 상품 권한은 [WAISOD.md](WAISOD.md)를 참조하세요.

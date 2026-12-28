@@ -1,6 +1,17 @@
 # Verification
 
-## Current access audit (2026-12-28)
+## RSS and Atom expansion (2026-12-28, 15:33 KST)
+
+- The fixed [feed catalog](financial_feeds.json) lists **21 active official feeds from 11 institutions** and one reference-only feed. The [OPML subscription file](financial_feeds.opml) contains only the 21 active URLs. Formats are detected from XML: RSS 1.0/RDF, RSS 2.0 and Atom 1.0, including BLS Atom feeds whose filenames end in `.rss`.
+- [financial_feed_checks.json](financial_feed_checks.json) records live requests made through the actual CLI without personal credentials. All 21 latest results succeeded: three structured FX probes returned **49 numeric observations** (ECB USD five, RBA 20 currency observations, BoC 24), while 18 release/calendar probes returned **50 metadata rows**. Metadata probes request at most three rows each; these counts are sample results, not the complete upstream feed size.
+- RBA's release feed initially failed parsing because `dc:date` used timezone-aware ISO minute precision, without seconds. After supporting that valid precision, one bounded recheck returned its single item at `2026-12-28T06:33:35Z`. The first failure and the correction are retained in `previous_checks` and the report's follow-up note. This was a parser compatibility issue, not an observed provider outage.
+- Structured values come only from verified RSS-CB numeric elements. RBA is quoted as target currency per AUD; BoC is CAD per foreign currency despite opposite source field labels; ECB USD is USD per EUR. Source dimensions, units and date basis remain in metadata. RBA's `XXX` trade-weighted index is excluded and counted; XDR remains an SDR observation. ECB `dc:date` is a feed date, not an asserted transaction or valuation timestamp.
+- Release rows carry titles, links, IDs, categories and reported dates, with no article bodies or inferred prose numbers. BIS data dates include scheduled future releases and are labeled `calendar_metadata`; the sample includes May 2027 events. IMF SDMX messages concern data/structure registration, and SEC press releases are not EDGAR filing records. An ambiguous bare-host BEA item link is skipped rather than reconstructed as a guessed URL.
+- NYFed POMO returned HTTP 503 during discovery and remains reference-only, outside the executable probes and OPML. KDI's Economic Bulletin returned custom `<response>` XML rather than RSS/Atom and is documented as excluded. These cases are not reclassified as requiring personal keys.
+- All **127 offline tests passed** (93 existing plus 34 feed tests). New tests cover formats, date precision, exact currency dimensions and quote direction, calendar event identity, numeric/prose separation, bounded fixed fetches, malformed XML/DTD handling, no partial output on errors, evidence provenance and OPML/catalog parity.
+- The main catalog now has **121 sources / 39 client commands / 82 references**. `rss-rates` is classified under numeric finance; `finance-rss` has a separate `releases` scope. The merged [access report](access_checks.json) retains each earlier provider's original check time; older API clients were not all re-requested during this expansion. See [RSS-FEEDS.md](RSS-FEEDS.md) for commands, direct subscription links and interpretation.
+
+## Initial access audit (2026-12-28, 15:20 KST)
 
 The authoritative bounded-request evidence is [access_checks.json](access_checks.json); the access requirements and exact examples are in [access_profiles.json](access_profiles.json). Human-readable groups, row counts and settings are in [ACCESS.md](ACCESS.md). The older sections below record checks from earlier releases and are not a substitute for this dated report.
 

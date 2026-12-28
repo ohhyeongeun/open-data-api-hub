@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "실행 가능한 37개 명령의 분야, 개인 설정 여부, 데이터 전달 방식과 확인용 요청 목록. probes는 검증할 요청 예시이며 현재 연결 성공, 최신 관측값 또는 실시간 제공을 보증하지 않습니다. 출처 문서는 같은 id의 sources.json 항목을 참조합니다.",
+  "description": "실행 가능한 39개 명령의 분야, 개인 설정 여부, 데이터 전달 방식과 확인용 요청 목록. probes는 검증할 요청 예시이며 현재 연결 성공, 최신 관측값 또는 실시간 제공을 보증하지 않습니다. 출처 문서는 같은 id의 sources.json 항목을 참조합니다.",
   "profiles": [
     {
       "id": "bls",
@@ -434,6 +434,253 @@
       "limitations_ko": "본인 키와 상품·거래소별 접근 권한이 필요합니다. 제공자의 제한된 demo 키 예제 성공은 개인 설정 없이 임의 종목을 조회할 수 있다는 근거가 아닙니다.",
       "example_args": ["twelve-equity", "AAPL", "NASDAQ", "2024-01-02", "2024-01-10"],
       "probes": []
+    },
+    {
+      "id": "finance-rss",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "공식 RSS·Atom 발표·일정 메타데이터",
+      "limitations_ko": "고정 목록의 공개 피드만 요청합니다. 본문·기사 숫자는 수집하지 않으며 미래 일정은 구분합니다.",
+      "probes": [
+        {
+          "id": "bok-stats",
+          "args": [
+            "finance-rss",
+            "bok-stats",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 경제통계 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-policy",
+          "args": [
+            "finance-rss",
+            "bok-policy",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 통화정책",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-minutes",
+          "args": [
+            "finance-rss",
+            "bok-minutes",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 금융통화위원회 의사록",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-monetary",
+          "args": [
+            "finance-rss",
+            "fed-monetary",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미 연준 통화정책 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-press",
+          "args": [
+            "finance-rss",
+            "fed-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미 연준 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bls-cpi",
+          "args": [
+            "finance-rss",
+            "bls-cpi",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 소비자물가 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bls-employment",
+          "args": [
+            "finance-rss",
+            "bls-employment",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 고용상황 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bls-latest",
+          "args": [
+            "finance-rss",
+            "bls-latest",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 주요 경제지표 발표 알림",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bea-news",
+          "args": [
+            "finance-rss",
+            "bea-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 국민계정·소득·무역 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "sec-press",
+          "args": [
+            "finance-rss",
+            "sec-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 SEC 시장 규제 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ecb-press",
+          "args": [
+            "finance-rss",
+            "ecb-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽중앙은행 발표·연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ecb-statistics",
+          "args": [
+            "finance-rss",
+            "ecb-statistics",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽중앙은행 통계 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boj-stats",
+          "args": [
+            "finance-rss",
+            "boj-stats",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본은행 통계 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boj-news",
+          "args": [
+            "finance-rss",
+            "boj-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본은행 새 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "rba-policy",
+          "args": [
+            "finance-rss",
+            "rba-policy",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "호주중앙은행 정책·보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bis-press",
+          "args": [
+            "finance-rss",
+            "bis-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "BIS 국제금융 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bis-statistics",
+          "args": [
+            "finance-rss",
+            "bis-statistics",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "BIS 통계 발표 달력",
+          "expectation": "metadata"
+        },
+        {
+          "id": "imf-sdmx-updates",
+          "args": [
+            "finance-rss",
+            "imf-sdmx-updates",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "IMF SDMX 통계 등록·구조 변경 알림",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "rss-rates",
+      "scope": "finance",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "RSS-CB 구조화 환율 관측값",
+      "limitations_ko": "피드에 포함된 최근 범위이며 제공자별 단위와 날짜 의미를 보존합니다. 전체 과거 이력이나 거래 시세가 아닙니다.",
+      "probes": [
+        {
+          "id": "ecb-fx-usd",
+          "args": [
+            "rss-rates",
+            "ecb-fx-usd"
+          ],
+          "description_ko": "유로 기준 미국 달러 환율 RSS",
+          "expectation": "numeric"
+        },
+        {
+          "id": "rba-fx",
+          "args": [
+            "rss-rates",
+            "rba-fx"
+          ],
+          "description_ko": "호주 달러 기준 환율 RSS",
+          "expectation": "numeric"
+        },
+        {
+          "id": "boc-fx",
+          "args": [
+            "rss-rates",
+            "boc-fx"
+          ],
+          "description_ko": "캐나다 달러 환산 환율 RSS",
+          "expectation": "numeric"
+        }
+      ]
     }
   ]
 }

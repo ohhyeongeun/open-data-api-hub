@@ -4,3 +4,4 @@ __pycache__/
 *.csv
 output/
 access_checks.local.json
+rss_checks.local.json

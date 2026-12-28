@@ -18,7 +18,7 @@ PROFILES = ROOT / "access_profiles.json"
 SNAPSHOT = ROOT / "access_checks.json"
 TIMEOUT_SECONDS = 90
 MAX_CAPTURE_BYTES = 16 * 1024 * 1024
-SCOPES = {"finance", "news", "compute"}
+SCOPES = {"finance", "news", "compute", "releases"}
 STATUSES = {"verified_live", "empty", "no_numeric_data", "failed", "not_tested",
             "requires_setup", "local_only"}
 
@@ -158,7 +158,7 @@ def run_probe(profile, probe, env, secrets, run_command, progress):
         else:
             result.update(summarize_rows(process.stdout, profile))
             if result["status"] == "failed":
-                result["error"] = "The news probe returned no usable metadata."
+                result["error"] = "The metadata probe returned no usable metadata."
     except subprocess.TimeoutExpired:
         result.update(status="failed", error=f"The CLI exceeded its {TIMEOUT_SECONDS}-second timeout.")
     except (json.JSONDecodeError, UnicodeError):
@@ -259,7 +259,7 @@ def main(argv=None, *, profiles_path=PROFILES, snapshot_path=SNAPSHOT, run_comma
     out, err = out or sys.stdout, err or sys.stderr
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--live", action="store_true", help="Make bounded API requests without personal API credentials")
-    parser.add_argument("--scope", choices=("finance", "news", "compute", "all"), default="finance")
+    parser.add_argument("--scope", choices=("finance", "news", "compute", "releases", "all"), default="finance")
     parser.add_argument("--provider", action="append", help="Provider ID; repeat for multiple providers")
     parser.add_argument("--output", type=Path, help="Save a new live verification report (metadata only)")
     args = parser.parse_args(argv)

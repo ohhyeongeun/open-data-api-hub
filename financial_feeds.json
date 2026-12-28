@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-28",
+  "timezone": "Asia/Seoul",
+  "description": "공식 RSS 1.0/RDF·RSS 2.0·Atom 피드. 구조화된 환율, 발표 메타데이터, 발표 일정을 구분하며 실제 CLI 점검은 financial_feed_checks.json을 확인합니다.",
+  "verification_report": "financial_feed_checks.json",
+  "subscription_file": "financial_feeds.opml",
+  "feeds": [
+    {
+      "id": "bok-stats",
+      "title": "한국은행 경제통계 발표",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "통계 발표 제목·원문 링크입니다. ECOS 수치 시계열을 대신하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bok-policy",
+      "title": "한국은행 통화정책",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "통화정책 관련 발표의 메타데이터이며 기준금리 숫자를 본문에서 추출하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bok-minutes",
+      "title": "한국은행 금융통화위원회 의사록",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/B0000245/news.rss?menuNo=200789",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "의사록 게시 알림과 원문 링크입니다. 의사록 본문은 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "fed-monetary",
+      "title": "미 연준 통화정책 발표",
+      "provider": "Federal Reserve Board",
+      "region": "US",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "discovery_url": "https://www.federalreserve.gov/feeds/feeds.htm",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "정책 발표 알림이며 정책금리 수치나 거래 주문을 제공하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "fed-press",
+      "title": "미 연준 보도자료",
+      "provider": "Federal Reserve Board",
+      "region": "US",
+      "category": "institutional_news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "discovery_url": "https://www.federalreserve.gov/feeds/feeds.htm",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "bls-cpi",
+      "title": "미국 소비자물가 발표",
+      "provider": "Bureau of Labor Statistics",
+      "region": "US",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bls.gov/feed/cpi.rss",
+      "discovery_url": "https://www.bls.gov/feed/",
+      "format": "atom1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "실제 형식은 Atom 1.0입니다. CPI 수치 시계열은 기존 bls 명령으로 조회합니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 12
+      }
+    },
+    {
+      "id": "bls-employment",
+      "title": "미국 고용상황 발표",
+      "provider": "Bureau of Labor Statistics",
+      "region": "US",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bls.gov/feed/empsit.rss",
+      "discovery_url": "https://www.bls.gov/feed/",
+      "format": "atom1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "실제 형식은 Atom 1.0입니다. 고용 발표 메타데이터를 반환합니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 12
+      }
+    },
+    {
+      "id": "bls-latest",
+      "title": "미국 주요 경제지표 발표 알림",
+      "provider": "Bureau of Labor Statistics",
+      "region": "US",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bls.gov/feed/bls_latest.rss",
+      "discovery_url": "https://www.bls.gov/feed/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "숫자가 description에 포함돼도 이 클라이언트는 구조화된 수치로 해석하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 1
+      }
+    },
+    {
+      "id": "bea-news",
+      "title": "미국 국민계정·소득·무역 발표",
+      "provider": "Bureau of Economic Analysis",
+      "region": "US",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://apps.bea.gov/rss/rss.xml",
+      "discovery_url": "https://www.bea.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "GDP·소득·무역 발표 목록입니다. 자체 data/current/percentChange 확장 필드의 수치 의미를 추정하지 않습니다. 잘못된 링크는 제외합니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 52
+      }
+    },
+    {
+      "id": "sec-press",
+      "title": "미국 SEC 시장 규제 보도자료",
+      "provider": "Securities and Exchange Commission",
+      "region": "US",
+      "category": "regulation",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.sec.gov/news/pressreleases.rss",
+      "discovery_url": "https://www.sec.gov/newsroom/press-releases",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "SEC 기관 보도자료이며 개별 기업 EDGAR 제출 공시 피드가 아닙니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 25
+      }
+    },
+    {
+      "id": "ecb-press",
+      "title": "유럽중앙은행 발표·연설",
+      "provider": "European Central Bank",
+      "region": "EU",
+      "category": "institutional_news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+      "discovery_url": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "ecb-statistics",
+      "title": "유럽중앙은행 통계 발표",
+      "provider": "European Central Bank",
+      "region": "EU",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ecb.europa.eu/rss/statpress.html",
+      "discovery_url": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "ecb-fx-usd",
+      "title": "유로 기준 미국 달러 환율 RSS",
+      "provider": "European Central Bank",
+      "region": "EU",
+      "category": "fx",
+      "data_kind": "fx_rates",
+      "feed_url": "https://www.ecb.europa.eu/rss/fxref-usd.html",
+      "discovery_url": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "feed_dc_date",
+      "note_ko": "EUR 1단위당 USD 기준환율입니다. period는 피드 dc:date이며 거래·평가 시각으로 단정하지 않습니다. 피드가 제공한 최근 범위만 반환합니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 5
+      },
+      "numeric_parser": "ecb-cb11",
+      "quote_convention": "target_per_base",
+      "expected_base_currency": "EUR",
+      "expected_target_currency": "USD"
+    },
+    {
+      "id": "boj-stats",
+      "title": "일본은행 통계 발표",
+      "provider": "Bank of Japan",
+      "region": "JP",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.boj.or.jp/en/rss/statistics.xml",
+      "discovery_url": "https://www.boj.or.jp/en/tips.htm",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 58
+      }
+    },
+    {
+      "id": "boj-news",
+      "title": "일본은행 새 소식",
+      "provider": "Bank of Japan",
+      "region": "JP",
+      "category": "institutional_news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "discovery_url": "https://www.boj.or.jp/en/tips.htm",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 49
+      }
+    },
+    {
+      "id": "rba-policy",
+      "title": "호주중앙은행 정책·보도자료",
+      "provider": "Reserve Bank of Australia",
+      "region": "AU",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+      "discovery_url": "https://www.rba.gov.au/updates/rss-feeds.html",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 1
+      }
+    },
+    {
+      "id": "rba-fx",
+      "title": "호주 달러 기준 환율 RSS",
+      "provider": "Reserve Bank of Australia",
+      "region": "AU",
+      "category": "fx",
+      "data_kind": "fx_rates",
+      "feed_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
+      "discovery_url": "https://www.rba.gov.au/updates/rss-feeds.html",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "cb_observation_period",
+      "note_ko": "AUD 1단위당 외화 값입니다. 통화쌍이 아닌 XXX/TWI는 제외하고 제외 건수를 표시합니다. XDR은 특별인출권입니다. 과거 전체 이력 API가 아닙니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 21
+      },
+      "numeric_parser": "rba-cb12",
+      "quote_convention": "target_per_base",
+      "expected_base_currency": "AUD",
+      "skip_target_currencies": [
+        "XXX"
+      ]
+    },
+    {
+      "id": "boc-fx",
+      "title": "캐나다 달러 환산 환율 RSS",
+      "provider": "Bank of Canada",
+      "region": "CA",
+      "category": "fx",
+      "data_kind": "fx_rates",
+      "feed_url": "https://www.bankofcanada.ca/valet/fx_rss/",
+      "discovery_url": "https://www.bankofcanada.ca/rss-feeds/",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "cb_observation_period",
+      "note_ko": "외화 1단위당 CAD 값입니다. 제공자의 baseCurrency/targetCurrency 이름과 호주 피드의 환율 방향이 달라 제공자별로 단위를 매핑합니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 24
+      },
+      "numeric_parser": "boc-cb11",
+      "quote_convention": "base_per_target",
+      "expected_base_currency": "CAD",
+      "numeric_documentation_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
+    },
+    {
+      "id": "bis-press",
+      "title": "BIS 국제금융 보도자료",
+      "provider": "Bank for International Settlements",
+      "region": "international",
+      "category": "institutional_news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bis.org/doclist/all_pressrels.rss",
+      "discovery_url": "https://www.bis.org/rss",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 발표의 제목·링크·날짜·분류를 반환합니다. 기사·보고서 본문과 본문 숫자는 수집하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 7
+      }
+    },
+    {
+      "id": "bis-statistics",
+      "title": "BIS 통계 발표 달력",
+      "provider": "Bank for International Settlements",
+      "region": "international",
+      "category": "release_calendar",
+      "data_kind": "calendar_metadata",
+      "feed_url": "https://data.bis.org/feed.xml",
+      "discovery_url": "https://data.bis.org/help/tools",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "scheduled_release",
+      "note_ko": "과거와 미래 발표 예정일이 함께 있는 달력입니다. 미래 날짜를 이미 발표된 뉴스로 표시하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 121
+      }
+    },
+    {
+      "id": "imf-sdmx-updates",
+      "title": "IMF SDMX 통계 등록·구조 변경 알림",
+      "provider": "International Monetary Fund",
+      "region": "international",
+      "category": "data_updates",
+      "data_kind": "release_metadata",
+      "feed_url": "https://sdmxcentral.imf.org/rss.xml",
+      "discovery_url": "https://dsbb.imf.org/content/pdfs/IMFSDMXCentralUserGuide.pdf",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "registry_event",
+      "note_ko": "SDMX 데이터·구조 등록, 변경, 삭제 알림입니다. IMF 보도자료나 경제지표 값 자체가 아닙니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": 200,
+        "raw_entries": 22
+      }
+    },
+    {
+      "id": "nyfed-pomo",
+      "title": "뉴욕연은 공개시장조작 피드 (연결 미확인)",
+      "provider": "Federal Reserve Bank of New York",
+      "region": "US",
+      "category": "market_operations",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.newyorkfed.org/medialibrary/media/rss/feeds/pomo.xml",
+      "discovery_url": "https://www.newyorkfed.org/markets/pomo_landing.html",
+      "format": "unverified",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공식 안내에서 링크를 확인했으나 조사 시 HTTP 503을 반환했습니다. 실행·OPML 구독 목록에서 제외하며 인증키 필요로 단정하지 않습니다.",
+      "discovery_check": {
+        "date": "2026-12-28",
+        "http_status": null,
+        "raw_entries": null
+      }
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "id": "kdi-bulletin",
+      "feed_url": "https://www.kdi.re.kr/eng/rss/eb",
+      "discovery_url": "https://www.kdi.re.kr/eng/research/reportList?pub_cd=P&pub_cd=R",
+      "reason": "HTTP 200이나 RSS/Atom이 아닌 자체 response XML. 별도 어댑터가 필요해 일반 피드에 포함하지 않음."
+    }
+  ]
+}
