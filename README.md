@@ -1,10 +1,36 @@
 # Open Data API Hub
 
-[English](README.en.md) · [简体中文](README.zh-CN.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md) · [WAISOD API 연동](WAISOD.md) · [시장·컴퓨팅 데이터](MARKET-COMPUTE.md)
+[English](README.en.md) · [简体中文](README.zh-CN.md) · [인증·실제 조회 분류](ACCESS.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md) · [WAISOD API 연동](WAISOD.md) · [시장·컴퓨팅 데이터](MARKET-COMPUTE.md)
 
 금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 119개 중 37개에 실행 가능한 클라이언트가 있습니다. 인증이 필요한 서비스는 본인의 데이터 이용 권한과 키를 설정해야 합니다.
 
 WAISOD/Waiker의 종목 기본정보·종가·재무제표 조회 클라이언트를 추가했습니다. [9개 분류·143개 카탈로그 문서 목록](WAISOD-CATALOG.md)도 제공합니다. 공식 API Viewer와 합성 응답으로 구현을 검증했으며, 개인 인증키를 사용한 실서버 호출은 미검증입니다. 원래 요청한 티커 변경 이력은 스키마를 확인했지만 실제 요청 경로를 확인하지 못해 참고 항목으로 유지합니다. [설정과 조회 범위](WAISOD.md)를 확인하세요.
+
+## 개인 키 없이 시작하기
+
+현재 구현을 **개인 키 없이 조회하는 금융·거시경제 수집기 22개**, **개인 설정이 필요한 수집기 11개**, 뉴스 1개, 컴퓨팅 2개, 로컬 사례 자료 1개로 나눴습니다. 키가 필요 없다는 사실과 실제 조회에 성공했다는 사실은 별도로 기록합니다. [접근 분류와 확인 결과](ACCESS.md), [실제 조회 기록](access_checks.json), [실행 예제·설정 목록](access_profiles.json)을 확인하세요.
+
+**2026-12-28 15:20 한국시간 점검:** 금융 수집기 22개에서 대표 요청 23개가 실제 수치를 반환했습니다. 21개 수집기는 첫 시도에 성공했고, 노르웨이 중앙은행 1개는 연결 실패·시간 초과 후 한 차례 재확인에서 성공했습니다. 최초 실패도 보고서에 보존했으며, 필터 출력의 `prior_failure`로 확인할 수 있습니다. 개인 설정 11개는 인증 조회를 하지 않았습니다.
+
+```sh
+# 저장된 점검에서 실제 수치가 반환된 무인증 금융 수집기만 보기
+python datahub.py catalog --access no-key --scope finance --verified
+python datahub.py --format csv catalog --access no-key --scope finance --verified
+
+# 개인 키·계정·이용권한 설정이 필요한 수집기 / 문서 참조 / 로컬 자료
+python datahub.py catalog --access personal-setup
+python datahub.py catalog --access reference
+python datahub.py catalog --access local
+
+# 저장된 점검 결과 보기 (네트워크 요청 없음)
+python check_access.py
+# 현재 환경에서 무인증 금융 예제를 다시 호출하고 별도 파일로 저장
+python check_access.py --live --scope finance --output access_checks.local.json
+```
+
+`--verified`는 **저장된 점검 시점과 예제 범위**를 기준으로 한 필터입니다. 새로운 호출이나 실시간 시세 보장을 뜻하지 않습니다. 재점검은 개인 설정이 필요한 API를 건너뛰고, 알려진 인증 환경변수를 제거한 별도 프로세스에서 실행합니다. 응답 행 수, 실제 수치가 있는 행 수, 데이터 기간, 성공·실패 상태만 기록합니다. 상세 목록의 `reference`와 WAISOD 문서 143개는 조회 성공 목록에 포함하지 않습니다.
+
+## 전체 실행 명령
 
 | 실행 명령 | 데이터 | 인증 |
 |---|---|---|

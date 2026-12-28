@@ -1,16 +1,30 @@
 # Verification
 
+## Current access audit (2026-12-28)
+
+The authoritative bounded-request evidence is [access_checks.json](access_checks.json); the access requirements and exact examples are in [access_profiles.json](access_profiles.json). Human-readable groups, row counts and settings are in [ACCESS.md](ACCESS.md). The older sections below record checks from earlier releases and are not a substitute for this dated report.
+
+- The 37 command profiles separate 22 remote keyless financial/macro clients, 11 personal-setup clients, one news feed, two compute clients and one local historical registry. All 82 reference entries remain outside the executable checks. The separate 143-document WAISOD index is navigation metadata.
+- The full live batch completed at `2026-12-28T06:20:07Z` (15:20:07 KST). It executed 26 representative remote probes: 25 succeeded and Norges Bank failed with a connection/timeout diagnostic. No personal API credential was used; all known credential environment variables were removed from the child-process environment, and personal-setup/local profiles were skipped.
+- One bounded Norges Bank recheck succeeded at `2026-12-28T06:20:30Z` (15:20:30 KST), returning seven numeric rows. Its initial failure is retained under `previous_checks`, and catalog output exposes `prior_failure: true`. No other provider was retried. This preserves the observed transient failure instead of reporting uninterrupted availability.
+- Latest successful financial examples cover **22 clients / 23 probes / 146 numeric rows**. Treasury debt and auctions are separate probes. These requests verify the specified historical sample or current snapshot, not all series, complete histories, freshness guarantees, real-time trading data or browser CORS support. The sovereign example checks only Korea's official reserves for 2022–2024.
+- Separately, WAEDGE RSS returned three metadata rows; Azure T4 eastus returned nine hourly retail tariff rows; BLS storage PPI returned 12 monthly values. These are excluded from financial success counts. The local `sovereign-events` registry was not treated as a remote request. Eleven personal-setup commands remain unverified for authenticated live access.
+- `catalog --access no-key --scope finance --verified` and the default `check_access.py` use saved evidence without network calls. `check_access.py --live` explicitly reruns curated examples; empty, all-null and failed financial responses cannot become `verified_live`. The committed report contains status/count/period metadata, no returned observation values or personal credentials.
+- All **93 offline tests passed** (72 existing plus 21 access-audit tests). New coverage verifies credential stripping, fixed bounded subprocess commands, numeric/metadata/empty distinctions, no raw-data exports, prior-failure preservation, exact-argument evidence matching, multi-probe filtering and exclusion of personal/local/reference items from verified remote results. These offline tests do not replace the live checks above.
+
+## Initial implementation (historical)
+
 - 12 offline tests: all six adapters and catalog, nulls and precision, period validation, API error masking, missing credentials, partial-response rejection and OpenDART pagination.
 - Live examples checked: World Bank (3 rows), BLS (24), NY Fed (7), Binance (1). Results are not included in this repository. Counts reflect the example requests at the time of testing, not provider guarantees.
 - ECOS and OpenDART: tested against synthetic API responses. No private credential was used and live authenticated access is unverified.
-- Published source code contains no API keys or fetched market datasets.
+- Published source code contains no personal API keys. Early CLI checks did not commit their response datasets; later web examples contain explicitly dated public snapshots as described below.
 
 ## Global expansion
 
 - 33 offline tests passed (original 12 + 21 expansion tests). Tests cover policy-rate bulk ZIP filtering, date ranges, real-time vintages, FX quote direction, 100-unit normalization, provider result paging, missing yields, and catalog CSV/JSON parity.
 - 15 newly enabled source clients successfully queried live: BIS, IMF, BOJ, ECB FX, BoC, BCB, BCRA, NBP, NBU, Norges Bank, RBA, US Treasury Fiscal Data (both debt and auctions), US Treasury par yields, ECB AAA yields, and Japan MOF JGB yields.
 - BIS historical sample: 78 monthly rows across 39 series for Jan–Feb 2024. That sample does not represent the maximum available coverage. BIS REST returned 503 during testing, but the official CSV ZIP returned 200 and parsed successfully.
-- New key-authenticated clients (FRED, J-Quants, FSC/KRX and KOSIS) were tested with synthetic response shapes; no user tokens were obtained or used. No provider dataset or live credentials are published.
+- New key-authenticated clients (FRED, J-Quants, FSC/KRX and KOSIS) were tested with synthetic response shapes; no user tokens were obtained or used. Their authenticated response datasets and live credentials are not published.
 - Official reference URLs describe access choices; reference listings do not promise that their endpoints were live-tested.
 
 ## Sovereign public finance

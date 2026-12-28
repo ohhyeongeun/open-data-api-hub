@@ -1,0 +1,586 @@
+{
+  "schema_version": 1,
+  "mode": "live",
+  "checked_at": "2026-12-28T06:20:30+00:00",
+  "timezone": "UTC",
+  "scope": "all",
+  "personal_credentials_used": false,
+  "results": [
+    {
+      "provider": "bls",
+      "probe_id": "bls-cpi-2024",
+      "args": [
+        "bls",
+        "CUUR0000SA0",
+        "2024",
+        "2024"
+      ],
+      "status": "verified_live",
+      "row_count": 12,
+      "non_null_values": 12,
+      "first_period": "2024-01",
+      "last_period": "2024-12",
+      "checked_at": "2026-12-28T06:19:29+00:00"
+    },
+    {
+      "provider": "nyfed",
+      "probe_id": "nyfed-effr-202401",
+      "args": [
+        "nyfed",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:30+00:00"
+    },
+    {
+      "provider": "binance",
+      "probe_id": "binance-btcusdt-snapshot",
+      "args": [
+        "binance",
+        "BTCUSDT"
+      ],
+      "status": "verified_live",
+      "row_count": 1,
+      "non_null_values": 1,
+      "first_period": "2026-12-28T06:19:24.648000+00:00",
+      "last_period": "2026-12-28T06:19:24.648000+00:00",
+      "checked_at": "2026-12-28T06:19:31+00:00"
+    },
+    {
+      "provider": "ecos",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "dart",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "worldbank",
+      "probe_id": "worldbank-kor-gdp-2022-2024",
+      "args": [
+        "worldbank",
+        "NY.GDP.MKTP.CD",
+        "2022",
+        "2024",
+        "--country",
+        "KOR"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 3,
+      "first_period": "2022",
+      "last_period": "2024",
+      "checked_at": "2026-12-28T06:19:29+00:00"
+    },
+    {
+      "provider": "bis",
+      "probe_id": "bis-kr-policy-rate-202401",
+      "args": [
+        "bis",
+        "KR",
+        "M",
+        "2024-01",
+        "2024-01"
+      ],
+      "status": "verified_live",
+      "row_count": 1,
+      "non_null_values": 1,
+      "first_period": "2024-01",
+      "last_period": "2024-01",
+      "checked_at": "2026-12-28T06:19:38+00:00"
+    },
+    {
+      "provider": "imf",
+      "probe_id": "imf-kor-growth-2022-2024",
+      "args": [
+        "imf",
+        "NGDP_RPCH",
+        "2022",
+        "2024",
+        "--country",
+        "KOR"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 3,
+      "first_period": "2022",
+      "last_period": "2024",
+      "checked_at": "2026-12-28T06:19:34+00:00"
+    },
+    {
+      "provider": "fred",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "ecb",
+      "probe_id": "ecb-usd-eur-202401",
+      "args": [
+        "ecb",
+        "USD",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:38+00:00"
+    },
+    {
+      "provider": "boj",
+      "probe_id": "boj-tankan-2024",
+      "args": [
+        "boj",
+        "CO",
+        "TK99F1000601GCQ01000",
+        "202401",
+        "202404"
+      ],
+      "status": "verified_live",
+      "row_count": 4,
+      "non_null_values": 4,
+      "first_period": "2024-Q1",
+      "last_period": "2024-Q4",
+      "checked_at": "2026-12-28T06:19:36+00:00"
+    },
+    {
+      "provider": "boc",
+      "probe_id": "boc-usd-cad-202401",
+      "args": [
+        "boc",
+        "FXUSDCAD",
+        "2024-01-02",
+        "2024-01-04"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 3,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-04",
+      "checked_at": "2026-12-28T06:19:37+00:00"
+    },
+    {
+      "provider": "bcb",
+      "probe_id": "bcb-selic-202401",
+      "args": [
+        "bcb",
+        "432",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 9,
+      "non_null_values": 9,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:41+00:00"
+    },
+    {
+      "provider": "bcra",
+      "probe_id": "bcra-variable-1-202401",
+      "args": [
+        "bcra",
+        "1",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:41+00:00"
+    },
+    {
+      "provider": "nbp",
+      "probe_id": "nbp-usd-202401",
+      "args": [
+        "nbp",
+        "USD",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:46+00:00"
+    },
+    {
+      "provider": "nbu",
+      "probe_id": "nbu-usd-202401",
+      "args": [
+        "nbu",
+        "USD",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 9,
+      "non_null_values": 9,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:42+00:00"
+    },
+    {
+      "provider": "norges",
+      "probe_id": "norges-usd-202401",
+      "args": [
+        "norges",
+        "USD",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:20:30+00:00",
+      "previous_checks": [
+        {
+          "provider": "norges",
+          "probe_id": "norges-usd-202401",
+          "args": [
+            "norges",
+            "USD",
+            "2024-01-02",
+            "2024-01-10"
+          ],
+          "status": "failed",
+          "row_count": 0,
+          "non_null_values": 0,
+          "first_period": null,
+          "last_period": null,
+          "checked_at": "2026-12-28T06:20:05+00:00",
+          "error": "norges: Provider connection failed or timed out."
+        }
+      ]
+    },
+    {
+      "provider": "rba",
+      "probe_id": "rba-cash-target-202401",
+      "args": [
+        "rba",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:46+00:00"
+    },
+    {
+      "provider": "jquants",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "kr-stocks",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "kosis",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "treasury",
+      "probe_id": "treasury-debt-202401",
+      "args": [
+        "treasury",
+        "debt",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:48+00:00"
+    },
+    {
+      "provider": "treasury",
+      "probe_id": "treasury-auctions-202401",
+      "args": [
+        "treasury",
+        "auctions",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 12,
+      "non_null_values": 12,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:48+00:00"
+    },
+    {
+      "provider": "us-yield",
+      "probe_id": "us-yield-10y-202401",
+      "args": [
+        "us-yield",
+        "10Y",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:49+00:00"
+    },
+    {
+      "provider": "ecb-yield",
+      "probe_id": "ecb-yield-10y-202401",
+      "args": [
+        "ecb-yield",
+        "10Y",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 7,
+      "non_null_values": 7,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:58+00:00"
+    },
+    {
+      "provider": "jgb",
+      "probe_id": "jgb-10y-202401",
+      "args": [
+        "jgb",
+        "10Y",
+        "2024-01-02",
+        "2024-01-10"
+      ],
+      "status": "verified_live",
+      "row_count": 4,
+      "non_null_values": 4,
+      "first_period": "2024-01-04",
+      "last_period": "2024-01-10",
+      "checked_at": "2026-12-28T06:19:56+00:00"
+    },
+    {
+      "provider": "sovereign",
+      "probe_id": "sovereign-kor-reserves-2022-2024",
+      "args": [
+        "sovereign",
+        "KOR",
+        "2022",
+        "2024",
+        "--metric",
+        "official_reserves"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 3,
+      "first_period": "2022",
+      "last_period": "2024",
+      "checked_at": "2026-12-28T06:19:58+00:00"
+    },
+    {
+      "provider": "sovereign-events",
+      "probe_id": "sovereign-events-local-registry",
+      "args": [
+        "sovereign-events",
+        "ALL"
+      ],
+      "status": "local_only",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "waedge-news",
+      "probe_id": "waedge-news-recent-3",
+      "args": [
+        "waedge-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-28T05:05:08+00:00",
+      "last_period": "2026-12-28T05:30:00+00:00",
+      "checked_at": "2026-12-28T06:20:02+00:00"
+    },
+    {
+      "provider": "waisod-security",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "waisod-prices",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "waisod-financials",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "azure-gpu",
+      "probe_id": "azure-t4-eastus-snapshot",
+      "args": [
+        "azure-gpu",
+        "Standard_NC4as_T4_v3",
+        "eastus"
+      ],
+      "status": "verified_live",
+      "row_count": 9,
+      "non_null_values": 9,
+      "first_period": "2026-12-28T06:19:58+00:00",
+      "last_period": "2026-12-28T06:19:58+00:00",
+      "checked_at": "2026-12-28T06:20:02+00:00"
+    },
+    {
+      "provider": "hardware-ppi",
+      "probe_id": "hardware-storage-ppi-2024",
+      "args": [
+        "hardware-ppi",
+        "storage",
+        "2024",
+        "2024"
+      ],
+      "status": "verified_live",
+      "row_count": 12,
+      "non_null_values": 12,
+      "first_period": "2024-01",
+      "last_period": "2024-12",
+      "checked_at": "2026-12-28T06:20:01+00:00"
+    },
+    {
+      "provider": "deribit",
+      "probe_id": "deribit-eth-futures-snapshot",
+      "args": [
+        "deribit",
+        "ETH",
+        "future"
+      ],
+      "status": "verified_live",
+      "row_count": 14,
+      "non_null_values": 14,
+      "first_period": "2026-12-28T06:20:04.011000+00:00",
+      "last_period": "2026-12-28T06:20:04.011000+00:00",
+      "checked_at": "2026-12-28T06:20:05+00:00"
+    },
+    {
+      "provider": "cftc-cot",
+      "probe_id": "cftc-wti-futures-202401",
+      "args": [
+        "cftc-cot",
+        "067651",
+        "2024-01-02",
+        "2024-01-31",
+        "--report",
+        "futures"
+      ],
+      "status": "verified_live",
+      "row_count": 5,
+      "non_null_values": 5,
+      "first_period": "2024-01-02",
+      "last_period": "2024-01-30",
+      "checked_at": "2026-12-28T06:20:07+00:00"
+    },
+    {
+      "provider": "eia-oil",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    },
+    {
+      "provider": "twelve-equity",
+      "probe_id": null,
+      "args": [],
+      "status": "requires_setup",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null
+    }
+  ],
+  "verification_note": "A nonempty curated example was checked; full history, ongoing availability and redistribution rights are not guaranteed.",
+  "initial_batch_completed_at": "2026-12-28T06:20:07+00:00",
+  "follow_up_note": "Norges Bank succeeded on one bounded recheck after a connection failure or timeout. The earlier failed check is retained in previous_checks; no other provider was retried."
+}

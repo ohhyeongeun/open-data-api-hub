@@ -1,6 +1,9 @@
 {
   "schema_version": 2,
   "policy": "Check dataset and provider terms before use or redistribution. Catalog listing is neither a licensing grant nor a guarantee of coverage.",
+  "access_guide": "ACCESS.md",
+  "access_profiles": "access_profiles.json",
+  "live_check_report": "access_checks.json",
   "sources": [
     {
       "id": "bls",

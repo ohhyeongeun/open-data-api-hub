@@ -884,12 +884,77 @@ HANDLERS.update({"kr-stocks":kr_stocks,"sovereign":sovereign,"sovereign-events":
 HANDLERS.update({f.__name__.replace("_","-"):f for f in (hardware_ppi,azure_gpu,deribit,cftc_cot,eia_oil,twelve_equity)})
 HANDLERS.update({f.__name__.replace("_", "-"):f for f in (waisod_security,waisod_prices,waisod_financials)})
 FIELDS = ("source","series","period","value","unit","metadata")
+
+def catalog_availability(profiles, report):
+    """Join saved probe evidence to the exact checked command, without networking."""
+    evidence = {(r["provider"], r.get("probe_id")): r for r in report.get("results", [])}
+    result = {}
+    for profile in profiles:
+        group = ("local" if profile["delivery"] == "local" else
+                 "no-key" if profile["access"] == "no_key" else "personal-setup")
+        checks = []
+        for probe in profile.get("probes", []):
+            check = evidence.get((profile["id"], probe["id"]))
+            if check and check.get("args") == probe["args"]:
+                checks.append(check)
+        if group == "personal-setup":
+            status = "requires_setup"
+        elif group == "local":
+            status = "local_only"
+        elif not checks:
+            status = "not_tested"
+        elif (len(checks) == len(profile.get("probes", [])) and
+              all(c["status"] == "verified_live" for c in checks)):
+            status = "verified_live"
+        elif any(c["status"] == "verified_live" for c in checks):
+            status = "partial"
+        else:
+            status = "not_verified"
+        dates = [c["checked_at"] for c in checks if c.get("checked_at")]
+        result[profile["id"]] = {
+            "access_group": group, "scope": profile["scope"],
+            "delivery": profile["delivery"], "verification_status": status,
+            "checked_at": max(dates) if dates else None,
+            "prior_failure": any(previous.get("status") in ("failed", "empty", "no_numeric_data")
+                                 for check in checks for previous in check.get("previous_checks", [])),
+            "settings": profile["settings"],
+        }
+    return result
+
+def filtered_catalog(a, catalog):
+    profiles = json.loads((ROOT / "access_profiles.json").read_text(encoding="utf-8"))["profiles"]
+    evidence_path = ROOT / "access_checks.json"
+    report = json.loads(evidence_path.read_text(encoding="utf-8")) if evidence_path.exists() else {}
+    availability = catalog_availability(profiles, report)
+    entries = []
+    for entry in catalog["sources"]:
+        info = availability.get(entry["id"], {
+            "access_group": "reference", "scope": None, "delivery": "reference",
+            "verification_status": "reference_only", "checked_at": None, "prior_failure": False, "settings": [],
+        })
+        if a.access and info["access_group"] != a.access:
+            continue
+        if a.scope and info["scope"] != a.scope:
+            continue
+        if a.verified and info["verification_status"] != "verified_live":
+            continue
+        entries.append({**entry, "availability": info})
+    return {**catalog, "verification_note":
+            "Filters use saved checks, not a new request. See access_checks.json for commands, dates and limitations.",
+            "sources": entries}
+
 def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--format",choices=("json","csv"),default="json")
     sub = parser.add_subparsers(dest="provider",required=True)
-    sub.add_parser("catalog")
+    catalog_parser = sub.add_parser("catalog")
+    catalog_parser.add_argument("--access", choices=("no-key", "personal-setup", "reference", "local"),
+                                help="Separate remote keyless clients, personal setup, references and local records")
+    catalog_parser.add_argument("--scope", choices=("finance", "news", "compute"),
+                                help="Filter implemented clients; finance includes macroeconomic and sovereign data")
+    catalog_parser.add_argument("--verified", action="store_true",
+                                help="Only clients whose saved example checks all succeeded; does not call APIs")
     for provider in HANDLERS:
         p = sub.add_parser(provider)
         if provider in ("worldbank","bls","imf"):
@@ -976,9 +1041,16 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     try:
         if a.provider == "catalog":
             payload=(ROOT / "sources.json").read_text(encoding="utf-8")
+            filtered = bool(a.access or a.scope or a.verified)
+            if filtered:
+                payload = json.dumps(filtered_catalog(a, json.loads(payload)), ensure_ascii=False, indent=2) + "\n"
             if a.format=="csv":
                 items=json.loads(payload)["sources"]
                 cols=("id","area","category","mode","access","auth","docs","origin","note")
+                if filtered:
+                    cols += ("access_group", "scope", "delivery", "verification_status", "checked_at", "prior_failure", "settings")
+                    items = [{**entry, **entry["availability"],
+                              "settings": ";".join(entry["availability"]["settings"])} for entry in items]
                 writer=csv.DictWriter(out,cols,lineterminator="\n",extrasaction="ignore")
                 writer.writeheader()
                 writer.writerows(items)
