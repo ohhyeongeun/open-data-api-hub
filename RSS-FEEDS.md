@@ -1,6 +1,6 @@
 # 금융·경제 RSS/Atom 피드
 
-[21개 피드 일괄 구독 OPML](financial_feeds.opml) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
+[32개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
 
 **개인 API 키 없이 읽는 공식 피드 21개**를 등록했습니다. 한국·미국·일본·유럽·호주·캐나다와 국제기구의 **발표 메타데이터 17개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
 
@@ -212,3 +212,21 @@ python check_access.py --live --scope all --provider finance-rss --provider rss-
 개인 키가 필요 없다는 사실은 원문·데이터의 무제한 재배포 권한을 뜻하지 않습니다. 이 저장소는 고정된 공식 주소의 읽기 전용 조회와 메타데이터·명시된 환율 필드의 해석을 제공합니다. 코드의 MIT 라이선스와 기관별 자료 이용 조건은 구분해야 합니다. SEC 기업 공시를 별도로 연동할 경우에는 [공식 EDGAR 자동 접근 안내](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)의 User-Agent·요청 빈도 정책을 확인하세요.
 
 공유하는 검증 보고서는 피드 ID·실행 인수·상태·검사 시각·행 수·기간 등 요약입니다. 실제 환율 관측값, 피드 기사 본문, 개인 키·연락처를 검증 자료에 추가하지 않습니다. 파서·목록의 자동 테스트 이력은 [VERIFICATION.md](VERIFICATION.md), 다른 데이터의 인증 설정은 [ACCESS.md](ACCESS.md), WAISOD 상품 권한은 [WAISOD.md](WAISOD.md)를 참조하세요.
+
+## 7. 금융위원회(FSC) 국내·해외 유관기관 추가 피드 (+11개 활성 / +6개 참고)
+
+금융위원회 유관기관 디렉터리(`pa070101`~`pa070204`) 조사 결과를 바탕으로 **CLI 실파싱을 통과한 활성 피드 11개**를 `financial_feeds.json`과 `financial_feeds.opml`(총 32개)에 추가했습니다. HTTP 503 또는 CLI 표준 날짜 메타데이터가 없는 6개 피드(`fsc-press`, `amf-all`, `amf-releases`, `amf-warnings`, `fsa-jp-news`, `msit-photo`)는 `reference`로 분류해 OPML에서 제외했습니다. 상세 목록과 API 매핑은 [FSC-INSTITUTIONS.md](FSC-INSTITUTIONS.md)를 참고하세요.
+
+| 피드 ID | 지역 | 분류 | 기관·피드명 | 공식 구독 주소 |
+|---|---|---|---|---|
+| `occ-news` | US | `regulatory` | 미국 통화감독청(OCC) 보도자료 | [RSS/Atom](https://www.occ.gov/rss/occ_news.xml) |
+| `occ-bulletins` | US | `regulatory` | 미국 통화감독청(OCC) 감독 회람 | [RSS/Atom](https://www.occ.gov/rss/occ_bulletins.xml) |
+| `cftc-press` | US | `regulatory` | 미국 CFTC 보도자료 | [RSS/Atom](https://www.cftc.gov/RSS/RSSGP/rssgp.xml) |
+| `cftc-enforcement` | US | `regulatory` | 미국 CFTC 집행·제재 발표 | [RSS/Atom](https://www.cftc.gov/RSS/RSSENF/rssenf.xml) |
+| `nyfed-tsy` | US | `market_operations` | 뉴욕연은 미 국채 운용 피드 | [RSS/Atom](https://markets.newyorkfed.org/rss/feeds/tsy) |
+| `boe-insights` | GB | `policy` | 영란은행(BoE) Bank Insights | [RSS/Atom](https://www.bankofengland.co.uk/rss/bank-insights) |
+| `riksbank-press` | SE | `policy` | 스웨덴 중앙은행(Riksbank) 보도자료 | [RSS/Atom](https://www.riksbank.se/en-gb/rss/press-releases/) |
+| `osc-headlines` | CA | `regulatory` | 캐나다 온타리오증권위(OSC) 주요 뉴스 | [RSS/Atom](https://feeds.feedburner.com/rss_osc_headlines_en) |
+| `osc-alerts` | CA | `regulatory` | 캐나다 온타리오증권위(OSC) 투자자 경보 | [RSS/Atom](https://feeds.feedburner.com/rss_osc_investor_alerts_en) |
+| `mof-jp-news` | JP | `policy` | 일본 재무성(MOF) 영문 소식 | [RSS/Atom](https://www.mof.go.jp/english/news.rss) |
+| `hk-ia-news` | HK | `regulatory` | 홍콩 보험감독청(IA) 영문 뉴스 | [RSS/Atom](https://www.ia.org.hk/en/rss/rss_news_en.xml) |

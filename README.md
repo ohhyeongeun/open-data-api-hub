@@ -1,8 +1,8 @@
 # Open Data API Hub
 
-[English](README.en.md) · [简体中文](README.zh-CN.md) · [RSS·Atom 금융 피드](RSS-FEEDS.md) · [인증·실제 조회 분류](ACCESS.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md) · [WAISOD API 연동](WAISOD.md) · [시장·컴퓨팅 데이터](MARKET-COMPUTE.md)
+[English](README.en.md) · [简体中文](README.zh-CN.md) · [RSS·Atom 금융 피드](RSS-FEEDS.md) · [금융위 유관기관 API·RSS](FSC-INSTITUTIONS.md) · [인증·실제 조회 분류](ACCESS.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md) · [WAISOD API 연동](WAISOD.md) · [시장·컴퓨팅 데이터](MARKET-COMPUTE.md)
 
-금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 121개 중 39개에 실행 가능한 클라이언트가 있습니다. 인증이 필요한 서비스는 본인의 데이터 이용 권한과 키를 설정해야 합니다.
+금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 공식 출처 175개 중 39개에 실행 가능한 클라이언트가 있습니다. 금융위원회 유관기관(국내·해외) API 54개와 검증된 RSS 피드 11개 통합 내역은 [금융위 유관기관 API·RSS](FSC-INSTITUTIONS.md)에서 확인할 수 있습니다. 인증이 필요한 서비스는 본인의 데이터 이용 권한과 키를 설정해야 합니다.
 
 WAISOD/Waiker의 종목 기본정보·종가·재무제표 조회 클라이언트를 추가했습니다. [9개 분류·143개 카탈로그 문서 목록](WAISOD-CATALOG.md)도 제공합니다. 공식 API Viewer와 합성 응답으로 구현을 검증했으며, 개인 인증키를 사용한 실서버 호출은 미검증입니다. 원래 요청한 티커 변경 이력은 스키마를 확인했지만 실제 요청 경로를 확인하지 못해 참고 항목으로 유지합니다. [설정과 조회 범위](WAISOD.md)를 확인하세요.
 
