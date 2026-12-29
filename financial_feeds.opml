@@ -1,43 +1,42 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <opml version="2.0">
   <head>
-    <title>Open Data API Hub — Official Financial Feeds</title>
+    <title>Open Data API Hub - Official Financial &amp; Economic Feeds</title>
   </head>
   <body>
-    <outline text="statistics" title="statistics">
-      <outline text="한국은행 경제통계 발표" title="한국은행 경제통계 발표" type="rss" xmlUrl="https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html" />
-      <outline text="미국 소비자물가 발표" title="미국 소비자물가 발표" type="rss" xmlUrl="https://www.bls.gov/feed/cpi.rss" htmlUrl="https://www.bls.gov/feed/" />
-      <outline text="미국 고용상황 발표" title="미국 고용상황 발표" type="rss" xmlUrl="https://www.bls.gov/feed/empsit.rss" htmlUrl="https://www.bls.gov/feed/" />
-      <outline text="미국 주요 경제지표 발표 알림" title="미국 주요 경제지표 발표 알림" type="rss" xmlUrl="https://www.bls.gov/feed/bls_latest.rss" htmlUrl="https://www.bls.gov/feed/" />
-      <outline text="미국 국민계정·소득·무역 발표" title="미국 국민계정·소득·무역 발표" type="rss" xmlUrl="https://apps.bea.gov/rss/rss.xml" htmlUrl="https://www.bea.gov/" />
-      <outline text="유럽중앙은행 통계 발표" title="유럽중앙은행 통계 발표" type="rss" xmlUrl="https://www.ecb.europa.eu/rss/statpress.html" htmlUrl="https://www.ecb.europa.eu/home/html/rss.en.html" />
-      <outline text="일본은행 통계 발표" title="일본은행 통계 발표" type="rss" xmlUrl="https://www.boj.or.jp/en/rss/statistics.xml" htmlUrl="https://www.boj.or.jp/en/tips.htm" />
-    </outline>
-    <outline text="monetary_policy" title="monetary_policy">
-      <outline text="한국은행 통화정책" title="한국은행 통화정책" type="rss" xmlUrl="https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html" />
-      <outline text="한국은행 금융통화위원회 의사록" title="한국은행 금융통화위원회 의사록" type="rss" xmlUrl="https://www.bok.or.kr/portal/bbs/B0000245/news.rss?menuNo=200789" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html" />
-      <outline text="미 연준 통화정책 발표" title="미 연준 통화정책 발표" type="rss" xmlUrl="https://www.federalreserve.gov/feeds/press_monetary.xml" htmlUrl="https://www.federalreserve.gov/feeds/feeds.htm" />
-      <outline text="호주중앙은행 정책·보도자료" title="호주중앙은행 정책·보도자료" type="rss" xmlUrl="https://www.rba.gov.au/rss/rss-cb-media-releases.xml" htmlUrl="https://www.rba.gov.au/updates/rss-feeds.html" />
-    </outline>
-    <outline text="institutional_news" title="institutional_news">
-      <outline text="미 연준 보도자료" title="미 연준 보도자료" type="rss" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/feeds/feeds.htm" />
-      <outline text="유럽중앙은행 발표·연설" title="유럽중앙은행 발표·연설" type="rss" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/home/html/rss.en.html" />
-      <outline text="일본은행 새 소식" title="일본은행 새 소식" type="rss" xmlUrl="https://www.boj.or.jp/en/rss/whatsnew.xml" htmlUrl="https://www.boj.or.jp/en/tips.htm" />
-      <outline text="BIS 국제금융 보도자료" title="BIS 국제금융 보도자료" type="rss" xmlUrl="https://www.bis.org/doclist/all_pressrels.rss" htmlUrl="https://www.bis.org/rss" />
-    </outline>
-    <outline text="regulation" title="regulation">
-      <outline text="미국 SEC 시장 규제 보도자료" title="미국 SEC 시장 규제 보도자료" type="rss" xmlUrl="https://www.sec.gov/news/pressreleases.rss" htmlUrl="https://www.sec.gov/newsroom/press-releases" />
-    </outline>
-    <outline text="fx" title="fx">
-      <outline text="유로 기준 미국 달러 환율 RSS" title="유로 기준 미국 달러 환율 RSS" type="rss" xmlUrl="https://www.ecb.europa.eu/rss/fxref-usd.html" htmlUrl="https://www.ecb.europa.eu/home/html/rss.en.html" />
-      <outline text="호주 달러 기준 환율 RSS" title="호주 달러 기준 환율 RSS" type="rss" xmlUrl="https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml" htmlUrl="https://www.rba.gov.au/updates/rss-feeds.html" />
-      <outline text="캐나다 달러 환산 환율 RSS" title="캐나다 달러 환산 환율 RSS" type="rss" xmlUrl="https://www.bankofcanada.ca/valet/fx_rss/" htmlUrl="https://www.bankofcanada.ca/rss-feeds/" />
-    </outline>
-    <outline text="release_calendar" title="release_calendar">
-      <outline text="BIS 통계 발표 달력" title="BIS 통계 발표 달력" type="rss" xmlUrl="https://data.bis.org/feed.xml" htmlUrl="https://data.bis.org/help/tools" />
-    </outline>
-    <outline text="data_updates" title="data_updates">
-      <outline text="IMF SDMX 통계 등록·구조 변경 알림" title="IMF SDMX 통계 등록·구조 변경 알림" type="rss" xmlUrl="https://sdmxcentral.imf.org/rss.xml" htmlUrl="https://dsbb.imf.org/content/pdfs/IMFSDMXCentralUserGuide.pdf" />
+    <outline text="Official Financial &amp; Economic Feeds" title="Official Financial &amp; Economic Feeds">
+      <outline type="rss" text="한국은행 경제통계 발표" title="한국은행 경제통계 발표" xmlUrl="https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="한국은행 통화정책" title="한국은행 통화정책" xmlUrl="https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="한국은행 금융통화위원회 의사록" title="한국은행 금융통화위원회 의사록" xmlUrl="https://www.bok.or.kr/portal/bbs/B0000245/news.rss?menuNo=200789" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="미 연준 통화정책 발표" title="미 연준 통화정책 발표" xmlUrl="https://www.federalreserve.gov/feeds/press_monetary.xml" htmlUrl="https://www.federalreserve.gov/feeds/feeds.htm"/>
+      <outline type="rss" text="미 연준 보도자료" title="미 연준 보도자료" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/feeds/feeds.htm"/>
+      <outline type="rss" text="미국 소비자물가 발표" title="미국 소비자물가 발표" xmlUrl="https://www.bls.gov/feed/cpi.rss" htmlUrl="https://www.bls.gov/feed/"/>
+      <outline type="rss" text="미국 고용상황 발표" title="미국 고용상황 발표" xmlUrl="https://www.bls.gov/feed/empsit.rss" htmlUrl="https://www.bls.gov/feed/"/>
+      <outline type="rss" text="미국 주요 경제지표 발표 알림" title="미국 주요 경제지표 발표 알림" xmlUrl="https://www.bls.gov/feed/bls_latest.rss" htmlUrl="https://www.bls.gov/feed/"/>
+      <outline type="rss" text="미국 국민계정·소득·무역 발표" title="미국 국민계정·소득·무역 발표" xmlUrl="https://apps.bea.gov/rss/rss.xml" htmlUrl="https://www.bea.gov/"/>
+      <outline type="rss" text="미국 SEC 시장 규제 보도자료" title="미국 SEC 시장 규제 보도자료" xmlUrl="https://www.sec.gov/news/pressreleases.rss" htmlUrl="https://www.sec.gov/newsroom/press-releases"/>
+      <outline type="rss" text="유럽중앙은행 발표·연설" title="유럽중앙은행 발표·연설" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/home/html/rss.en.html"/>
+      <outline type="rss" text="유럽중앙은행 통계 발표" title="유럽중앙은행 통계 발표" xmlUrl="https://www.ecb.europa.eu/rss/statpress.html" htmlUrl="https://www.ecb.europa.eu/home/html/rss.en.html"/>
+      <outline type="rss" text="유로 기준 미국 달러 환율 RSS" title="유로 기준 미국 달러 환율 RSS" xmlUrl="https://www.ecb.europa.eu/rss/fxref-usd.html" htmlUrl="https://www.ecb.europa.eu/home/html/rss.en.html"/>
+      <outline type="rss" text="일본은행 통계 발표" title="일본은행 통계 발표" xmlUrl="https://www.boj.or.jp/en/rss/statistics.xml" htmlUrl="https://www.boj.or.jp/en/tips.htm"/>
+      <outline type="rss" text="일본은행 새 소식" title="일본은행 새 소식" xmlUrl="https://www.boj.or.jp/en/rss/whatsnew.xml" htmlUrl="https://www.boj.or.jp/en/tips.htm"/>
+      <outline type="rss" text="호주중앙은행 정책·보도자료" title="호주중앙은행 정책·보도자료" xmlUrl="https://www.rba.gov.au/rss/rss-cb-media-releases.xml" htmlUrl="https://www.rba.gov.au/updates/rss-feeds.html"/>
+      <outline type="rss" text="호주 달러 기준 환율 RSS" title="호주 달러 기준 환율 RSS" xmlUrl="https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml" htmlUrl="https://www.rba.gov.au/updates/rss-feeds.html"/>
+      <outline type="rss" text="캐나다 달러 환산 환율 RSS" title="캐나다 달러 환산 환율 RSS" xmlUrl="https://www.bankofcanada.ca/valet/fx_rss/" htmlUrl="https://www.bankofcanada.ca/rss-feeds/"/>
+      <outline type="rss" text="BIS 국제금융 보도자료" title="BIS 국제금융 보도자료" xmlUrl="https://www.bis.org/doclist/all_pressrels.rss" htmlUrl="https://www.bis.org/rss"/>
+      <outline type="rss" text="BIS 통계 발표 달력" title="BIS 통계 발표 달력" xmlUrl="https://data.bis.org/feed.xml" htmlUrl="https://data.bis.org/help/tools"/>
+      <outline type="rss" text="IMF SDMX 통계 등록·구조 변경 알림" title="IMF SDMX 통계 등록·구조 변경 알림" xmlUrl="https://sdmxcentral.imf.org/rss.xml" htmlUrl="https://dsbb.imf.org/content/pdfs/IMFSDMXCentralUserGuide.pdf"/>
+      <outline type="rss" text="미국 통화감독청(OCC) 보도자료" title="미국 통화감독청(OCC) 보도자료" xmlUrl="https://www.occ.gov/rss/occ_news.xml" htmlUrl="https://www.occ.gov/rss/index-rss.html"/>
+      <outline type="rss" text="미국 통화감독청(OCC) 감독 회람" title="미국 통화감독청(OCC) 감독 회람" xmlUrl="https://www.occ.gov/rss/occ_bulletins.xml" htmlUrl="https://www.occ.gov/rss/index-rss.html"/>
+      <outline type="rss" text="미국 CFTC 보도자료" title="미국 CFTC 보도자료" xmlUrl="https://www.cftc.gov/RSS/RSSGP/rssgp.xml" htmlUrl="https://www.cftc.gov/PressRoom/PressReleases"/>
+      <outline type="rss" text="미국 CFTC 집행·제재 발표" title="미국 CFTC 집행·제재 발표" xmlUrl="https://www.cftc.gov/RSS/RSSENF/rssenf.xml" htmlUrl="https://www.cftc.gov/PressRoom/PressReleases"/>
+      <outline type="rss" text="뉴욕연은 미 국채 운용 피드" title="뉴욕연은 미 국채 운용 피드" xmlUrl="https://markets.newyorkfed.org/rss/feeds/tsy" htmlUrl="https://www.newyorkfed.org/markets/reference-rates"/>
+      <outline type="rss" text="영란은행(BoE) Bank Insights" title="영란은행(BoE) Bank Insights" xmlUrl="https://www.bankofengland.co.uk/rss/bank-insights" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="스웨덴 중앙은행(Riksbank) 보도자료" title="스웨덴 중앙은행(Riksbank) 보도자료" xmlUrl="https://www.riksbank.se/en-gb/rss/press-releases/" htmlUrl="https://www.riksbank.se/en-gb/press-and-published/subscribe-via-rss/"/>
+      <outline type="rss" text="캐나다 온타리오증권위(OSC) 주요 뉴스" title="캐나다 온타리오증권위(OSC) 주요 뉴스" xmlUrl="https://feeds.feedburner.com/rss_osc_headlines_en" htmlUrl="https://www.osc.ca/en/news-events/connect-us/rss-feeds"/>
+      <outline type="rss" text="캐나다 온타리오증권위(OSC) 투자자 경보" title="캐나다 온타리오증권위(OSC) 투자자 경보" xmlUrl="https://feeds.feedburner.com/rss_osc_investor_alerts_en" htmlUrl="https://www.osc.ca/en/news-events/connect-us/rss-feeds"/>
+      <outline type="rss" text="일본 재무성(MOF) 영문 소식" title="일본 재무성(MOF) 영문 소식" xmlUrl="https://www.mof.go.jp/english/news.rss" htmlUrl="https://www.mof.go.jp/english/about_mof/rss/index.html"/>
+      <outline type="rss" text="홍콩 보험감독청(IA) 영문 뉴스" title="홍콩 보험감독청(IA) 영문 뉴스" xmlUrl="https://www.ia.org.hk/en/rss/rss_news_en.xml" htmlUrl="https://www.ia.org.hk/en/rss/rss.html"/>
     </outline>
   </body>
 </opml>

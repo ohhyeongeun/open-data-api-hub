@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-28",
+  "checked_on": "2026-12-30",
   "timezone": "Asia/Seoul",
   "description": "공식 RSS 1.0/RDF·RSS 2.0·Atom 피드. 구조화된 환율, 발표 메타데이터, 발표 일정을 구분하며 실제 CLI 점검은 financial_feed_checks.json을 확인합니다.",
   "verification_report": "financial_feed_checks.json",
@@ -457,6 +457,351 @@
       "discovery_check": {
         "date": "2026-12-28",
         "http_status": null,
+        "raw_entries": null
+      }
+    },
+    {
+      "id": "occ-news",
+      "title": "미국 통화감독청(OCC) 보도자료",
+      "provider": "Office of the Comptroller of the Currency",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.occ.gov/rss/occ_news.xml",
+      "discovery_url": "https://www.occ.gov/rss/index-rss.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 통화감독청(OCC) 공식 보도자료 피드(구 OTS 통합).",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "occ-bulletins",
+      "title": "미국 통화감독청(OCC) 감독 회람",
+      "provider": "Office of the Comptroller of the Currency",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.occ.gov/rss/occ_bulletins.xml",
+      "discovery_url": "https://www.occ.gov/rss/index-rss.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 통화감독청(OCC) 감독 지침·회람 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cftc-press",
+      "title": "미국 CFTC 보도자료",
+      "provider": "Commodity Futures Trading Commission",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+      "discovery_url": "https://www.cftc.gov/PressRoom/PressReleases",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 상품선물거래위원회(CFTC) 일반 보도자료 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cftc-enforcement",
+      "title": "미국 CFTC 집행·제재 발표",
+      "provider": "Commodity Futures Trading Commission",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cftc.gov/RSS/RSSENF/rssenf.xml",
+      "discovery_url": "https://www.cftc.gov/PressRoom/PressReleases",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 상품선물거래위원회(CFTC) 제재·집행 보도자료 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "nyfed-tsy",
+      "title": "뉴욕연은 미 국채 운용 피드",
+      "provider": "Federal Reserve Bank of New York",
+      "region": "US",
+      "category": "market_operations",
+      "data_kind": "release_metadata",
+      "feed_url": "https://markets.newyorkfed.org/rss/feeds/tsy",
+      "discovery_url": "https://www.newyorkfed.org/markets/reference-rates",
+      "format": "rss1_rdf",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "뉴욕연은 미 국채 공개시장 운용 RSS 1.0/RDF 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 1
+      }
+    },
+    {
+      "id": "boe-insights",
+      "title": "영란은행(BoE) Bank Insights",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/bank-insights",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "영란은행 공식 Bank Insights RSS 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 31
+      }
+    },
+    {
+      "id": "riksbank-press",
+      "title": "스웨덴 중앙은행(Riksbank) 보도자료",
+      "provider": "Sveriges Riksbank",
+      "region": "SE",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.riksbank.se/en-gb/rss/press-releases/",
+      "discovery_url": "https://www.riksbank.se/en-gb/press-and-published/subscribe-via-rss/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스웨덴 중앙은행 영문 보도자료 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "amf-all",
+      "title": "프랑스 금융시장청(AMF) 전체 소식",
+      "provider": "Autorite des marches financiers (FR)",
+      "region": "FR",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.amf-france.org/en/flux-rss/display/21",
+      "discovery_url": "https://www.amf-france.org/en/subscriptions-rss-feeds",
+      "format": "rss2",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 200
+      },
+      "status": "reference"
+    },
+    {
+      "id": "amf-releases",
+      "title": "프랑스 금융시장청(AMF) 보도자료",
+      "provider": "Autorite des marches financiers (FR)",
+      "region": "FR",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.amf-france.org/en/flux-rss/display/23",
+      "discovery_url": "https://www.amf-france.org/en/subscriptions-rss-feeds",
+      "format": "rss2",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 200
+      },
+      "status": "reference"
+    },
+    {
+      "id": "amf-warnings",
+      "title": "프랑스 금융시장청(AMF) 투자자 경고",
+      "provider": "Autorite des marches financiers (FR)",
+      "region": "FR",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.amf-france.org/en/flux-rss/display/28",
+      "discovery_url": "https://www.amf-france.org/en/subscriptions-rss-feeds",
+      "format": "rss2",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 200
+      },
+      "status": "reference"
+    },
+    {
+      "id": "osc-headlines",
+      "title": "캐나다 온타리오증권위(OSC) 주요 뉴스",
+      "provider": "Ontario Securities Commission",
+      "region": "CA",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://feeds.feedburner.com/rss_osc_headlines_en",
+      "discovery_url": "https://www.osc.ca/en/news-events/connect-us/rss-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "온타리오증권위원회(OSC) 공식 헤드라인 RSS 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "osc-alerts",
+      "title": "캐나다 온타리오증권위(OSC) 투자자 경보",
+      "provider": "Ontario Securities Commission",
+      "region": "CA",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://feeds.feedburner.com/rss_osc_investor_alerts_en",
+      "discovery_url": "https://www.osc.ca/en/news-events/connect-us/rss-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "온타리오증권위원회(OSC) 공식 투자자 경보 RSS 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "fsa-jp-news",
+      "title": "일본 금융청(FSA) 영문 업데이트",
+      "provider": "Financial Services Agency (JP)",
+      "region": "JP",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.fsa.go.jp/fsaEnNewsList_rss2.xml",
+      "discovery_url": "https://www.fsa.go.jp/en/rss.html",
+      "format": "rss2",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      },
+      "status": "reference"
+    },
+    {
+      "id": "mof-jp-news",
+      "title": "일본 재무성(MOF) 영문 소식",
+      "provider": "Ministry of Finance (JP)",
+      "region": "JP",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.mof.go.jp/english/news.rss",
+      "discovery_url": "https://www.mof.go.jp/english/about_mof/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본 재무성(MOF) 영문 공식 RSS 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "hk-ia-news",
+      "title": "홍콩 보험감독청(IA) 영문 뉴스",
+      "provider": "Insurance Authority (HK)",
+      "region": "HK",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ia.org.hk/en/rss/rss_news_en.xml",
+      "discovery_url": "https://www.ia.org.hk/en/rss/rss.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 보험감독청(IA) 영문 뉴스 RSS 피드.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 479
+      }
+    },
+    {
+      "id": "msit-photo",
+      "title": "과학기술정보통신부 포토뉴스",
+      "provider": "Ministry of Science and ICT (KR)",
+      "region": "KR",
+      "category": "government",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=87",
+      "discovery_url": "https://www.msit.go.kr/contents/cont.do?sCode=user&mId=173&mPid=147",
+      "format": "rss2",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      },
+      "status": "reference"
+    },
+    {
+      "id": "fsc-press",
+      "title": "금융위원회 보도자료 피드 (연결 미확인)",
+      "provider": "Financial Services Commission (KR)",
+      "region": "KR",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111",
+      "discovery_url": "https://www.fsc.go.kr/ut060101",
+      "format": "unverified",
+      "access": "reference",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "금융위원회 공식 RSS 안내에서 확인했으나 2026-12-30 점검 시 HTTP 503을 반환해 OPML 구독 목록에서 제외했습니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 503,
         "raw_entries": null
       }
     }
