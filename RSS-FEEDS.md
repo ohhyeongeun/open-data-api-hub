@@ -1,8 +1,8 @@
 # 금융·경제 RSS/Atom 피드
 
-[32개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
+[56개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
 
-**개인 API 키 없이 읽는 공식 피드 21개**를 등록했습니다. 한국·미국·일본·유럽·호주·캐나다와 국제기구의 **발표 메타데이터 17개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
+**개인 API 키 없이 읽는 공식 피드 56개**를 등록했습니다. 한국·미국·일본·유럽·호주·캐나다와 국제기구의 **발표 메타데이터 52개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
 
 등록 범위: 뉴욕연은 공개시장운영 피드는 조사 당시 HTTP 503을 반환해 참고 항목으로 남겼으며 활성 목록과 OPML에서 제외했습니다. **KDI Economic Bulletin은 HTTP 200이어도 RSS/Atom이 아닌 자체 `<response>` XML**이어서 이번 일반 피드 목록에 포함하지 않았습니다. 구체적인 근거는 [등록 정보](financial_feeds.json)에 있습니다.
 
@@ -14,7 +14,7 @@
 2. 사용하는 RSS 리더의 가져오기 기능에서 OPML/XML 파일을 선택합니다.
 3. 필요한 기관만 남기거나, 아래 표의 공식 피드 주소를 개별 구독합니다.
 
-OPML에는 활성 피드 **21개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
+OPML에는 활성 피드 **56개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
 
 ### CLI에서 바로 실행
 
@@ -37,9 +37,9 @@ python datahub.py rss-rates ecb-fx-usd
 python datahub.py rss-rates boc-fx
 ```
 
-`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 피드 21개는 두 조회 명령이 읽는 구독 주소의 수이며, 서로 다른 데이터 API 21개를 추가했다는 뜻은 아닙니다.
+`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 56개에 접근할 수 있습니다.
 
-## 2. 구독 가능한 공식 피드 21개
+## 2. 최초 등록 피드 21개 (추가 목록은 7절과 8절)
 
 아래 피드는 모두 **개인 키·로그인 설정 없이** 조회하도록 등록돼 있습니다. 구독 열은 실제 공식 RSS/Atom 주소로 연결됩니다. 분류 문자열은 `feeds --category`에서 그대로 사용할 수 있습니다. 점검 행 수는 **2026-12-28 15:33:35 KST에 갱신한 최종 RSS 검사 보고서** 기준입니다. 발표·일정은 `--limit 3`, 환율은 현재 피드 전체를 조회했으며 제공자가 담은 전체 항목 수와는 다를 수 있습니다.
 
@@ -153,7 +153,7 @@ python datahub.py rss-rates ecb-fx-usd --since 2026-12-01
 Atom은 유효한 `published`·`updated` 중 더 늦은 시각을 정렬·필터 기준으로 쓰며, 두 시각이 있으면 메타데이터에 각각 보존합니다. `period`가 최초 게시일이라고 가정하지 말고 `date_basis`, `published_at`, `updated_at`, `date_precision`, `timestamp_semantics`를 함께 확인하세요. 환율 피드는 위 표의 제공자별 기간 근거를 사용합니다.
 
 <!-- RSS_FEED_CHECK_RESULTS_START -->
-**최종 RSS CLI 점검: 2026-12-28 15:33:35 KST.** [실행 보고서](financial_feed_checks.json)에서 **21개 피드 모두** 정상화된 결과를 반환했습니다. 첫 전수 점검은 15:32:13에 끝났으며 20개가 성공했습니다. 나머지 `rba-policy`는 분 단위 날짜 형식을 지원하도록 파서를 보완한 뒤 한 차례 재검에서 성공했습니다.
+**최초 21개 RSS CLI 점검: 2026-12-28 15:33:35 KST.** [실행 보고서](financial_feed_checks.json)에서 **21개 피드 모두** 정상화된 결과를 반환했습니다. 첫 전수 점검은 15:32:13에 끝났으며 20개가 성공했습니다. 나머지 `rba-policy`는 분 단위 날짜 형식을 지원하도록 파서를 보완한 뒤 한 차례 재검에서 성공했습니다.
 
 이번 표의 범위는 RSS 피드 21개입니다. 개별 검사 시각을 보존하므로, 보고서의 최종 갱신 시각을 모든 피드나 기존 API의 동시 실행 시각으로 읽지 않습니다.
 
@@ -215,7 +215,7 @@ python check_access.py --live --scope all --provider finance-rss --provider rss-
 
 ## 7. 금융위원회(FSC) 국내·해외 유관기관 추가 피드 (+11개 활성 / +6개 참고)
 
-금융위원회 유관기관 디렉터리(`pa070101`~`pa070204`) 조사 결과를 바탕으로 **CLI 실파싱을 통과한 활성 피드 11개**를 `financial_feeds.json`과 `financial_feeds.opml`(총 32개)에 추가했습니다. HTTP 503 또는 CLI 표준 날짜 메타데이터가 없는 6개 피드(`fsc-press`, `amf-all`, `amf-releases`, `amf-warnings`, `fsa-jp-news`, `msit-photo`)는 `reference`로 분류해 OPML에서 제외했습니다. 상세 목록과 API 매핑은 [FSC-INSTITUTIONS.md](FSC-INSTITUTIONS.md)를 참고하세요.
+금융위원회 유관기관 디렉터리(`pa070101`~`pa070204`) 조사 결과를 바탕으로 **CLI 실파싱을 통과한 활성 피드 11개**를 `financial_feeds.json`과 `financial_feeds.opml`(당시 총 32개)에 추가했습니다. HTTP 503 또는 CLI 표준 날짜 메타데이터가 없는 6개 피드(`fsc-press`, `amf-all`, `amf-releases`, `amf-warnings`, `fsa-jp-news`, `msit-photo`)는 `reference`로 분류해 OPML에서 제외했습니다. 상세 목록과 API 매핑은 [FSC-INSTITUTIONS.md](FSC-INSTITUTIONS.md)를 참고하세요.
 
 | 피드 ID | 지역 | 분류 | 기관·피드명 | 공식 구독 주소 |
 |---|---|---|---|---|
@@ -230,3 +230,43 @@ python check_access.py --live --scope all --provider finance-rss --provider rss-
 | `osc-alerts` | CA | `regulatory` | 캐나다 온타리오증권위(OSC) 투자자 경보 | [RSS/Atom](https://feeds.feedburner.com/rss_osc_investor_alerts_en) |
 | `mof-jp-news` | JP | `policy` | 일본 재무성(MOF) 영문 소식 | [RSS/Atom](https://www.mof.go.jp/english/news.rss) |
 | `hk-ia-news` | HK | `regulatory` | 홍콩 보험감독청(IA) 영문 뉴스 | [RSS/Atom](https://www.ia.org.hk/en/rss/rss_news_en.xml) |
+
+## 8. 개발은행·중앙은행·금융안정기구 추가 피드 24개
+
+2026-12-30에 아래 24개와 7절의 11개를 각 3건까지 조회해 총 103건을 확인했습니다. 2절의 21개는 12월 28일 점검 기록을 유지합니다. 아래 피드는 발표 제목, 원문 링크와 날짜를 제공합니다. 사업 금액이나 입찰 마감일은 원문에서 확인하세요.
+
+```sh
+python datahub.py feeds --verified --region KR
+python datahub.py finance-rss adb-approved --limit 3
+python datahub.py finance-rss aiib-procurement --limit 3
+python datahub.py finance-rss bok-press --limit 3
+```
+
+한국은행 전체 보도자료는 분야별 구독과 겹칠 수 있습니다. AIIB 뉴스와 조달 공고는 영문 날짜를 일 단위로 표시합니다. AIIB 승인·제안·특별기금 피드는 사업 게시일이 1970-01-01로 표시돼 제외했습니다.
+
+| ID | 기관 및 내용 | 분류 | 공식 링크 |
+|---|---|---|---|
+| `adb-news` | 아시아개발은행 보도자료 | `press` | [피드](https://feeds.feedburner.com/adb_news) · [기관](https://www.adb.org/rss) |
+| `adb-approved` | 아시아개발은행 승인 사업 | `projects` | [피드](https://feeds.feedburner.com/approved-projects) · [기관](https://www.adb.org/rss) |
+| `adb-publications` | 아시아개발은행 발간물 | `research` | [피드](https://feeds.feedburner.com/adb_publications) · [기관](https://www.adb.org/rss) |
+| `adb-research` | 아시아개발은행 연구 보고서 | `research` | [피드](https://feeds.feedburner.com/research-publications) · [기관](https://www.adb.org/rss) |
+| `aiib-news` | 아시아인프라투자은행 뉴스 | `press` | [피드](https://www.aiib.org/en/rss/aiib-news-rss.xml) · [기관](https://www.aiib.org/en/rss/index.html) |
+| `aiib-procurement` | 아시아인프라투자은행 사업 조달 공고 | `procurement` | [피드](https://www.aiib.org/en/rss/aiib-project-procurements-rss.xml) · [기관](https://www.aiib.org/en/rss/index.html) |
+| `bok-press` | 한국은행 전체 보도자료 | `press` | [피드](https://www.bok.or.kr/portal/bbs/B0000552/news.rss?menuNo=200690) · [기관](https://www.bok.or.kr/static/view/popup/rss_popup.html) |
+| `bok-weekly` | 한국은행 주간보도계획 | `press` | [피드](https://www.bok.or.kr/portal/bbs/P0001726/news.rss?menuNo=200039) · [기관](https://www.bok.or.kr/static/view/popup/rss_popup.html) |
+| `bok-clarifications` | 한국은행 언론보도 해명자료 | `press` | [피드](https://www.bok.or.kr/portal/bbs/P0000560/news.rss?menuNo=200040) · [기관](https://www.bok.or.kr/static/view/popup/rss_popup.html) |
+| `bok-notices` | 한국은행 공지사항 | `announcements` | [피드](https://www.bok.or.kr/portal/bbs/P0000561/news.rss?menuNo=200037) · [기관](https://www.bok.or.kr/static/view/popup/rss_popup.html) |
+| `bok-speeches` | 한국은행 주요연설문 | `speeches` | [피드](https://www.bok.or.kr/portal/bbs/P0002575/news.rss?menuNo=200041) · [기관](https://www.bok.or.kr/static/view/popup/rss_popup.html) |
+| `bbk-research` | 독일연방은행 토론 논문 | `research` | [피드](https://www.bundesbank.de/service/rss/en/633292/feed.rss) · [기관](https://www.bundesbank.de/en/homepage/rss) |
+| `bbk-latest` | 독일연방은행 최신 소식 | `news` | [피드](https://www.bundesbank.de/service/rss/en/633306/feed.rss) · [기관](https://www.bundesbank.de/en/homepage/rss) |
+| `bbk-operations` | 독일연방은행 공개시장운영 잔액 공지 | `market_operations` | [피드](https://www.bundesbank.de/service/rss/en/878806/feed.rss) · [기관](https://www.bundesbank.de/en/homepage/rss) |
+| `bbk-topics` | 독일연방은행 주요 주제 | `news` | [피드](https://www.bundesbank.de/service/rss/en/633312/feed.rss) · [기관](https://www.bundesbank.de/en/homepage/rss) |
+| `bbk-speeches` | 독일연방은행 연설 | `speeches` | [피드](https://www.bundesbank.de/service/rss/en/633296/feed.rss) · [기관](https://www.bundesbank.de/en/homepage/rss) |
+| `boe-news` | 영란은행 뉴스 | `news` | [피드](https://www.bankofengland.co.uk/rss/news) · [기관](https://www.bankofengland.co.uk/rss) |
+| `boe-speeches` | 영란은행 연설 | `speeches` | [피드](https://www.bankofengland.co.uk/rss/speeches) · [기관](https://www.bankofengland.co.uk/rss) |
+| `boe-statistics` | 영란은행 통계 발표 | `statistics` | [피드](https://www.bankofengland.co.uk/rss/statistics) · [기관](https://www.bankofengland.co.uk/rss) |
+| `boe-prudential` | 영란은행 건전성 규제 자료 | `regulatory` | [피드](https://www.bankofengland.co.uk/rss/prudential-regulation-publications) · [기관](https://www.bankofengland.co.uk/rss) |
+| `bis-speeches` | 국제결제은행 각국 중앙은행 연설 | `speeches` | [피드](https://www.bis.org/doclist/cbspeeches.rss) · [기관](https://www.bis.org/rss/index.htm) |
+| `bis-fsi` | 국제결제은행 금융안정연구소 발간물 | `regulatory` | [피드](https://www.bis.org/doclist/bis_fsi_publs.rss) · [기관](https://www.bis.org/rss/index.htm) |
+| `cbc-press` | 대만 중앙은행 중문 보도자료 | `press` | [피드](https://www.cbc.gov.tw/tw/rss-302-1.xml) · [기관](https://www.cbc.gov.tw/tw/) |
+| `fsb-updates` | 금융안정위원회 최신 발표 | `regulatory` | [피드](https://www.fsb.org/feed/) · [기관](https://www.fsb.org/) |

@@ -32,7 +32,9 @@ python check_access.py --live --scope finance --output access_checks.local.json
 
 ## RSS·Atom으로 받는 금융 자료
 
-**11개 기관의 공개 피드 21개**를 추가했습니다. 한국은행·연준·BLS·BEA·SEC·ECB·일본은행·호주중앙은행·캐나다은행·BIS·IMF의 공식 피드를 사용합니다. 2026-12-28 15:33 KST까지 새 CLI로 **환율 피드 3개에서 수치 49행**, **발표·일정 피드 18개에서 메타데이터 50행**을 확인했습니다. 호주 발표 피드의 첫 파싱 실패와 날짜 형식 지원 후 재확인 결과도 보존했습니다.
+**공식 피드 56개**를 [OPML](financial_feeds.opml)로 구독하거나 `python datahub.py feeds --verified`로 확인할 수 있습니다. 2026-12-30에 [개발은행·중앙은행 등 24개](RSS-FEEDS.md)와 기존 추가분 11개를 CLI로 조회했습니다. 예를 들어 `python datahub.py finance-rss adb-approved --limit 3`은 아시아개발은행 승인 사업의 제목·날짜·원문 링크를 최대 3건 반환합니다.
+
+최초 등록한 피드 21개는 다음 기관에서 제공합니다. 한국은행·연준·BLS·BEA·SEC·ECB·일본은행·호주중앙은행·캐나다은행·BIS·IMF의 공식 피드를 사용합니다. 2026-12-28 15:33 KST까지 새 CLI로 **환율 피드 3개에서 수치 49행**, **발표·일정 피드 18개에서 메타데이터 50행**을 확인했습니다. 호주 발표 피드의 첫 파싱 실패와 날짜 형식 지원 후 재확인 결과도 보존했습니다.
 
 [피드별 설명과 실제 결과](RSS-FEEDS.md) · [피드 목록 JSON](financial_feeds.json) · [RSS 리더용 OPML](financial_feeds.opml) · [조회 기록](financial_feed_checks.json)
 

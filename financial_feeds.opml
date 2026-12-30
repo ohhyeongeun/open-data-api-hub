@@ -37,6 +37,30 @@
       <outline type="rss" text="캐나다 온타리오증권위(OSC) 투자자 경보" title="캐나다 온타리오증권위(OSC) 투자자 경보" xmlUrl="https://feeds.feedburner.com/rss_osc_investor_alerts_en" htmlUrl="https://www.osc.ca/en/news-events/connect-us/rss-feeds"/>
       <outline type="rss" text="일본 재무성(MOF) 영문 소식" title="일본 재무성(MOF) 영문 소식" xmlUrl="https://www.mof.go.jp/english/news.rss" htmlUrl="https://www.mof.go.jp/english/about_mof/rss/index.html"/>
       <outline type="rss" text="홍콩 보험감독청(IA) 영문 뉴스" title="홍콩 보험감독청(IA) 영문 뉴스" xmlUrl="https://www.ia.org.hk/en/rss/rss_news_en.xml" htmlUrl="https://www.ia.org.hk/en/rss/rss.html"/>
+      <outline type="rss" text="아시아개발은행 보도자료" title="아시아개발은행 보도자료" xmlUrl="https://feeds.feedburner.com/adb_news" htmlUrl="https://www.adb.org/rss"/>
+      <outline type="rss" text="아시아개발은행 승인 사업" title="아시아개발은행 승인 사업" xmlUrl="https://feeds.feedburner.com/approved-projects" htmlUrl="https://www.adb.org/rss"/>
+      <outline type="rss" text="아시아개발은행 발간물" title="아시아개발은행 발간물" xmlUrl="https://feeds.feedburner.com/adb_publications" htmlUrl="https://www.adb.org/rss"/>
+      <outline type="rss" text="아시아개발은행 연구 보고서" title="아시아개발은행 연구 보고서" xmlUrl="https://feeds.feedburner.com/research-publications" htmlUrl="https://www.adb.org/rss"/>
+      <outline type="rss" text="아시아인프라투자은행 뉴스" title="아시아인프라투자은행 뉴스" xmlUrl="https://www.aiib.org/en/rss/aiib-news-rss.xml" htmlUrl="https://www.aiib.org/en/rss/index.html"/>
+      <outline type="rss" text="아시아인프라투자은행 사업 조달 공고" title="아시아인프라투자은행 사업 조달 공고" xmlUrl="https://www.aiib.org/en/rss/aiib-project-procurements-rss.xml" htmlUrl="https://www.aiib.org/en/rss/index.html"/>
+      <outline type="rss" text="한국은행 전체 보도자료" title="한국은행 전체 보도자료" xmlUrl="https://www.bok.or.kr/portal/bbs/B0000552/news.rss?menuNo=200690" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="한국은행 주간보도계획" title="한국은행 주간보도계획" xmlUrl="https://www.bok.or.kr/portal/bbs/P0001726/news.rss?menuNo=200039" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="한국은행 언론보도 해명자료" title="한국은행 언론보도 해명자료" xmlUrl="https://www.bok.or.kr/portal/bbs/P0000560/news.rss?menuNo=200040" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="한국은행 공지사항" title="한국은행 공지사항" xmlUrl="https://www.bok.or.kr/portal/bbs/P0000561/news.rss?menuNo=200037" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="한국은행 주요연설문" title="한국은행 주요연설문" xmlUrl="https://www.bok.or.kr/portal/bbs/P0002575/news.rss?menuNo=200041" htmlUrl="https://www.bok.or.kr/static/view/popup/rss_popup.html"/>
+      <outline type="rss" text="독일연방은행 토론 논문" title="독일연방은행 토론 논문" xmlUrl="https://www.bundesbank.de/service/rss/en/633292/feed.rss" htmlUrl="https://www.bundesbank.de/en/homepage/rss"/>
+      <outline type="rss" text="독일연방은행 최신 소식" title="독일연방은행 최신 소식" xmlUrl="https://www.bundesbank.de/service/rss/en/633306/feed.rss" htmlUrl="https://www.bundesbank.de/en/homepage/rss"/>
+      <outline type="rss" text="독일연방은행 공개시장운영 잔액 공지" title="독일연방은행 공개시장운영 잔액 공지" xmlUrl="https://www.bundesbank.de/service/rss/en/878806/feed.rss" htmlUrl="https://www.bundesbank.de/en/homepage/rss"/>
+      <outline type="rss" text="독일연방은행 주요 주제" title="독일연방은행 주요 주제" xmlUrl="https://www.bundesbank.de/service/rss/en/633312/feed.rss" htmlUrl="https://www.bundesbank.de/en/homepage/rss"/>
+      <outline type="rss" text="독일연방은행 연설" title="독일연방은행 연설" xmlUrl="https://www.bundesbank.de/service/rss/en/633296/feed.rss" htmlUrl="https://www.bundesbank.de/en/homepage/rss"/>
+      <outline type="rss" text="영란은행 뉴스" title="영란은행 뉴스" xmlUrl="https://www.bankofengland.co.uk/rss/news" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="영란은행 연설" title="영란은행 연설" xmlUrl="https://www.bankofengland.co.uk/rss/speeches" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="영란은행 통계 발표" title="영란은행 통계 발표" xmlUrl="https://www.bankofengland.co.uk/rss/statistics" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="영란은행 건전성 규제 자료" title="영란은행 건전성 규제 자료" xmlUrl="https://www.bankofengland.co.uk/rss/prudential-regulation-publications" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="국제결제은행 각국 중앙은행 연설" title="국제결제은행 각국 중앙은행 연설" xmlUrl="https://www.bis.org/doclist/cbspeeches.rss" htmlUrl="https://www.bis.org/rss/index.htm"/>
+      <outline type="rss" text="국제결제은행 금융안정연구소 발간물" title="국제결제은행 금융안정연구소 발간물" xmlUrl="https://www.bis.org/doclist/bis_fsi_publs.rss" htmlUrl="https://www.bis.org/rss/index.htm"/>
+      <outline type="rss" text="대만 중앙은행 중문 보도자료" title="대만 중앙은행 중문 보도자료" xmlUrl="https://www.cbc.gov.tw/tw/rss-302-1.xml" htmlUrl="https://www.cbc.gov.tw/tw/"/>
+      <outline type="rss" text="금융안정위원회 최신 발표" title="금융안정위원회 최신 발표" xmlUrl="https://www.fsb.org/feed/" htmlUrl="https://www.fsb.org/"/>
     </outline>
   </body>
 </opml>

@@ -804,6 +804,486 @@
         "http_status": 503,
         "raw_entries": null
       }
+    },
+    {
+      "id": "adb-news",
+      "title": "아시아개발은행 보도자료",
+      "provider": "Asian Development Bank",
+      "region": "international",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://feeds.feedburner.com/adb_news",
+      "discovery_url": "https://www.adb.org/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "adb-approved",
+      "title": "아시아개발은행 승인 사업",
+      "provider": "Asian Development Bank",
+      "region": "international",
+      "category": "projects",
+      "data_kind": "release_metadata",
+      "feed_url": "https://feeds.feedburner.com/approved-projects",
+      "discovery_url": "https://www.adb.org/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "승인 사업의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 30
+      }
+    },
+    {
+      "id": "adb-publications",
+      "title": "아시아개발은행 발간물",
+      "provider": "Asian Development Bank",
+      "region": "international",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://feeds.feedburner.com/adb_publications",
+      "discovery_url": "https://www.adb.org/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "발간물의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "adb-research",
+      "title": "아시아개발은행 연구 보고서",
+      "provider": "Asian Development Bank",
+      "region": "international",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://feeds.feedburner.com/research-publications",
+      "discovery_url": "https://www.adb.org/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연구 보고서의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "aiib-news",
+      "title": "아시아인프라투자은행 뉴스",
+      "provider": "Asian Infrastructure Investment Bank",
+      "region": "international",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.aiib.org/en/rss/aiib-news-rss.xml",
+      "discovery_url": "https://www.aiib.org/en/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "뉴스의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "aiib-procurement",
+      "title": "아시아인프라투자은행 사업 조달 공고",
+      "provider": "Asian Infrastructure Investment Bank",
+      "region": "international",
+      "category": "procurement",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.aiib.org/en/rss/aiib-project-procurements-rss.xml",
+      "discovery_url": "https://www.aiib.org/en/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "사업 조달 공고의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bok-press",
+      "title": "한국은행 전체 보도자료",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/B0000552/news.rss?menuNo=200690",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "전체 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bok-weekly",
+      "title": "한국은행 주간보도계획",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/P0001726/news.rss?menuNo=200039",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "주간보도계획의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bok-clarifications",
+      "title": "한국은행 언론보도 해명자료",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/P0000560/news.rss?menuNo=200040",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "언론보도 해명자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bok-notices",
+      "title": "한국은행 공지사항",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "announcements",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/P0000561/news.rss?menuNo=200037",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공지사항의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bok-speeches",
+      "title": "한국은행 주요연설문",
+      "provider": "Bank of Korea",
+      "region": "KR",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bok.or.kr/portal/bbs/P0002575/news.rss?menuNo=200041",
+      "discovery_url": "https://www.bok.or.kr/static/view/popup/rss_popup.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "주요연설문의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 100
+      }
+    },
+    {
+      "id": "bbk-research",
+      "title": "독일연방은행 토론 논문",
+      "provider": "Deutsche Bundesbank",
+      "region": "DE",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bundesbank.de/service/rss/en/633292/feed.rss",
+      "discovery_url": "https://www.bundesbank.de/en/homepage/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "토론 논문의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bbk-latest",
+      "title": "독일연방은행 최신 소식",
+      "provider": "Deutsche Bundesbank",
+      "region": "DE",
+      "category": "news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+      "discovery_url": "https://www.bundesbank.de/en/homepage/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "최신 소식의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bbk-operations",
+      "title": "독일연방은행 공개시장운영 잔액 공지",
+      "provider": "Deutsche Bundesbank",
+      "region": "DE",
+      "category": "market_operations",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bundesbank.de/service/rss/en/878806/feed.rss",
+      "discovery_url": "https://www.bundesbank.de/en/homepage/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "공개시장운영 잔액 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "bbk-topics",
+      "title": "독일연방은행 주요 주제",
+      "provider": "Deutsche Bundesbank",
+      "region": "DE",
+      "category": "news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bundesbank.de/service/rss/en/633312/feed.rss",
+      "discovery_url": "https://www.bundesbank.de/en/homepage/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "주요 주제의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bbk-speeches",
+      "title": "독일연방은행 연설",
+      "provider": "Deutsche Bundesbank",
+      "region": "DE",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bundesbank.de/service/rss/en/633296/feed.rss",
+      "discovery_url": "https://www.bundesbank.de/en/homepage/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연설의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 4
+      }
+    },
+    {
+      "id": "boe-news",
+      "title": "영란은행 뉴스",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/news",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "뉴스의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "boe-speeches",
+      "title": "영란은행 연설",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/speeches",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연설의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "boe-statistics",
+      "title": "영란은행 통계 발표",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/statistics",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "통계 발표의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "boe-prudential",
+      "title": "영란은행 건전성 규제 자료",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "건전성 규제 자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "bis-speeches",
+      "title": "국제결제은행 각국 중앙은행 연설",
+      "provider": "Bank for International Settlements",
+      "region": "international",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+      "discovery_url": "https://www.bis.org/rss/index.htm",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "각국 중앙은행 연설의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "bis-fsi",
+      "title": "국제결제은행 금융안정연구소 발간물",
+      "provider": "Bank for International Settlements",
+      "region": "international",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss",
+      "discovery_url": "https://www.bis.org/rss/index.htm",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "금융안정연구소 발간물의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "cbc-press",
+      "title": "대만 중앙은행 중문 보도자료",
+      "provider": "Central Bank of the Republic of China (Taiwan)",
+      "region": "TW",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cbc.gov.tw/tw/rss-302-1.xml",
+      "discovery_url": "https://www.cbc.gov.tw/tw/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "중문 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 500
+      }
+    },
+    {
+      "id": "fsb-updates",
+      "title": "금융안정위원회 최신 발표",
+      "provider": "Financial Stability Board",
+      "region": "international",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.fsb.org/feed/",
+      "discovery_url": "https://www.fsb.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "최신 발표의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
     }
   ],
   "excluded_candidates": [
@@ -812,6 +1292,24 @@
       "feed_url": "https://www.kdi.re.kr/eng/rss/eb",
       "discovery_url": "https://www.kdi.re.kr/eng/research/reportList?pub_cd=P&pub_cd=R",
       "reason": "HTTP 200이나 RSS/Atom이 아닌 자체 response XML. 별도 어댑터가 필요해 일반 피드에 포함하지 않음."
+    },
+    {
+      "id": "aiib-projects-approved",
+      "feed_url": "https://www.aiib.org/en/rss/aiib-projects-approved-rss.xml",
+      "discovery_url": "https://www.aiib.org/en/rss/index.html",
+      "reason": "사업 게시일에 January 01, 1970이 표시되어 날짜 신뢰성 문제로 제외했습니다."
+    },
+    {
+      "id": "aiib-projects-proposed",
+      "feed_url": "https://www.aiib.org/en/rss/aiib-projects-proposed-rss.xml",
+      "discovery_url": "https://www.aiib.org/en/rss/index.html",
+      "reason": "사업 게시일에 January 01, 1970이 표시되어 날짜 신뢰성 문제로 제외했습니다."
+    },
+    {
+      "id": "aiib-special-fund-grants",
+      "feed_url": "https://www.aiib.org/en/rss/aiib-special-fund-grants-rss.xml",
+      "discovery_url": "https://www.aiib.org/en/rss/index.html",
+      "reason": "사업 게시일에 January 01, 1970이 표시되어 날짜 신뢰성 문제로 제외했습니다."
     }
   ]
 }

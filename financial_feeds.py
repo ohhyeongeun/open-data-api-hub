@@ -25,6 +25,9 @@ RSS1 = "{http://purl.org/rss/1.0/}"
 RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
 DC = "{http://purl.org/dc/elements/1.1/}"
 UTC = dt.timezone.utc
+_MONTHS = {label: number for number, month in enumerate(
+    "January February March April May June July August September October November December".split(), 1)
+    for label in (month, month[:3])}
 
 
 class FeedError(ValueError):
@@ -201,6 +204,13 @@ def _stamp(value, *, rss=False):
         if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
             day = dt.date.fromisoformat(value)
             return _Stamp(value, day, dt.datetime.combine(day, dt.time(), UTC), "day")
+        # AIIB publishes date-only English pubDate values, independent of OS locale.
+        if rss and (match := re.fullmatch(r"([A-Za-z]+) ([0-9]{1,2}), ([0-9]{4})", value)):
+            month, day_number, year = match.groups()
+            if month not in _MONTHS:
+                return None
+            day = dt.date(int(year), _MONTHS[month], int(day_number))
+            return _Stamp(day.isoformat(), day, dt.datetime.combine(day, dt.time(), UTC), "day")
         instant = None
         if rss:
             try:

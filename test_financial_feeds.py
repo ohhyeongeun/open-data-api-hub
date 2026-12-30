@@ -145,6 +145,14 @@ class MetadataFeedTests(FeedFixture):
         self.assertNotIn("PRIVATE_DESCRIPTION_946", rendered)
         self.assertNotIn("PRIVATE_ARTICLE_381", rendered)
 
+    def test_english_rss_days_preserve_precision(self):
+        for date in ("February 29, 2024", "Feb 29, 2024"):
+            rows = feeds.parse_feed(rss2(rss_item(published=date)), feed=descriptor())
+            self.assertEqual(rows[0]["period"], "2024-02-29")
+        for date in ("February 29, 2023", "Foo 1, 2024"):
+            with self.assertRaises(feeds.FeedError):
+                feeds.parse_feed(rss2(rss_item(published=date)), feed=descriptor())
+
     def test_rss1_date_only_retains_day_precision_and_dc_date(self):
         payload = rdf_feed('<rss:item rdf:about="urn:synthetic:date-only">'
                            '<rss:title>Daily release</rss:title><rss:link>' + PUBLIC_URL + '</rss:link>'
@@ -607,6 +615,17 @@ class FeedCliTests(FeedFixture):
 
 
 class RegistryParityTests(unittest.TestCase):
+    def test_keyless_feeds_have_matching_cli_probes(self):
+        root = Path(__file__).resolve().parent
+        registry = json.loads((root / "financial_feeds.json").read_text(encoding="utf-8"))
+        profiles = json.loads((root / "access_profiles.json").read_text(encoding="utf-8"))
+        commands = [probe["args"] for profile in profiles["profiles"]
+                    if profile["id"] in ("finance-rss", "rss-rates") for probe in profile["probes"]]
+        expected = [["rss-rates", feed["id"]] if feed["data_kind"] == "fx_rates"
+                    else ["finance-rss", feed["id"], "--limit", "3"]
+                    for feed in registry["feeds"] if feed["access"] == "no_key"]
+        self.assertCountEqual(commands, expected)
+
     def test_opml_and_catalog_csv_match_registered_active_feeds(self):
         repository = Path(feeds.__file__).resolve().parent
         document = json.loads((repository / "financial_feeds.json").read_text(encoding="utf-8"))

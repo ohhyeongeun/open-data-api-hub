@@ -984,6 +984,391 @@
           ],
           "description_ko": "IMF SDMX 통계 등록·구조 변경 알림",
           "expectation": "metadata"
+        },
+        {
+          "id": "occ-news",
+          "args": [
+            "finance-rss",
+            "occ-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 통화감독청(OCC) 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "occ-bulletins",
+          "args": [
+            "finance-rss",
+            "occ-bulletins",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 통화감독청(OCC) 감독 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cftc-press",
+          "args": [
+            "finance-rss",
+            "cftc-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 CFTC 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cftc-enforcement",
+          "args": [
+            "finance-rss",
+            "cftc-enforcement",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 CFTC 집행·제재 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "nyfed-tsy",
+          "args": [
+            "finance-rss",
+            "nyfed-tsy",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "뉴욕연은 미 국채 운용 피드",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-insights",
+          "args": [
+            "finance-rss",
+            "boe-insights",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행(BoE) Bank Insights",
+          "expectation": "metadata"
+        },
+        {
+          "id": "riksbank-press",
+          "args": [
+            "finance-rss",
+            "riksbank-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스웨덴 중앙은행(Riksbank) 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "osc-headlines",
+          "args": [
+            "finance-rss",
+            "osc-headlines",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "캐나다 온타리오증권위(OSC) 주요 뉴스",
+          "expectation": "metadata"
+        },
+        {
+          "id": "osc-alerts",
+          "args": [
+            "finance-rss",
+            "osc-alerts",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "캐나다 온타리오증권위(OSC) 투자자 경보",
+          "expectation": "metadata"
+        },
+        {
+          "id": "mof-jp-news",
+          "args": [
+            "finance-rss",
+            "mof-jp-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본 재무성(MOF) 영문 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hk-ia-news",
+          "args": [
+            "finance-rss",
+            "hk-ia-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 보험감독청(IA) 영문 뉴스",
+          "expectation": "metadata"
+        },
+        {
+          "id": "adb-news",
+          "args": [
+            "finance-rss",
+            "adb-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아개발은행 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "adb-approved",
+          "args": [
+            "finance-rss",
+            "adb-approved",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아개발은행 승인 사업",
+          "expectation": "metadata"
+        },
+        {
+          "id": "adb-publications",
+          "args": [
+            "finance-rss",
+            "adb-publications",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아개발은행 발간물",
+          "expectation": "metadata"
+        },
+        {
+          "id": "adb-research",
+          "args": [
+            "finance-rss",
+            "adb-research",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아개발은행 연구 보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "aiib-news",
+          "args": [
+            "finance-rss",
+            "aiib-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아인프라투자은행 뉴스",
+          "expectation": "metadata"
+        },
+        {
+          "id": "aiib-procurement",
+          "args": [
+            "finance-rss",
+            "aiib-procurement",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아인프라투자은행 사업 조달 공고",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-press",
+          "args": [
+            "finance-rss",
+            "bok-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 전체 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-weekly",
+          "args": [
+            "finance-rss",
+            "bok-weekly",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 주간보도계획",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-clarifications",
+          "args": [
+            "finance-rss",
+            "bok-clarifications",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 언론보도 해명자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-notices",
+          "args": [
+            "finance-rss",
+            "bok-notices",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 공지사항",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bok-speeches",
+          "args": [
+            "finance-rss",
+            "bok-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한국은행 주요연설문",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bbk-research",
+          "args": [
+            "finance-rss",
+            "bbk-research",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "독일연방은행 토론 논문",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bbk-latest",
+          "args": [
+            "finance-rss",
+            "bbk-latest",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "독일연방은행 최신 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bbk-operations",
+          "args": [
+            "finance-rss",
+            "bbk-operations",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "독일연방은행 공개시장운영 잔액 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bbk-topics",
+          "args": [
+            "finance-rss",
+            "bbk-topics",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "독일연방은행 주요 주제",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bbk-speeches",
+          "args": [
+            "finance-rss",
+            "bbk-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "독일연방은행 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-news",
+          "args": [
+            "finance-rss",
+            "boe-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행 뉴스",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-speeches",
+          "args": [
+            "finance-rss",
+            "boe-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-statistics",
+          "args": [
+            "finance-rss",
+            "boe-statistics",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행 통계 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-prudential",
+          "args": [
+            "finance-rss",
+            "boe-prudential",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행 건전성 규제 자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bis-speeches",
+          "args": [
+            "finance-rss",
+            "bis-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "국제결제은행 각국 중앙은행 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bis-fsi",
+          "args": [
+            "finance-rss",
+            "bis-fsi",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "국제결제은행 금융안정연구소 발간물",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cbc-press",
+          "args": [
+            "finance-rss",
+            "cbc-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "대만 중앙은행 중문 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fsb-updates",
+          "args": [
+            "finance-rss",
+            "fsb-updates",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "금융안정위원회 최신 발표",
+          "expectation": "metadata"
         }
       ]
     },
