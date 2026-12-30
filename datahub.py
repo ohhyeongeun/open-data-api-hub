@@ -16,6 +16,8 @@ from urllib.parse import urlencode, quote, urlsplit
 from email.utils import parsedate_to_datetime
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+import institutions
+
 ROOT = Path(__file__).resolve().parent
 MAX_BYTES = 4 * 1024 * 1024
 
@@ -624,8 +626,14 @@ def bnm_open_api(a, fetch):
     from fsc_clients import bnm_open_api as _bnm_open_api
     return _bnm_open_api(a, fetch, DataError=DataError, period=period, row=row)
 
+def institution_query(a, fetch, raw):
+    return institutions.query(a, fetch, raw, row=row, error=DataError)
+
+
 RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in
                 (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news,finance_rss,rss_rates,bundesbank_sdmx)}
+
+RAW_HANDLERS.update(dict.fromkeys(institutions.COMMANDS, institution_query))
 
 HARDWARE_SERIES = {
     "computers": ("PCU334111334111","electronic computer manufacturing"),
@@ -1032,7 +1040,9 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     feed_parser.add_argument("--verified", action="store_true", help="Filter using saved checks without networking")
     for provider in HANDLERS:
         p = sub.add_parser(provider)
-        if provider in ("finance-rss", "rss-rates"):
+        if provider in institutions.COMMANDS:
+            institutions.arguments(p, provider)
+        elif provider in ("finance-rss", "rss-rates"):
             p.add_argument("feed", help="Feed ID from the feeds command")
             p.add_argument("--since", help="Inclusive YYYY-MM-DD filter on the feed's reported date")
             if provider == "finance-rss":
@@ -1168,7 +1178,7 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             return 0
         fn=HANDLERS[a.provider]
         rows = sorted(fn(a,fetch,raw) if a.provider in RAW_HANDLERS else fn(a,fetch),
-                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider in ("waedge-news", "finance-rss")))
+                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider in ("waedge-news", "finance-rss", "sec-edgar-api", "kr-disclosures")))
         if a.format == "json":
             print(json.dumps(rows,ensure_ascii=True,indent=2),file=out)
         else:

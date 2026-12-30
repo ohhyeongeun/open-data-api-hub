@@ -1369,6 +1369,380 @@
           ],
           "description_ko": "금융안정위원회 최신 발표",
           "expectation": "metadata"
+        },
+        {
+          "id": "finra-notices",
+          "args": [
+            "finance-rss",
+            "finra-notices",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 금융산업규제기구 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "finra-news",
+          "args": [
+            "finance-rss",
+            "finra-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 금융산업규제기구 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ici-news",
+          "args": [
+            "finance-rss",
+            "ici-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 투자회사협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cffim-news",
+          "args": [
+            "finance-rss",
+            "cffim-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "캐나다 금융시장 포럼",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cgap-news",
+          "args": [
+            "finance-rss",
+            "cgap-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "금융포용 연구",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cuscal-news",
+          "args": [
+            "finance-rss",
+            "cuscal-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "호주 결제 인프라",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jse-news",
+          "args": [
+            "finance-rss",
+            "jse-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "요하네스버그 증권거래소",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ngx-news",
+          "args": [
+            "finance-rss",
+            "ngx-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "나이지리아 거래소 그룹",
+          "expectation": "metadata"
+        },
+        {
+          "id": "sasra-news",
+          "args": [
+            "finance-rss",
+            "sasra-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "케냐 저축신용협동조합 감독청",
+          "expectation": "metadata"
+        },
+        {
+          "id": "sec-gh",
+          "args": [
+            "finance-rss",
+            "sec-gh",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "가나 증권위원회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dfsa-news",
+          "args": [
+            "finance-rss",
+            "dfsa-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "두바이 금융감독청",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-news",
+          "args": [
+            "finance-rss",
+            "hkex-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩거래소 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "apra-news",
+          "args": [
+            "finance-rss",
+            "apra-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "호주 건전성감독청 은행·보험·연금",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bcb-news",
+          "args": [
+            "finance-rss",
+            "bcb-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "브라질 중앙은행 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "banrep-news",
+          "args": [
+            "finance-rss",
+            "banrep-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "콜롬비아 중앙은행",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boc-press",
+          "args": [
+            "finance-rss",
+            "boc-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "캐나다 중앙은행 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cdic-news",
+          "args": [
+            "finance-rss",
+            "cdic-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "캐나다 예금보험공사",
+          "expectation": "metadata"
+        },
+        {
+          "id": "finma-news",
+          "args": [
+            "finance-rss",
+            "finma-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 금융시장감독청",
+          "expectation": "metadata"
+        },
+        {
+          "id": "eba-news",
+          "args": [
+            "finance-rss",
+            "eba-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽은행감독청",
+          "expectation": "metadata"
+        },
+        {
+          "id": "coba-news",
+          "args": [
+            "finance-rss",
+            "coba-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "호주 고객소유은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "aflac-ir",
+          "args": [
+            "finance-rss",
+            "aflac-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "애플랙 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "chubb-ir",
+          "args": [
+            "finance-rss",
+            "chubb-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "처브 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "progressive-ir",
+          "args": [
+            "finance-rss",
+            "progressive-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "프로그레시브 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "equitable-ir",
+          "args": [
+            "finance-rss",
+            "equitable-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "에퀴터블 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "moodys-ir",
+          "args": [
+            "finance-rss",
+            "moodys-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "무디스 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "blackrock-ir",
+          "args": [
+            "finance-rss",
+            "blackrock-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "블랙록 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ice-ir",
+          "args": [
+            "finance-rss",
+            "ice-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "인터컨티넨털 익스체인지 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cboe-ir",
+          "args": [
+            "finance-rss",
+            "cboe-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "시카고옵션거래소 그룹 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "mastercard-ir",
+          "args": [
+            "finance-rss",
+            "mastercard-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "마스터카드 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "visa-ir",
+          "args": [
+            "finance-rss",
+            "visa-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "비자 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "amex-ir",
+          "args": [
+            "finance-rss",
+            "amex-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아메리칸 익스프레스 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "sofi-ir",
+          "args": [
+            "finance-rss",
+            "sofi-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "소파이 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "block-ir",
+          "args": [
+            "finance-rss",
+            "block-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "블록 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "statestreet-ir",
+          "args": [
+            "finance-rss",
+            "statestreet-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스테이트 스트리트 투자자 공지",
+          "expectation": "metadata"
         }
       ]
     },
@@ -1502,6 +1876,176 @@
           "expectation": "numeric"
         }
       ]
+    },
+    {
+      "id": "institutions",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "local",
+      "settings": [],
+      "description_ko": "금융기관·브랜드 식별자 검색",
+      "limitations_ko": "등록부 기준일이며 인허가 자료가 아닙니다.",
+      "probes": []
+    },
+    {
+      "id": "kr-disclosures",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "DART 회사별 공시",
+      "limitations_ko": "최근 공시가 없으면 빈 목록입니다.",
+      "probes": [
+        {
+          "id": "kr-disclosures-1",
+          "args": [
+            "kr-disclosures",
+            "00104856",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "DART 회사별 공시",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "sec-edgar-api",
+      "scope": "releases",
+      "access": "personal_setup",
+      "delivery": "remote",
+      "settings": [
+        "SEC_USER_AGENT"
+      ],
+      "description_ko": "미국 SEC 제출 공시",
+      "limitations_ko": "미국 제출사만 해당하며 최근 제출 목록만 사용합니다.",
+      "probes": []
+    },
+    {
+      "id": "au-products",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "호주 금융사 공개 상품",
+      "limitations_ko": "공개 상품의 변경일 기준이며 계좌 정보를 요청하지 않습니다.",
+      "probes": [
+        {
+          "id": "au-products-1",
+          "args": [
+            "au-products",
+            "teachers-mutual-bank",
+            "--limit",
+            "25"
+          ],
+          "description_ko": "호주 금융사 공개 상품",
+          "expectation": "metadata"
+        },
+        {
+          "id": "au-products-2",
+          "args": [
+            "au-products",
+            "credit-union-sa",
+            "--limit",
+            "25"
+          ],
+          "description_ko": "호주 금융사 공개 상품",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "co-fogacoop",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "콜롬비아 협동조합 등록 정보",
+      "limitations_ko": "등록일 기준이며 원본 등록 상태를 확인하세요.",
+      "probes": [
+        {
+          "id": "co-fogacoop-1",
+          "args": [
+            "co-fogacoop",
+            "--limit",
+            "10"
+          ],
+          "description_ko": "콜롬비아 협동조합 등록 정보",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "tw-financials",
+      "scope": "finance",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "대만증권거래소 증권·보험·은행 기본 주당순이익",
+      "limitations_ko": "발표된 보고기간 기준이며 단독 분기 수치로 환산하지 않습니다.",
+      "probes": [
+        {
+          "id": "tw-financials-1",
+          "args": [
+            "tw-financials",
+            "broker"
+          ],
+          "description_ko": "대만증권거래소 증권·보험·은행 기본 주당순이익",
+          "expectation": "numeric"
+        },
+        {
+          "id": "tw-financials-2",
+          "args": [
+            "tw-financials",
+            "insurance"
+          ],
+          "description_ko": "대만증권거래소 증권·보험·은행 기본 주당순이익",
+          "expectation": "numeric"
+        },
+        {
+          "id": "tw-financials-3",
+          "args": [
+            "tw-financials",
+            "bank"
+          ],
+          "description_ko": "대만증권거래소 증권·보험·은행 기본 주당순이익",
+          "expectation": "numeric"
+        }
+      ]
+    },
+    {
+      "id": "gleif-search",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "국제 법인식별기호 검색",
+      "limitations_ko": "데이터 공표일 기준이며 면허 유효성은 별도로 확인하세요.",
+      "probes": [
+        {
+          "id": "gleif-search-1",
+          "args": [
+            "gleif-search",
+            "삼성생명",
+            "--country",
+            "KR"
+          ],
+          "description_ko": "국제 법인식별기호 검색",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "kr-fsc-sector",
+      "scope": "finance",
+      "access": "personal_setup",
+      "delivery": "remote",
+      "settings": [
+        "DATA_GO_KR_KEY"
+      ],
+      "description_ko": "금융위원회 16개 업권 일반현황",
+      "limitations_ko": "공공데이터포털 업권별 활용 신청 필요",
+      "probes": []
     }
   ]
 }

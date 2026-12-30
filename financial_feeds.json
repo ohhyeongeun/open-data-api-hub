@@ -1284,6 +1284,686 @@
         "http_status": 200,
         "raw_entries": 10
       }
+    },
+    {
+      "id": "finra-notices",
+      "title": "미국 금융산업규제기구 공지",
+      "provider": "FINRA",
+      "region": "US",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.finra.org/rules-guidance/notices/rss",
+      "discovery_url": "https://www.finra.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 금융산업규제기구 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "finra-news",
+      "title": "미국 금융산업규제기구 보도자료",
+      "provider": "FINRA",
+      "region": "US",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.finra.org/media-center/newsreleases/rss",
+      "discovery_url": "https://www.finra.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 금융산업규제기구 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "ici-news",
+      "title": "미국 투자회사협회",
+      "provider": "ICI",
+      "region": "US",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ici.org/rss.xml",
+      "discovery_url": "https://www.ici.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 투자회사협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cffim-news",
+      "title": "캐나다 금융시장 포럼",
+      "provider": "CFFiM",
+      "region": "CA",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.iiac.ca/feed/",
+      "discovery_url": "https://www.iiac.ca/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "캐나다 금융시장 포럼의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cgap-news",
+      "title": "금융포용 연구",
+      "provider": "CGAP",
+      "region": "international",
+      "category": "inclusion",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cgap.org/rss.xml",
+      "discovery_url": "https://www.cgap.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "금융포용 연구의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cuscal-news",
+      "title": "호주 결제 인프라",
+      "provider": "Cuscal",
+      "region": "AU",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cuscal.com/feed/",
+      "discovery_url": "https://www.cuscal.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "호주 결제 인프라의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "jse-news",
+      "title": "요하네스버그 증권거래소",
+      "provider": "JSE",
+      "region": "ZA",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jse.co.za/rss.xml",
+      "discovery_url": "https://www.jse.co.za/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "요하네스버그 증권거래소의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "ngx-news",
+      "title": "나이지리아 거래소 그룹",
+      "provider": "NGX",
+      "region": "NG",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ngxgroup.com/feed/",
+      "discovery_url": "https://ngxgroup.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "나이지리아 거래소 그룹의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "sasra-news",
+      "title": "케냐 저축신용협동조합 감독청",
+      "provider": "SASRA",
+      "region": "KE",
+      "category": "mutual",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.sasra.go.ke/feed/",
+      "discovery_url": "https://www.sasra.go.ke/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "케냐 저축신용협동조합 감독청의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "sec-gh",
+      "title": "가나 증권위원회",
+      "provider": "SEC Ghana",
+      "region": "GH",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://sec.gov.gh/feed/",
+      "discovery_url": "https://sec.gov.gh/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "가나 증권위원회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "dfsa-news",
+      "title": "두바이 금융감독청",
+      "provider": "DFSA",
+      "region": "AE",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.dfsa.ae/rss",
+      "discovery_url": "https://www.dfsa.ae/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "두바이 금융감독청의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "hkex-news",
+      "title": "홍콩거래소 보도자료",
+      "provider": "HKEX",
+      "region": "HK",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩거래소 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "apra-news",
+      "title": "호주 건전성감독청 은행·보험·연금",
+      "provider": "APRA",
+      "region": "AU",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.apra.gov.au/rss.xml",
+      "discovery_url": "https://www.apra.gov.au/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "호주 건전성감독청 은행·보험·연금의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bcb-news",
+      "title": "브라질 중앙은행 보도자료",
+      "provider": "BCB",
+      "region": "BR",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/notasImprensa",
+      "discovery_url": "https://www.bcb.gov.br/",
+      "format": "atom1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "브라질 중앙은행 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "banrep-news",
+      "title": "콜롬비아 중앙은행",
+      "provider": "BanRep",
+      "region": "CO",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.banrep.gov.co/es/rss.xml",
+      "discovery_url": "https://www.banrep.gov.co/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "콜롬비아 중앙은행의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "boc-press",
+      "title": "캐나다 중앙은행 보도자료",
+      "provider": "Bank of Canada",
+      "region": "CA",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "discovery_url": "https://www.bankofcanada.ca/",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "캐나다 중앙은행 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cdic-news",
+      "title": "캐나다 예금보험공사",
+      "provider": "CDIC",
+      "region": "CA",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cdic.ca/feed/",
+      "discovery_url": "https://www.cdic.ca/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "캐나다 예금보험공사의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "finma-news",
+      "title": "스위스 금융시장감독청",
+      "provider": "FINMA",
+      "region": "CH",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.finma.ch/en/rss/news/",
+      "discovery_url": "https://www.finma.ch/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 금융시장감독청의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "eba-news",
+      "title": "유럽은행감독청",
+      "provider": "EBA",
+      "region": "EU",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.eba.europa.eu/rss.xml",
+      "discovery_url": "https://www.eba.europa.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽은행감독청의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "coba-news",
+      "title": "호주 고객소유은행협회",
+      "provider": "COBA",
+      "region": "AU",
+      "category": "mutual",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.customerownedbanking.asn.au/feed/",
+      "discovery_url": "https://www.customerownedbanking.asn.au/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "호주 고객소유은행협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "aflac-ir",
+      "title": "애플랙 투자자 공지",
+      "provider": "Aflac Incorporated",
+      "region": "US",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.aflac.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.aflac.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "애플랙 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "chubb-ir",
+      "title": "처브 투자자 공지",
+      "provider": "Chubb Limited",
+      "region": "CH",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.chubb.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.chubb.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "처브 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "progressive-ir",
+      "title": "프로그레시브 투자자 공지",
+      "provider": "The Progressive Corporation",
+      "region": "US",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.progressive.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.progressive.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "프로그레시브 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "equitable-ir",
+      "title": "에퀴터블 투자자 공지",
+      "provider": "Equitable Holdings",
+      "region": "US",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.equitableholdings.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.equitableholdings.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "에퀴터블 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "moodys-ir",
+      "title": "무디스 투자자 공지",
+      "provider": "Moodys",
+      "region": "US",
+      "category": "ratings",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.moodys.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.moodys.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "무디스 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "blackrock-ir",
+      "title": "블랙록 투자자 공지",
+      "provider": "BlackRock, Inc.",
+      "region": "US",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.blackrock.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.blackrock.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "블랙록 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "ice-ir",
+      "title": "인터컨티넨털 익스체인지 투자자 공지",
+      "provider": "Intercontinental Exchange",
+      "region": "US",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.theice.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.theice.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "인터컨티넨털 익스체인지 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cboe-ir",
+      "title": "시카고옵션거래소 그룹 투자자 공지",
+      "provider": "Cboe Global Markets, Inc.",
+      "region": "US",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.cboe.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.cboe.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "시카고옵션거래소 그룹 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "mastercard-ir",
+      "title": "마스터카드 투자자 공지",
+      "provider": "Mastercard Incorporated",
+      "region": "US",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investor.mastercard.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investor.mastercard.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "마스터카드 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "visa-ir",
+      "title": "비자 투자자 공지",
+      "provider": "Visa",
+      "region": "US",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investor.visa.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investor.visa.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "비자 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "amex-ir",
+      "title": "아메리칸 익스프레스 투자자 공지",
+      "provider": "American Express Company",
+      "region": "US",
+      "category": "credit",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.americanexpress.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.americanexpress.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아메리칸 익스프레스 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "sofi-ir",
+      "title": "소파이 투자자 공지",
+      "provider": "SoFi Technologies, Inc. (SOFI)",
+      "region": "US",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.sofi.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.sofi.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "소파이 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "block-ir",
+      "title": "블록 투자자 공지",
+      "provider": "Block, Inc. (XYZ) Investor Relations",
+      "region": "US",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.block.xyz/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.block.xyz/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "블록 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "statestreet-ir",
+      "title": "스테이트 스트리트 투자자 공지",
+      "provider": "State Street Bank and Trust Company",
+      "region": "US",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.statestreet.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.statestreet.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스테이트 스트리트 투자자 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
     }
   ],
   "excluded_candidates": [

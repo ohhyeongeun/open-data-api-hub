@@ -1,0 +1,82 @@
+{
+  "holding": {
+    "name": "금융위원회_금융통계금융지주회사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetFinaHoldCompInfoService/getFinaHoldCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061333/openapi.do"
+  },
+  "securities": {
+    "name": "금융위원회_금융통계증권사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetSecuCompInfoService/getSecuCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061320/openapi.do"
+  },
+  "asset": {
+    "name": "금융위원회_금융통계자산운용사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetAsseManaCompInfoService/getAsseManaCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061325/openapi.do"
+  },
+  "life": {
+    "name": "금융위원회_금융통계생명보험정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetLifeInsuCompInfoService/getLifeInsuCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061306/openapi.do"
+  },
+  "leasing": {
+    "name": "금융위원회_금융통계리스사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetLeasCompInfoService/getLeasCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061331/openapi.do"
+  },
+  "bank": {
+    "name": "금융위원회_금융통계국내은행정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetDomeBankInfoService/getDomeBankGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061304/openapi.do"
+  },
+  "cards": {
+    "name": "금융위원회_금융통계신용카드사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetCredCardCompInfoService/getCredCardCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061308/openapi.do"
+  },
+  "nonlife": {
+    "name": "금융위원회_금융통계손해보험정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetNonlInsuCompInfoService/getNonlInsuCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061307/openapi.do"
+  },
+  "merchant": {
+    "name": "금융위원회_금융통계종합금융회사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetMercBankInfoService/getMercBankGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061312/openapi.do"
+  },
+  "savings": {
+    "name": "금융위원회_금융통계저축은행정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetMutuSaviBankInfoService/getMutuSaviBankGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061316/openapi.do"
+  },
+  "foreign": {
+    "name": "금융위원회_금융통계외은지점정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetForeBankBranInfoService/getForeBankBranGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061329/openapi.do"
+  },
+  "trust": {
+    "name": "금융위원회_금융통계부동산신탁정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetRealEstaTrusCompInfoService/getRealEstaTrusCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061335/openapi.do"
+  },
+  "credit-union": {
+    "name": "금융위원회_금융통계신용협동조합정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetCredUnioInfoService/getCredUnioGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061337/openapi.do"
+  },
+  "venture": {
+    "name": "금융위원회_금융통계신기술금융사정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetNewTechVentCapiCompInfoService/getNewTechVentCapiCompGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061336/openapi.do"
+  },
+  "fisheries": {
+    "name": "금융위원회_금융통계수산업협동조합정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetFishCoopInfoService/getFishCoopGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061340/openapi.do"
+  },
+  "agriculture": {
+    "name": "금융위원회_금융통계농업협동조합정보",
+    "endpoint": "https://apis.data.go.kr/1160100/service/GetAgriCoopInfoService/getAgriCoopGeneInfo",
+    "docs": "https://www.data.go.kr/data/15061344/openapi.do"
+  }
+}

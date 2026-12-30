@@ -1,8 +1,8 @@
 # 금융·경제 RSS/Atom 피드
 
-[56개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
+[90개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
 
-**개인 API 키 없이 읽는 공식 피드 56개**를 등록했습니다. 한국·미국·일본·유럽·호주·캐나다와 국제기구의 **발표 메타데이터 52개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
+**개인 API 키 없이 읽는 공식 피드 90개**를 등록했습니다. 아시아·유럽·아프리카·북미·남미·오세아니아와 국제기구의 **발표 메타데이터 86개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
 
 등록 범위: 뉴욕연은 공개시장운영 피드는 조사 당시 HTTP 503을 반환해 참고 항목으로 남겼으며 활성 목록과 OPML에서 제외했습니다. **KDI Economic Bulletin은 HTTP 200이어도 RSS/Atom이 아닌 자체 `<response>` XML**이어서 이번 일반 피드 목록에 포함하지 않았습니다. 구체적인 근거는 [등록 정보](financial_feeds.json)에 있습니다.
 
@@ -14,7 +14,7 @@
 2. 사용하는 RSS 리더의 가져오기 기능에서 OPML/XML 파일을 선택합니다.
 3. 필요한 기관만 남기거나, 아래 표의 공식 피드 주소를 개별 구독합니다.
 
-OPML에는 활성 피드 **56개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
+OPML에는 활성 피드 **90개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
 
 ### CLI에서 바로 실행
 
@@ -37,9 +37,9 @@ python datahub.py rss-rates ecb-fx-usd
 python datahub.py rss-rates boc-fx
 ```
 
-`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 56개에 접근할 수 있습니다.
+`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 90개에 접근할 수 있습니다.
 
-## 2. 최초 등록 피드 21개 (추가 목록은 7절과 8절)
+## 2. 최초 등록 피드 21개 (추가 목록은 7~9절)
 
 아래 피드는 모두 **개인 키·로그인 설정 없이** 조회하도록 등록돼 있습니다. 구독 열은 실제 공식 RSS/Atom 주소로 연결됩니다. 분류 문자열은 `feeds --category`에서 그대로 사용할 수 있습니다. 점검 행 수는 **2026-12-28 15:33:35 KST에 갱신한 최종 RSS 검사 보고서** 기준입니다. 발표·일정은 `--limit 3`, 환율은 현재 피드 전체를 조회했으며 제공자가 담은 전체 항목 수와는 다를 수 있습니다.
 
@@ -270,3 +270,44 @@ python datahub.py finance-rss bok-press --limit 3
 | `bis-fsi` | 국제결제은행 금융안정연구소 발간물 | `regulatory` | [피드](https://www.bis.org/doclist/bis_fsi_publs.rss) · [기관](https://www.bis.org/rss/index.htm) |
 | `cbc-press` | 대만 중앙은행 중문 보도자료 | `press` | [피드](https://www.cbc.gov.tw/tw/rss-302-1.xml) · [기관](https://www.cbc.gov.tw/tw/) |
 | `fsb-updates` | 금융안정위원회 최신 발표 | `regulatory` | [피드](https://www.fsb.org/feed/) · [기관](https://www.fsb.org/) |
+
+## 9. 세계 금융기관 및 협회·감독기관 피드 34개
+
+2026-12-30에 피드별로 3건씩 조회했습니다. [기관별 조회 가이드](INSTITUTIONS.md)에 별도 DART 구독 목록과 인증 조건을 정리했습니다.
+
+| ID | 지역 | 분류 | 공식 피드 |
+|---|---|---|---|
+| `finra-notices` | US | `securities` | [미국 금융산업규제기구 공지](https://www.finra.org/rules-guidance/notices/rss) |
+| `finra-news` | US | `securities` | [미국 금융산업규제기구 보도자료](https://www.finra.org/media-center/newsreleases/rss) |
+| `ici-news` | US | `asset` | [미국 투자회사협회](https://www.ici.org/rss.xml) |
+| `cffim-news` | CA | `securities` | [캐나다 금융시장 포럼](https://www.iiac.ca/feed/) |
+| `cgap-news` | international | `inclusion` | [금융포용 연구](https://www.cgap.org/rss.xml) |
+| `cuscal-news` | AU | `payments` | [호주 결제 인프라](https://www.cuscal.com/feed/) |
+| `jse-news` | ZA | `exchange` | [요하네스버그 증권거래소](https://www.jse.co.za/rss.xml) |
+| `ngx-news` | NG | `exchange` | [나이지리아 거래소 그룹](https://ngxgroup.com/feed/) |
+| `sasra-news` | KE | `mutual` | [케냐 저축신용협동조합 감독청](https://www.sasra.go.ke/feed/) |
+| `sec-gh` | GH | `securities` | [가나 증권위원회](https://sec.gov.gh/feed/) |
+| `dfsa-news` | AE | `regulatory` | [두바이 금융감독청](https://www.dfsa.ae/rss) |
+| `hkex-news` | HK | `exchange` | [홍콩거래소 보도자료](https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en) |
+| `apra-news` | AU | `insurance` | [호주 건전성감독청 은행·보험·연금](https://www.apra.gov.au/rss.xml) |
+| `bcb-news` | BR | `policy` | [브라질 중앙은행 보도자료](https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/notasImprensa) |
+| `banrep-news` | CO | `policy` | [콜롬비아 중앙은행](https://www.banrep.gov.co/es/rss.xml) |
+| `boc-press` | CA | `policy` | [캐나다 중앙은행 보도자료](https://www.bankofcanada.ca/content_type/press-releases/feed/) |
+| `cdic-news` | CA | `insurance` | [캐나다 예금보험공사](https://www.cdic.ca/feed/) |
+| `finma-news` | CH | `regulatory` | [스위스 금융시장감독청](https://www.finma.ch/en/rss/news/) |
+| `eba-news` | EU | `regulatory` | [유럽은행감독청](https://www.eba.europa.eu/rss.xml) |
+| `coba-news` | AU | `mutual` | [호주 고객소유은행협회](https://www.customerownedbanking.asn.au/feed/) |
+| `aflac-ir` | US | `insurance` | [애플랙 투자자 공지](https://investors.aflac.com/rss/pressrelease.aspx) |
+| `chubb-ir` | CH | `insurance` | [처브 투자자 공지](https://investors.chubb.com/rss/pressrelease.aspx) |
+| `progressive-ir` | US | `insurance` | [프로그레시브 투자자 공지](https://investors.progressive.com/rss/pressrelease.aspx) |
+| `equitable-ir` | US | `insurance` | [에퀴터블 투자자 공지](https://ir.equitableholdings.com/rss/pressrelease.aspx) |
+| `moodys-ir` | US | `ratings` | [무디스 투자자 공지](https://ir.moodys.com/rss/pressrelease.aspx) |
+| `blackrock-ir` | US | `asset` | [블랙록 투자자 공지](https://ir.blackrock.com/rss/pressrelease.aspx) |
+| `ice-ir` | US | `exchange` | [인터컨티넨털 익스체인지 투자자 공지](https://ir.theice.com/rss/pressrelease.aspx) |
+| `cboe-ir` | US | `exchange` | [시카고옵션거래소 그룹 투자자 공지](https://ir.cboe.com/rss/pressrelease.aspx) |
+| `mastercard-ir` | US | `payments` | [마스터카드 투자자 공지](https://investor.mastercard.com/rss/pressrelease.aspx) |
+| `visa-ir` | US | `payments` | [비자 투자자 공지](https://investor.visa.com/rss/pressrelease.aspx) |
+| `amex-ir` | US | `credit` | [아메리칸 익스프레스 투자자 공지](https://ir.americanexpress.com/rss/pressrelease.aspx) |
+| `sofi-ir` | US | `banking` | [소파이 투자자 공지](https://investors.sofi.com/rss/pressrelease.aspx) |
+| `block-ir` | US | `payments` | [블록 투자자 공지](https://investors.block.xyz/rss/pressrelease.aspx) |
+| `statestreet-ir` | US | `asset` | [스테이트 스트리트 투자자 공지](https://investors.statestreet.com/rss/pressrelease.aspx) |

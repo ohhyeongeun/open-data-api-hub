@@ -1175,12 +1175,12 @@
       "id": "sec-edgar-api",
       "area": "US",
       "category": "filings",
-      "mode": "reference",
-      "access": "no-key-api",
-      "auth": null,
+      "mode": "client",
+      "access": "see-provider",
+      "auth": "SEC_USER_AGENT",
       "origin": "fsc.go.kr/pa070201",
       "docs": "https://www.sec.gov/about/developer-resources",
-      "note": "SEC EDGAR submissions and XBRL JSON API (data.sec.gov, User-Agent required, <=10 req/s)."
+      "note": "Recent SEC submissions by CIK. Set organization and contact email. Respect SEC fair access limits."
     },
     {
       "id": "fdic-bankfind",
@@ -1764,6 +1764,160 @@
       "origin": "fsc.go.kr/pa070103",
       "docs": "https://developer.barclays.com/open-banking",
       "note": "Barclays Open Banking / Open Data API."
+    },
+    {
+      "id": "institutions",
+      "area": "international",
+      "category": "directory",
+      "mode": "client",
+      "access": "local",
+      "auth": null,
+      "origin": null,
+      "docs": "INSTITUTIONS.md",
+      "note": "금융기관·브랜드 식별자 검색. 등록부 기준일이며 인허가 자료가 아닙니다."
+    },
+    {
+      "id": "kr-disclosures",
+      "area": "KR",
+      "category": "filings",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://dart.fss.or.kr/",
+      "note": "DART 회사별 공시. 최근 공시가 없으면 빈 목록입니다."
+    },
+    {
+      "id": "au-products",
+      "area": "AU",
+      "category": "products",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.cdr.gov.au/for-providers/how-find-data-holders-product-data-request-service",
+      "note": "호주 금융사 공개 상품. 공개 상품의 변경일 기준이며 계좌 정보를 요청하지 않습니다."
+    },
+    {
+      "id": "co-fogacoop",
+      "area": "CO",
+      "category": "mutual",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.datos.gov.co/Econom-a-y-Finanzas/Cooperativas-Inscritas-a-FOGACOOP/atd2-5jyz",
+      "note": "콜롬비아 협동조합 등록 정보. 등록일 기준이며 원본 등록 상태를 확인하세요."
+    },
+    {
+      "id": "tw-financials",
+      "area": "TW",
+      "category": "earnings",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://openapi.twse.com.tw/",
+      "note": "대만증권거래소 증권·보험·은행 기본 주당순이익. 발표된 보고기간 기준이며 단독 분기 수치로 환산하지 않습니다."
+    },
+    {
+      "id": "gleif-search",
+      "area": "international",
+      "category": "identity",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.gleif.org/en/lei-data/gleif-api/",
+      "note": "국제 법인식별기호 검색. 데이터 공표일 기준이며 면허 유효성은 별도로 확인하세요."
+    },
+    {
+      "id": "kr-fsc-sector",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "client",
+      "access": "key-api",
+      "auth": "DATA_GO_KR_KEY",
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15061320/openapi.do",
+      "note": "금융위 16개 업권 일반현황. See fsc_sectors.json for each approval page."
+    },
+    {
+      "id": "kr-insured-firms",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15059606/openapi.do",
+      "note": "금융위원회_금융회사부보정보"
+    },
+    {
+      "id": "kr-protected-products",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/3037352/openapi.do",
+      "note": "예금보험공사 예금자보호 금융상품"
+    },
+    {
+      "id": "kr-fund-info",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15094792/openapi.do",
+      "note": "금융위원회_펀드상품기본정보"
+    },
+    {
+      "id": "kr-investment-disclosures",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15094795/openapi.do",
+      "note": "금융위원회_금융투자회사공시정보"
+    },
+    {
+      "id": "kr-kofia-stats",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15094809/openapi.do",
+      "note": "금융위원회_금융투자협회종합통계정보"
+    },
+    {
+      "id": "kr-medical-insurance",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15094797/openapi.do",
+      "note": "금융위원회_실손보험정보"
+    },
+    {
+      "id": "kr-dart-codes",
+      "area": "KR",
+      "category": "institutions",
+      "mode": "reference",
+      "access": "see-provider",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.data.go.kr/data/15060603/openapi.do",
+      "note": "금융감독원_공시정보_고유번호"
     }
   ],
   "financial_feed_catalog": "financial_feeds.json"

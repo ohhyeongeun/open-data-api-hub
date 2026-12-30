@@ -6,7 +6,7 @@
 
 ## 반영 요약
 
-- **공식 API 출처 (`sources.json` / `sources.csv`)**: 기존 121개에 **+54개** 신규 등록 (총 **175개**)
+- **공식 API 출처 (`sources.json` / `sources.csv`)**: 기존 121개에 **+54개** 신규 등록 (당시 총 **175개**, [현재 확장 내역](INSTITUTIONS.md))
 - **실시간 검증 완료 활성 RSS/Atom 피드 (`financial_feeds.json` / `financial_feeds.opml`)**: 기존 21개에 **+11개** 추가 (당시 총 **32개**, [현재 전체 목록](RSS-FEEDS.md), `datahub.py finance-rss` 실파싱 통과)
 - **참고용 RSS 피드 (`financial_feeds.json`, OPML 제외)**: 기존 1개(`nyfed-pomo`)에 **+6개** 추가 (HTTP 503 또는 CLI 표준 날짜 메타데이터 미포함 피드 구분 기록)
 

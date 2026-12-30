@@ -1,0 +1,2418 @@
+{
+  "as_of": "2026-12-30",
+  "companies": [
+    {
+      "id": "dart-00104856",
+      "code": "00104856",
+      "name": "삼성증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00104856",
+      "discovery_items": 22
+    },
+    {
+      "id": "dart-00311030",
+      "code": "00311030",
+      "name": "미래에셋증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00311030",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00296290",
+      "code": "00296290",
+      "name": "키움증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00296290",
+      "discovery_items": 37
+    },
+    {
+      "id": "dart-00120182",
+      "code": "00120182",
+      "name": "NH투자증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00120182",
+      "discovery_items": 34
+    },
+    {
+      "id": "dart-00160144",
+      "code": "00160144",
+      "name": "한국투자증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00160144",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00138321",
+      "code": "00138321",
+      "name": "신한투자증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00138321",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00113465",
+      "code": "00113465",
+      "name": "하나증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113465",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00262196",
+      "code": "00262196",
+      "name": "한화투자증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00262196",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00110893",
+      "code": "00110893",
+      "name": "대신증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00110893",
+      "discovery_items": 63
+    },
+    {
+      "id": "dart-00117601",
+      "code": "00117601",
+      "name": "유안타증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00117601",
+      "discovery_items": 22
+    },
+    {
+      "id": "dart-00113359",
+      "code": "00113359",
+      "name": "교보증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113359",
+      "discovery_items": 35
+    },
+    {
+      "id": "dart-00136721",
+      "code": "00136721",
+      "name": "신영증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00136721",
+      "discovery_items": 16
+    },
+    {
+      "id": "dart-00115694",
+      "code": "00115694",
+      "name": "DB증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00115694",
+      "discovery_items": 48
+    },
+    {
+      "id": "dart-00330424",
+      "code": "00330424",
+      "name": "LS증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00330424",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00131850",
+      "code": "00131850",
+      "name": "SK증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00131850",
+      "discovery_items": 17
+    },
+    {
+      "id": "dart-00163682",
+      "code": "00163682",
+      "name": "메리츠증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00163682",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00137997",
+      "code": "00137997",
+      "name": "현대차증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00137997",
+      "discovery_items": 19
+    },
+    {
+      "id": "dart-01527984",
+      "code": "01527984",
+      "name": "토스증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=01527984",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00762146",
+      "code": "00762146",
+      "name": "카카오페이증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00762146",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00123772",
+      "code": "00123772",
+      "name": "부국증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00123772",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00156859",
+      "code": "00156859",
+      "name": "다올투자증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00156859",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00251400",
+      "code": "00251400",
+      "name": "BNK투자증권",
+      "market": "KR",
+      "sector": "securities",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00251400",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00126256",
+      "code": "00126256",
+      "name": "삼성생명",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126256",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00113058",
+      "code": "00113058",
+      "name": "한화생명",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113058",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00112332",
+      "code": "00112332",
+      "name": "미래에셋생명",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00112332",
+      "discovery_items": 1
+    },
+    {
+      "id": "dart-00164973",
+      "code": "00164973",
+      "name": "현대해상",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00164973",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00159102",
+      "code": "00159102",
+      "name": "DB손해보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00159102",
+      "discovery_items": 7
+    },
+    {
+      "id": "dart-00135917",
+      "code": "00135917",
+      "name": "한화손해보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00135917",
+      "discovery_items": 4
+    },
+    {
+      "id": "dart-00113562",
+      "code": "00113562",
+      "name": "롯데손해보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113562",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00103176",
+      "code": "00103176",
+      "name": "흥국화재",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00103176",
+      "discovery_items": 2
+    },
+    {
+      "id": "dart-00113191",
+      "code": "00113191",
+      "name": "코리안리",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113191",
+      "discovery_items": 1
+    },
+    {
+      "id": "dart-00112998",
+      "code": "00112998",
+      "name": "서울보증보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00112998",
+      "discovery_items": 1
+    },
+    {
+      "id": "dart-00112882",
+      "code": "00112882",
+      "name": "교보생명보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00112882",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00137517",
+      "code": "00137517",
+      "name": "신한라이프생명보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00137517",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00120216",
+      "code": "00120216",
+      "name": "KB손해보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00120216",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00117744",
+      "code": "00117744",
+      "name": "메리츠화재해상보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00117744",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00909349",
+      "code": "00909349",
+      "name": "농협생명보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00909349",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-01603877",
+      "code": "01603877",
+      "name": "카카오페이손해보험",
+      "market": "KR",
+      "sector": "insurance",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=01603877",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00298827",
+      "code": "00298827",
+      "name": "신용협동조합중앙회",
+      "market": "KR",
+      "sector": "mutual",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00298827",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00391090",
+      "code": "00391090",
+      "name": "새마을금고중앙회",
+      "market": "KR",
+      "sector": "mutual",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00391090",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00291675",
+      "code": "00291675",
+      "name": "농업협동조합중앙회",
+      "market": "KR",
+      "sector": "mutual",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00291675",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00992631",
+      "code": "00992631",
+      "name": "웰컴저축은행",
+      "market": "KR",
+      "sector": "savings",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00992631",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00102788",
+      "code": "00102788",
+      "name": "한국투자저축은행",
+      "market": "KR",
+      "sector": "savings",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00102788",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00124805",
+      "code": "00124805",
+      "name": "푸른저축은행",
+      "market": "KR",
+      "sector": "savings",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00124805",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00163585",
+      "code": "00163585",
+      "name": "상상인저축은행",
+      "market": "KR",
+      "sector": "savings",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00163585",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00126292",
+      "code": "00126292",
+      "name": "삼성카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126292",
+      "discovery_items": 4
+    },
+    {
+      "id": "dart-00222374",
+      "code": "00222374",
+      "name": "현대카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00222374",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00426998",
+      "code": "00426998",
+      "name": "신한카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00426998",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00219051",
+      "code": "00219051",
+      "name": "롯데카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00219051",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-01042623",
+      "code": "01042623",
+      "name": "하나카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=01042623",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00958822",
+      "code": "00958822",
+      "name": "우리카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00958822",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00124656",
+      "code": "00124656",
+      "name": "비씨카드",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00124656",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00208514",
+      "code": "00208514",
+      "name": "현대캐피탈",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00208514",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00222295",
+      "code": "00222295",
+      "name": "롯데캐피탈",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00222295",
+      "discovery_items": 0
+    },
+    {
+      "id": "dart-00149594",
+      "code": "00149594",
+      "name": "한국캐피탈",
+      "market": "KR",
+      "sector": "credit",
+      "command": "kr-disclosures",
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00149594",
+      "discovery_items": 0
+    },
+    {
+      "id": "amp-bank-go",
+      "code": "cb31cdc7-ec9c-ef11-95f6-000d3a79c46e",
+      "name": "AMP Bank GO",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://pub.cdr-sme.amp.com.au/api/cds-au/v1/banking/products"
+    },
+    {
+      "id": "paypal-australia",
+      "code": "ebcbaeb6-539f-ec11-a82c-000d3a8830d6",
+      "name": "PayPal Australia",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.paypal.com/v1/identity/cds-au/v1/banking/products"
+    },
+    {
+      "id": "hsbc-bank-australia-limited-wholesale-banking",
+      "code": "94847394-0cfd-ec11-a830-000d3a8830d6",
+      "name": "HSBC Bank Australia Limited – Wholesale Banking",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.ob.business.hsbc.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "revolut",
+      "code": "a890809f-ee12-ed11-a831-000d3a8830d6",
+      "name": "Revolut",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://au-cdr-public.revolut.com/public/cds-au/v1/banking/products"
+    },
+    {
+      "id": "northern-inland-credit-union-limited",
+      "code": "d1aafe41-365b-ed11-a834-000d3a8830d6",
+      "name": "Northern Inland Credit Union Limited",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://secure.nicu.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "me-bank-me-go",
+      "code": "78883a14-67ae-ed11-a838-000d3a8830d6",
+      "name": "ME Bank - ME Go",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.cds.mebank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "great-southern-bank-business",
+      "code": "7539fe61-f2e3-ed11-a83a-000d3a8830d6",
+      "name": "Great Southern Bank Business+",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products"
+    },
+    {
+      "id": "national-australia-bank",
+      "code": "25797662-e294-ea11-a831-000d3a8842e1",
+      "name": "NATIONAL AUSTRALIA BANK",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "anz",
+      "code": "f4562bb8-e394-ea11-a831-000d3a8842e1",
+      "name": "ANZ",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.anz/cds-au/v1/banking/products"
+    },
+    {
+      "id": "commbank",
+      "code": "25233bad-e494-ea11-a831-000d3a8842e1",
+      "name": "CommBank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.commbank.com.au/public/cds-au/v1/banking/products"
+    },
+    {
+      "id": "commfcu",
+      "code": "971e8453-8933-eb11-a835-000d3a8842e1",
+      "name": "CommFCU",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "rabobank",
+      "code": "3312bd10-ba3d-eb11-a835-000d3a8842e1",
+      "name": "Rabobank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bankwest",
+      "code": "ae94b39d-6f30-eb11-a81d-000d3a884a20",
+      "name": "Bankwest",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://open-api.bankwest.com.au/bwpublic/cds-au/v1/banking/products"
+    },
+    {
+      "id": "first-option-bank",
+      "code": "19568386-2b43-eb11-a81e-000d3a884a20",
+      "name": "First Option Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "beyond-bank-australia",
+      "code": "5aee067e-1664-eb11-a81f-000d3a884a20",
+      "name": "Beyond Bank Australia",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "teachers-mutual-bank",
+      "code": "480a35cd-4c7d-eb11-a820-000d3a884a20",
+      "name": "Teachers Mutual Bank",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://ob.tmbl.com.au/tmbank/cds-au/v1/banking/products"
+    },
+    {
+      "id": "geelong-bank",
+      "code": "7bae67c0-a280-eb11-a820-000d3a884a20",
+      "name": "Geelong Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "imb-bank",
+      "code": "8d07eed3-588c-eb11-a821-000d3a884a20",
+      "name": "IMB Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "suncorp-bank",
+      "code": "1e13f188-0591-eb11-a821-000d3a884a20",
+      "name": "Suncorp Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "southern-cross-credit-union",
+      "code": "bdb3f8fa-d791-eb11-a821-000d3a884a20",
+      "name": "Southern Cross Credit Union",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://cdr.sccu.com.au/openbanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bank-of-sydney",
+      "code": "9bd98cf1-5c97-eb11-a821-000d3a884a20",
+      "name": "Bank of Sydney",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://openbank.api.banksyd.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "up",
+      "code": "bf1c01af-789d-eb11-a821-000d3a884a20",
+      "name": "Up",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.up.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "broken-hill-bank",
+      "code": "5ae6bbec-939d-eb11-a821-000d3a884a20",
+      "name": "Broken Hill Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.bhccu.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "defence-bank",
+      "code": "1a74d48b-7e9e-eb11-a821-000d3a884a20",
+      "name": "Defence Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://product.defencebank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "summerland-bank",
+      "code": "fa919a73-7ba1-eb11-a821-000d3a884a20",
+      "name": "Summerland Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.summerland.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "dnister",
+      "code": "3eca8ca0-3da2-eb11-a821-000d3a884a20",
+      "name": "Dnister",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.dnister.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "queensland-country-bank",
+      "code": "7179a2ee-f6a2-eb11-a822-000d3a884a20",
+      "name": "Queensland Country Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products"
+    },
+    {
+      "id": "p-n-bank",
+      "code": "14037661-e1ab-eb11-a822-000d3a884a20",
+      "name": "P&N Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.pnbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bcu-bank",
+      "code": "902e9d5b-e4ab-eb11-a822-000d3a884a20",
+      "name": "BCU Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "credit-union-sa",
+      "code": "9bf24742-68ac-eb11-a822-000d3a884a20",
+      "name": "Credit Union SA",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "gateway-bank",
+      "code": "298987af-3ead-eb11-a822-000d3a884a20",
+      "name": "Gateway Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "qudos-bank",
+      "code": "ac4892a0-44ad-eb11-a822-000d3a884a20",
+      "name": "Qudos Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "fire-service-credit-union",
+      "code": "c3ab13c0-5dad-eb11-a822-000d3a884a20",
+      "name": "Fire Service Credit Union",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "movebank",
+      "code": "89d458be-14ae-eb11-a822-000d3a884a20",
+      "name": "MoveBank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://od1.cdr.digital.move.bank/api/cds-au/v1/banking/products"
+    },
+    {
+      "id": "st-george-bank",
+      "code": "31cc0d98-e3ae-eb11-a822-000d3a884a20",
+      "name": "St.George Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "banksa",
+      "code": "01608f70-e4ae-eb11-a822-000d3a884a20",
+      "name": "BankSA",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://digital-api.banksa.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bank-of-melbourne",
+      "code": "5570db5a-e5ae-eb11-a822-000d3a884a20",
+      "name": "Bank of Melbourne",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://digital-api.bankofmelbourne.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "auswide-bank-ltd",
+      "code": "036fc691-efae-eb11-a822-000d3a884a20",
+      "name": "Auswide Bank Ltd",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "unibank",
+      "code": "8ac1db25-30b1-eb11-a822-000d3a884a20",
+      "name": "UniBank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ob.tmbl.com.au/unibank/cds-au/v1/banking/products"
+    },
+    {
+      "id": "firefighters-mutual-bank",
+      "code": "494c5cad-30b1-eb11-a822-000d3a884a20",
+      "name": "Firefighters Mutual Bank",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://ob.tmbl.com.au/fmbank/cds-au/v1/banking/products"
+    },
+    {
+      "id": "health-professionals-bank",
+      "code": "3445ce0d-31b1-eb11-a822-000d3a884a20",
+      "name": "Health Professionals Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ob.tmbl.com.au/hpbank/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bank-australia",
+      "code": "578efc60-4eb1-eb11-a822-000d3a884a20",
+      "name": "Bank Australia",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "macquarie-bank-limited",
+      "code": "d64b7811-21bc-eb11-a823-000d3a884a20",
+      "name": "Macquarie Bank Limited",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.macquariebank.io/cds-au/v1/banking/products"
+    },
+    {
+      "id": "coles-credit-cards",
+      "code": "5c95f4fd-37bc-eb11-a823-000d3a884a20",
+      "name": "Coles Credit Cards",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api.openbanking.secure.coles.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "kogan-money-credit-cards",
+      "code": "66bb688e-38bc-eb11-a823-000d3a884a20",
+      "name": "Kogan Money Credit Cards",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api.openbanking.cards.koganmoney.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "qantas-money-credit-cards",
+      "code": "640ec6df-38bc-eb11-a823-000d3a884a20",
+      "name": "Qantas Money Credit Cards",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api.openbanking.qantasmoney.com/cds-au/v1/banking/products"
+    },
+    {
+      "id": "ubank",
+      "code": "307dbf74-8bbe-eb11-a823-000d3a884a20",
+      "name": "Ubank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.86400.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "gmcu",
+      "code": "4cde889c-9bbe-eb11-a823-000d3a884a20",
+      "name": "gmcu",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "coastline-bank",
+      "code": "439e1c2a-b0be-eb11-a823-000d3a884a20",
+      "name": "Coastline Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "unity-bank",
+      "code": "bf7df75a-52bf-eb11-a823-000d3a884a20",
+      "name": "Unity Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ibank.unity.bank/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bankvic",
+      "code": "09f9da8a-78bf-eb11-a823-000d3a884a20",
+      "name": "BankVic",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "mycard",
+      "code": "cae03d79-bdc1-eb11-a823-000d3a884a20",
+      "name": "MyCard",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api-openbanking.secure.mycard.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "police-credit-union-ltd",
+      "code": "e9a1ff83-96c2-eb11-a823-000d3a884a20",
+      "name": "Police Credit Union Ltd",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "people-first-and-heritage-bank",
+      "code": "b111c64b-b6c9-eb11-a823-000d3a884a20",
+      "name": "People First and Heritage Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "easy-street",
+      "code": "84d1b971-37cf-eb11-a824-000d3a884a20",
+      "name": "Easy Street",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ebranch.easystreet.com.au/es-OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "maitland-mutual-limited",
+      "code": "49c500b3-dacf-eb11-a824-000d3a884a20",
+      "name": "Maitland Mutual Limited",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "great-southern-bank",
+      "code": "aff66646-9ad8-eb11-a824-000d3a884a20",
+      "name": "Great Southern Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bankwaw",
+      "code": "d4ba9bdd-eede-eb11-a824-000d3a884a20",
+      "name": "bankWAW",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "hume-bank",
+      "code": "5de290be-a7e2-eb11-a824-000d3a884a20",
+      "name": "Hume Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "darling-downs-bank",
+      "code": "e22c0f07-21fb-eb11-a825-000d3a884a20",
+      "name": "Darling Downs Bank",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products"
+    },
+    {
+      "id": "australian-mutual-bank-ltd",
+      "code": "c289cfa3-b00b-ec11-a826-000d3a884a20",
+      "name": "Australian Mutual Bank LTD",
+      "market": "AU",
+      "sector": "mutual",
+      "command": "au-products",
+      "url": "https://ob.tmbl.com.au/ambank/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bank-of-queensland-limited",
+      "code": "227cc6c0-350d-ec11-a826-000d3a884a20",
+      "name": "Bank of Queensland Limited",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.cds.boq.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "boq-specialist",
+      "code": "e7682728-370d-ec11-a826-000d3a884a20",
+      "name": "BOQ Specialist",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.cds.boqspecialist.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "virgin-money",
+      "code": "5f4a4ddc-670f-ec11-a826-000d3a884a20",
+      "name": "Virgin Money",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.cds.virginmoney.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "bank-of-china",
+      "code": "457ab798-5811-ec11-a826-000d3a884a20",
+      "name": "Bank of China",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "anz-plus",
+      "code": "e89bd6dc-0515-ec11-a826-000d3a884a20",
+      "name": "ANZ Plus",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://cdr.apix.anz/cds-au/v1/banking/products"
+    },
+    {
+      "id": "heartland",
+      "code": "567d75c9-3c35-ec11-a828-000d3a884a20",
+      "name": "Heartland",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.cdr.heartlandbank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "aussie-elevate",
+      "code": "fb81a857-36c0-f011-aa43-00224814aa8a",
+      "name": "Aussie Elevate",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.aussie.app.bendigobank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "afg-home-loans-alpha",
+      "code": "31433b9c-5ec0-f011-aa43-00224814aa8a",
+      "name": "AFG Home Loans Alpha",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api.afg.app.bendigobank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "connective-select",
+      "code": "e86c1d80-60c0-f011-aa43-00224814aa8a",
+      "name": "Connective Select",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.connective.app.bendigobank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "nrma-home-loans",
+      "code": "80c15b20-61c0-f011-aa43-00224814aa8a",
+      "name": "NRMA Home Loans",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api.nrma.app.bendigobank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "qantas-money-basic-offset-home-loans",
+      "code": "c1d2e9be-61c0-f011-aa43-00224814aa8a",
+      "name": "Qantas Money Basic/Offset Home Loans",
+      "market": "AU",
+      "sector": "credit",
+      "command": "au-products",
+      "url": "https://api.qantas.app.bendigobank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "tiimely-home",
+      "code": "e9d78634-25aa-f011-9437-002248187b9e",
+      "name": "Tiimely Home",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://api.tiimely.app.bendigobank.com.au/cds-au/v1/banking/products"
+    },
+    {
+      "id": "tyro-banking",
+      "code": "3195340a-fe50-f011-95f3-00224818bd24",
+      "name": "Tyro Banking",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://od1.cdr.banking.tyro.com/api/cds-au/v1/banking/products"
+    },
+    {
+      "id": "solo-by-myob",
+      "code": "bfd87b4e-cdf8-ef11-a4de-6045bd3f1cfc",
+      "name": "Solo by MYOB",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://od1.open-banking.myob.greatsouthernbank.com.au/api/cds-au/v1/banking/products"
+    },
+    {
+      "id": "liberty-financial",
+      "code": "556fe6e2-d208-ef11-989a-6045bd4001ae",
+      "name": "Liberty Financial",
+      "market": "AU",
+      "sector": "banking",
+      "command": "au-products",
+      "url": "https://services.liberty.com.au/api/data-holder-public/cds-au/v1/banking/products"
+    },
+    {
+      "id": "SCHW",
+      "code": "0000316709",
+      "name": "SCHWAB CHARLES CORP",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000316709.json"
+    },
+    {
+      "id": "IBKR",
+      "code": "0001381197",
+      "name": "Interactive Brokers Group, Inc.",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json"
+    },
+    {
+      "id": "HOOD",
+      "code": "0001783879",
+      "name": "Robinhood Markets, Inc.",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001783879.json"
+    },
+    {
+      "id": "RJF",
+      "code": "0000720005",
+      "name": "RAYMOND JAMES FINANCIAL INC",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000720005.json"
+    },
+    {
+      "id": "LPLA",
+      "code": "0001397911",
+      "name": "LPL Financial Holdings Inc.",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001397911.json"
+    },
+    {
+      "id": "SF",
+      "code": "0000720672",
+      "name": "STIFEL FINANCIAL CORP",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000720672.json"
+    },
+    {
+      "id": "JEF",
+      "code": "0000096223",
+      "name": "Jefferies Financial Group Inc.",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000096223.json"
+    },
+    {
+      "id": "MS",
+      "code": "0000895421",
+      "name": "MORGAN STANLEY",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    {
+      "id": "GS",
+      "code": "0000886982",
+      "name": "GOLDMAN SACHS GROUP INC",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000886982.json"
+    },
+    {
+      "id": "NMR",
+      "code": "0001163653",
+      "name": "NOMURA HOLDINGS INC",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001163653.json"
+    },
+    {
+      "id": "UBS",
+      "code": "0001610520",
+      "name": "UBS Group AG",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001610520.json"
+    },
+    {
+      "id": "TIGR",
+      "code": "0001756699",
+      "name": "UP Fintech Holding Ltd",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001756699.json"
+    },
+    {
+      "id": "FUTU",
+      "code": "0001754581",
+      "name": "Futu Holdings Ltd",
+      "market": "SEC",
+      "sector": "securities",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001754581.json"
+    },
+    {
+      "id": "MFC",
+      "code": "0001086888",
+      "name": "MANULIFE FINANCIAL CORP",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001086888.json"
+    },
+    {
+      "id": "SLF",
+      "code": "0001097362",
+      "name": "SUN LIFE FINANCIAL INC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001097362.json"
+    },
+    {
+      "id": "AIG",
+      "code": "0000005272",
+      "name": "AMERICAN INTERNATIONAL GROUP, INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000005272.json"
+    },
+    {
+      "id": "MET",
+      "code": "0001099219",
+      "name": "METLIFE INC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001099219.json"
+    },
+    {
+      "id": "PRU",
+      "code": "0001137774",
+      "name": "PRUDENTIAL FINANCIAL INC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001137774.json"
+    },
+    {
+      "id": "AFL",
+      "code": "0000004977",
+      "name": "AFLAC INC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000004977.json"
+    },
+    {
+      "id": "ALL",
+      "code": "0000899051",
+      "name": "ALLSTATE CORP",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000899051.json"
+    },
+    {
+      "id": "TRV",
+      "code": "0000086312",
+      "name": "TRAVELERS COMPANIES, INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000086312.json"
+    },
+    {
+      "id": "PGR",
+      "code": "0000080661",
+      "name": "PROGRESSIVE CORP/OH/",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000080661.json"
+    },
+    {
+      "id": "CB",
+      "code": "0000896159",
+      "name": "Chubb Ltd",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000896159.json"
+    },
+    {
+      "id": "HIG",
+      "code": "0000874766",
+      "name": "HARTFORD INSURANCE GROUP, INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000874766.json"
+    },
+    {
+      "id": "ACGL",
+      "code": "0000947484",
+      "name": "ARCH CAPITAL GROUP LTD.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000947484.json"
+    },
+    {
+      "id": "RNR",
+      "code": "0000913144",
+      "name": "RENAISSANCERE HOLDINGS LTD",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000913144.json"
+    },
+    {
+      "id": "EG",
+      "code": "0001095073",
+      "name": "EVEREST GROUP, LTD.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001095073.json"
+    },
+    {
+      "id": "BRK-B",
+      "code": "0001067983",
+      "name": "BERKSHIRE HATHAWAY INC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    {
+      "id": "AON",
+      "code": "0000315293",
+      "name": "Aon plc",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000315293.json"
+    },
+    {
+      "id": "AJG",
+      "code": "0000354190",
+      "name": "Arthur J. Gallagher & Co.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000354190.json"
+    },
+    {
+      "id": "WTW",
+      "code": "0001140536",
+      "name": "WILLIS TOWERS WATSON PLC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001140536.json"
+    },
+    {
+      "id": "BRO",
+      "code": "0000079282",
+      "name": "BROWN & BROWN, INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000079282.json"
+    },
+    {
+      "id": "PUK",
+      "code": "0001116578",
+      "name": "PRUDENTIAL PLC",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001116578.json"
+    },
+    {
+      "id": "CRBG",
+      "code": "0001889539",
+      "name": "Corebridge Financial, Inc.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001889539.json"
+    },
+    {
+      "id": "GL",
+      "code": "0000320335",
+      "name": "GLOBE LIFE INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000320335.json"
+    },
+    {
+      "id": "LNC",
+      "code": "0000059558",
+      "name": "LINCOLN NATIONAL CORP",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000059558.json"
+    },
+    {
+      "id": "UNM",
+      "code": "0000005513",
+      "name": "Unum Group",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000005513.json"
+    },
+    {
+      "id": "CNA",
+      "code": "0000021175",
+      "name": "CNA FINANCIAL CORP",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000021175.json"
+    },
+    {
+      "id": "AIZ",
+      "code": "0001267238",
+      "name": "ASSURANT, INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001267238.json"
+    },
+    {
+      "id": "CINF",
+      "code": "0000020286",
+      "name": "CINCINNATI FINANCIAL CORP",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000020286.json"
+    },
+    {
+      "id": "MKL",
+      "code": "0001096343",
+      "name": "MARKEL GROUP INC.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001096343.json"
+    },
+    {
+      "id": "AEG",
+      "code": "0000769218",
+      "name": "AEGON LTD.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000769218.json"
+    },
+    {
+      "id": "EQH",
+      "code": "0001333986",
+      "name": "Equitable Holdings, Inc.",
+      "market": "SEC",
+      "sector": "insurance",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001333986.json"
+    },
+    {
+      "id": "BLK",
+      "code": "0002012383",
+      "name": "BlackRock, Inc.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    {
+      "id": "BX",
+      "code": "0001393818",
+      "name": "Blackstone Inc.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001393818.json"
+    },
+    {
+      "id": "KKR",
+      "code": "0001404912",
+      "name": "KKR & Co. Inc.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001404912.json"
+    },
+    {
+      "id": "APO",
+      "code": "0001858681",
+      "name": "Apollo Global Management, Inc.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001858681.json"
+    },
+    {
+      "id": "CG",
+      "code": "0001527166",
+      "name": "Carlyle Group Inc.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001527166.json"
+    },
+    {
+      "id": "BEN",
+      "code": "0000038777",
+      "name": "FRANKLIN TEMPLETON INC",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000038777.json"
+    },
+    {
+      "id": "TROW",
+      "code": "0001113169",
+      "name": "PRICE T ROWE GROUP INC",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001113169.json"
+    },
+    {
+      "id": "IVZ",
+      "code": "0000914208",
+      "name": "Invesco Ltd.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000914208.json"
+    },
+    {
+      "id": "STT",
+      "code": "0000093751",
+      "name": "STATE STREET CORP",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000093751.json"
+    },
+    {
+      "id": "NTRS",
+      "code": "0000073124",
+      "name": "NORTHERN TRUST CORP",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000073124.json"
+    },
+    {
+      "id": "BAM",
+      "code": "0001937926",
+      "name": "Brookfield Asset Management Ltd.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001937926.json"
+    },
+    {
+      "id": "BN",
+      "code": "0002161815",
+      "name": "Brookfield Corp Ltd.",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0002161815.json"
+    },
+    {
+      "id": "ARCC",
+      "code": "0001287750",
+      "name": "ARES CAPITAL CORP",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001287750.json"
+    },
+    {
+      "id": "MAIN",
+      "code": "0001396440",
+      "name": "Main Street Capital CORP",
+      "market": "SEC",
+      "sector": "asset",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001396440.json"
+    },
+    {
+      "id": "O",
+      "code": "0000726728",
+      "name": "REALTY INCOME CORP",
+      "market": "SEC",
+      "sector": "reit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000726728.json"
+    },
+    {
+      "id": "PLD",
+      "code": "0001045609",
+      "name": "Prologis, Inc.",
+      "market": "SEC",
+      "sector": "reit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001045609.json"
+    },
+    {
+      "id": "AMT",
+      "code": "0001053507",
+      "name": "AMERICAN TOWER CORP /MA/",
+      "market": "SEC",
+      "sector": "reit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001053507.json"
+    },
+    {
+      "id": "SPG",
+      "code": "0001063761",
+      "name": "SIMON PROPERTY GROUP INC.",
+      "market": "SEC",
+      "sector": "reit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001063761.json"
+    },
+    {
+      "id": "EQIX",
+      "code": "0001101239",
+      "name": "EQUINIX INC",
+      "market": "SEC",
+      "sector": "reit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001101239.json"
+    },
+    {
+      "id": "AXP",
+      "code": "0000004962",
+      "name": "AMERICAN EXPRESS CO",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000004962.json"
+    },
+    {
+      "id": "COF",
+      "code": "0000927628",
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000927628.json"
+    },
+    {
+      "id": "SYF",
+      "code": "0001601712",
+      "name": "Synchrony Financial",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001601712.json"
+    },
+    {
+      "id": "AFRM",
+      "code": "0001820953",
+      "name": "Affirm Holdings, Inc.",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001820953.json"
+    },
+    {
+      "id": "SEZL",
+      "code": "0001662991",
+      "name": "Sezzle Inc.",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001662991.json"
+    },
+    {
+      "id": "CACC",
+      "code": "0000885550",
+      "name": "CREDIT ACCEPTANCE CORP",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000885550.json"
+    },
+    {
+      "id": "UPST",
+      "code": "0001647639",
+      "name": "Upstart Holdings, Inc.",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001647639.json"
+    },
+    {
+      "id": "QFIN",
+      "code": "0001741530",
+      "name": "Qfin Holdings, Inc.",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001741530.json"
+    },
+    {
+      "id": "FINV",
+      "code": "0001691445",
+      "name": "FinVolution Group",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001691445.json"
+    },
+    {
+      "id": "LU",
+      "code": "0001816007",
+      "name": "Lufax Holding Ltd",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001816007.json"
+    },
+    {
+      "id": "IX",
+      "code": "0001070304",
+      "name": "ORIX CORP",
+      "market": "SEC",
+      "sector": "credit",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001070304.json"
+    },
+    {
+      "id": "V",
+      "code": "0001403161",
+      "name": "VISA INC.",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001403161.json"
+    },
+    {
+      "id": "MA",
+      "code": "0001141391",
+      "name": "Mastercard Inc",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001141391.json"
+    },
+    {
+      "id": "PYPL",
+      "code": "0001633917",
+      "name": "PayPal Holdings, Inc.",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001633917.json"
+    },
+    {
+      "id": "XYZ",
+      "code": "0001512673",
+      "name": "Block, Inc.",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001512673.json"
+    },
+    {
+      "id": "FLYW",
+      "code": "0001580560",
+      "name": "Flywire Corp",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001580560.json"
+    },
+    {
+      "id": "PAGS",
+      "code": "0001712807",
+      "name": "PagSeguro Digital Ltd.",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001712807.json"
+    },
+    {
+      "id": "STNE",
+      "code": "0001745431",
+      "name": "StoneCo Ltd.",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001745431.json"
+    },
+    {
+      "id": "KSPI",
+      "code": "0001985487",
+      "name": "Joint Stock Co Kaspi.kz",
+      "market": "SEC",
+      "sector": "payments",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001985487.json"
+    },
+    {
+      "id": "CME",
+      "code": "0001156375",
+      "name": "CME GROUP INC.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001156375.json"
+    },
+    {
+      "id": "ICE",
+      "code": "0001571949",
+      "name": "Intercontinental Exchange, Inc.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001571949.json"
+    },
+    {
+      "id": "NDAQ",
+      "code": "0001120193",
+      "name": "NASDAQ, INC.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    {
+      "id": "CBOE",
+      "code": "0001374310",
+      "name": "Cboe Global Markets, Inc.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001374310.json"
+    },
+    {
+      "id": "MSCI",
+      "code": "0001408198",
+      "name": "MSCI Inc.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001408198.json"
+    },
+    {
+      "id": "SPGI",
+      "code": "0000064040",
+      "name": "S&P Global Inc.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000064040.json"
+    },
+    {
+      "id": "MCO",
+      "code": "0001059556",
+      "name": "MOODYS CORP /DE/",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001059556.json"
+    },
+    {
+      "id": "COIN",
+      "code": "0001679788",
+      "name": "Coinbase Global, Inc.",
+      "market": "SEC",
+      "sector": "infrastructure",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001679788.json"
+    },
+    {
+      "id": "MFG",
+      "code": "0001335730",
+      "name": "MIZUHO FINANCIAL GROUP INC",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001335730.json"
+    },
+    {
+      "id": "DB",
+      "code": "0001159508",
+      "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001159508.json"
+    },
+    {
+      "id": "BCS",
+      "code": "0000312069",
+      "name": "BARCLAYS PLC",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000312069.json"
+    },
+    {
+      "id": "HSBC",
+      "code": "0001089113",
+      "name": "HSBC HOLDINGS PLC",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001089113.json"
+    },
+    {
+      "id": "ING",
+      "code": "0001039765",
+      "name": "ING GROEP NV",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001039765.json"
+    },
+    {
+      "id": "SAN",
+      "code": "0000891478",
+      "name": "Banco Santander, S.A.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000891478.json"
+    },
+    {
+      "id": "BBVA",
+      "code": "0000842180",
+      "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000842180.json"
+    },
+    {
+      "id": "ITUB",
+      "code": "0001132597",
+      "name": "Itau Unibanco Holding S.A.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001132597.json"
+    },
+    {
+      "id": "BBD",
+      "code": "0001160330",
+      "name": "BANK BRADESCO",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001160330.json"
+    },
+    {
+      "id": "NU",
+      "code": "0001691493",
+      "name": "Nu Holdings Ltd.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001691493.json"
+    },
+    {
+      "id": "BAP",
+      "code": "0001001290",
+      "name": "CREDICORP LTD",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001001290.json"
+    },
+    {
+      "id": "CIB",
+      "code": "0002058897",
+      "name": "Grupo Cibest S.A.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0002058897.json"
+    },
+    {
+      "id": "BMA",
+      "code": "0001347426",
+      "name": "Macro Bank Inc.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001347426.json"
+    },
+    {
+      "id": "BSAC",
+      "code": "0001027552",
+      "name": "BANCO SANTANDER CHILE",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001027552.json"
+    },
+    {
+      "id": "BCH",
+      "code": "0001161125",
+      "name": "BANK OF CHILE",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001161125.json"
+    },
+    {
+      "id": "BNS",
+      "code": "0000009631",
+      "name": "BANK OF NOVA SCOTIA",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000009631.json"
+    },
+    {
+      "id": "BMO",
+      "code": "0000927971",
+      "name": "BANK OF MONTREAL /CAN/",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000927971.json"
+    },
+    {
+      "id": "RY",
+      "code": "0001000275",
+      "name": "ROYAL BANK OF CANADA",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001000275.json"
+    },
+    {
+      "id": "TD",
+      "code": "0000947263",
+      "name": "TORONTO DOMINION BANK",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000947263.json"
+    },
+    {
+      "id": "CM",
+      "code": "0001045520",
+      "name": "CANADIAN IMPERIAL BANK OF COMMERCE /CAN/",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001045520.json"
+    },
+    {
+      "id": "FHN",
+      "code": "0000036966",
+      "name": "FIRST HORIZON CORP",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000036966.json"
+    },
+    {
+      "id": "HDB",
+      "code": "0001144967",
+      "name": "HDFC BANK LTD",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001144967.json"
+    },
+    {
+      "id": "IBN",
+      "code": "0001103838",
+      "name": "ICICI BANK LTD",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001103838.json"
+    },
+    {
+      "id": "MUFG",
+      "code": "0000067088",
+      "name": "MITSUBISHI UFJ FINANCIAL GROUP INC",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000067088.json"
+    },
+    {
+      "id": "SMFG",
+      "code": "0001022837",
+      "name": "SUMITOMO MITSUI FINANCIAL GROUP, INC.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001022837.json"
+    },
+    {
+      "id": "NWG",
+      "code": "0000844150",
+      "name": "NatWest Group plc",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000844150.json"
+    },
+    {
+      "id": "LYG",
+      "code": "0001160106",
+      "name": "Lloyds Banking Group plc",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001160106.json"
+    },
+    {
+      "id": "BBAR",
+      "code": "0000913059",
+      "name": "Banco BBVA Argentina S.A.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000913059.json"
+    },
+    {
+      "id": "GGAL",
+      "code": "0001114700",
+      "name": "GRUPO FINANCIERO GALICIA SA",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001114700.json"
+    },
+    {
+      "id": "JPM",
+      "code": "0000019617",
+      "name": "JPMORGAN CHASE & CO",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    {
+      "id": "WFC",
+      "code": "0000072971",
+      "name": "WELLS FARGO & COMPANY/MN",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    {
+      "id": "BAC",
+      "code": "0000070858",
+      "name": "BANK OF AMERICA CORP /DE/",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000070858.json"
+    },
+    {
+      "id": "C",
+      "code": "0000831001",
+      "name": "CITIGROUP INC",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000831001.json"
+    },
+    {
+      "id": "USB",
+      "code": "0000036104",
+      "name": "US BANCORP \\DE\\",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000036104.json"
+    },
+    {
+      "id": "PNC",
+      "code": "0000713676",
+      "name": "PNC FINANCIAL SERVICES GROUP, INC.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000713676.json"
+    },
+    {
+      "id": "TFC",
+      "code": "0000092230",
+      "name": "TRUIST FINANCIAL CORP",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0000092230.json"
+    },
+    {
+      "id": "SOFI",
+      "code": "0001818874",
+      "name": "SoFi Technologies, Inc.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001818874.json"
+    },
+    {
+      "id": "KB",
+      "code": "0001445930",
+      "name": "KB Financial Group Inc.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001445930.json"
+    },
+    {
+      "id": "SHG",
+      "code": "0001263043",
+      "name": "SHINHAN FINANCIAL GROUP CO LTD",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001263043.json"
+    },
+    {
+      "id": "WF",
+      "code": "0001264136",
+      "name": "WOORI FINANCIAL GROUP INC.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001264136.json"
+    },
+    {
+      "id": "BANC",
+      "code": "0001169770",
+      "name": "BANC OF CALIFORNIA, INC.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001169770.json"
+    },
+    {
+      "id": "BSBR",
+      "code": "0001471055",
+      "name": "Banco Santander (Brasil) S.A.",
+      "market": "SEC",
+      "sector": "bank",
+      "command": "sec-edgar-api",
+      "url": "https://data.sec.gov/submissions/CIK0001471055.json"
+    }
+  ]
+}

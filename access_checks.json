@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "checked_at": "2026-12-30T06:57:04+00:00",
+  "checked_at": "2026-12-30T07:55:13+00:00",
   "timezone": "UTC",
   "scope": "all",
   "personal_credentials_used": false,
@@ -1572,10 +1572,676 @@
       "first_period": "2026-12-15T08:00:01+00:00",
       "last_period": "2026-12-15T12:01:51+00:00",
       "checked_at": "2026-12-30T06:57:02+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "finra-notices",
+      "args": [
+        "finance-rss",
+        "finra-notices",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-11",
+      "last_period": "2026-12-24",
+      "checked_at": "2026-12-30T07:55:01+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "finra-news",
+      "args": [
+        "finance-rss",
+        "finra-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-21T12:00:00+00:00",
+      "last_period": "2026-12-22T12:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:01+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "ici-news",
+      "args": [
+        "finance-rss",
+        "ici-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-24T17:41:19+00:00",
+      "last_period": "2026-12-29T19:18:23+00:00",
+      "checked_at": "2026-12-30T07:55:01+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "cffim-news",
+      "args": [
+        "finance-rss",
+        "cffim-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-07T14:56:53+00:00",
+      "last_period": "2026-12-14T15:02:59+00:00",
+      "checked_at": "2026-12-30T07:55:01+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "cgap-news",
+      "args": [
+        "finance-rss",
+        "cgap-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-15T22:47:18+00:00",
+      "last_period": "2026-12-21T15:52:19+00:00",
+      "checked_at": "2026-12-30T07:55:01+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "cuscal-news",
+      "args": [
+        "finance-rss",
+        "cuscal-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-08-03T23:31:25+00:00",
+      "last_period": "2026-09-23T06:11:15+00:00",
+      "checked_at": "2026-12-30T07:55:02+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "jse-news",
+      "args": [
+        "finance-rss",
+        "jse-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-08-27T07:47:52+00:00",
+      "last_period": "2026-12-10T11:13:32+00:00",
+      "checked_at": "2026-12-30T07:55:02+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "ngx-news",
+      "args": [
+        "finance-rss",
+        "ngx-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-18T15:25:45+00:00",
+      "last_period": "2026-12-24T15:53:52+00:00",
+      "checked_at": "2026-12-30T07:55:04+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "sasra-news",
+      "args": [
+        "finance-rss",
+        "sasra-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-07-16T07:37:33+00:00",
+      "last_period": "2026-12-05T05:46:28+00:00",
+      "checked_at": "2026-12-30T07:55:07+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "sec-gh",
+      "args": [
+        "finance-rss",
+        "sec-gh",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-03T15:52:41+00:00",
+      "last_period": "2026-12-29T17:33:52+00:00",
+      "checked_at": "2026-12-30T07:55:03+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "dfsa-news",
+      "args": [
+        "finance-rss",
+        "dfsa-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-05-06T08:16:50+00:00",
+      "last_period": "2026-10-01T14:23:47+00:00",
+      "checked_at": "2026-12-30T07:55:04+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "hkex-news",
+      "args": [
+        "finance-rss",
+        "hkex-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-17T01:44:00+00:00",
+      "last_period": "2026-12-22T08:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:06+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "apra-news",
+      "args": [
+        "finance-rss",
+        "apra-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-16T00:00:00+00:00",
+      "last_period": "2026-12-16T03:07:34+00:00",
+      "checked_at": "2026-12-30T07:55:04+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "bcb-news",
+      "args": [
+        "finance-rss",
+        "bcb-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-22T21:29:39+00:00",
+      "last_period": "2026-12-28T17:57:57+00:00",
+      "checked_at": "2026-12-30T07:55:05+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "banrep-news",
+      "args": [
+        "finance-rss",
+        "banrep-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-29T16:19:41+00:00",
+      "last_period": "2026-12-29T21:40:00+00:00",
+      "checked_at": "2026-12-30T07:55:05+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "boc-press",
+      "args": [
+        "finance-rss",
+        "boc-press",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-11-16T10:00:04+00:00",
+      "last_period": "2026-12-09T09:47:11+00:00",
+      "checked_at": "2026-12-30T07:55:05+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "cdic-news",
+      "args": [
+        "finance-rss",
+        "cdic-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-09-28T20:42:58+00:00",
+      "last_period": "2026-12-20T21:11:28+00:00",
+      "checked_at": "2026-12-30T07:55:08+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "finma-news",
+      "args": [
+        "finance-rss",
+        "finma-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-02T08:29:00+00:00",
+      "last_period": "2026-12-14T13:59:00+00:00",
+      "checked_at": "2026-12-30T07:55:07+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "eba-news",
+      "args": [
+        "finance-rss",
+        "eba-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-21T16:00:03+00:00",
+      "last_period": "2026-12-23T16:00:03+00:00",
+      "checked_at": "2026-12-30T07:55:07+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "coba-news",
+      "args": [
+        "finance-rss",
+        "coba-news",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-14T23:23:40+00:00",
+      "last_period": "2026-12-22T20:25:00+00:00",
+      "checked_at": "2026-12-30T07:55:09+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "aflac-ir",
+      "args": [
+        "finance-rss",
+        "aflac-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-11-04T21:05:00+00:00",
+      "last_period": "2026-12-14T11:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:08+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "chubb-ir",
+      "args": [
+        "finance-rss",
+        "chubb-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-11-19T16:00:00+00:00",
+      "last_period": "2026-12-22T14:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:08+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "progressive-ir",
+      "args": [
+        "finance-rss",
+        "progressive-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-07T17:46:00+00:00",
+      "last_period": "2026-12-18T13:59:00+00:00",
+      "checked_at": "2026-12-30T07:55:09+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "equitable-ir",
+      "args": [
+        "finance-rss",
+        "equitable-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-11-10T21:15:00+00:00",
+      "last_period": "2026-12-21T11:45:00+00:00",
+      "checked_at": "2026-12-30T07:55:09+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "moodys-ir",
+      "args": [
+        "finance-rss",
+        "moodys-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-01T13:00:00+00:00",
+      "last_period": "2026-12-07T13:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:09+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "blackrock-ir",
+      "args": [
+        "finance-rss",
+        "blackrock-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-11-18T12:30:00+00:00",
+      "last_period": "2026-11-24T16:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:09+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "ice-ir",
+      "args": [
+        "finance-rss",
+        "ice-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-24T21:00:00+00:00",
+      "last_period": "2026-12-29T21:57:00+00:00",
+      "checked_at": "2026-12-30T07:55:10+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "cboe-ir",
+      "args": [
+        "finance-rss",
+        "cboe-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-07T14:30:00+00:00",
+      "last_period": "2026-12-17T21:30:00+00:00",
+      "checked_at": "2026-12-30T07:55:10+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "mastercard-ir",
+      "args": [
+        "finance-rss",
+        "mastercard-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-11-28T18:00:00+00:00",
+      "last_period": "2026-12-22T13:11:00+00:00",
+      "checked_at": "2026-12-30T07:55:10+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "visa-ir",
+      "args": [
+        "finance-rss",
+        "visa-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-14T23:39:00+00:00",
+      "last_period": "2026-12-22T12:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:10+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "amex-ir",
+      "args": [
+        "finance-rss",
+        "amex-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-03T13:30:00+00:00",
+      "last_period": "2026-12-17T21:15:00+00:00",
+      "checked_at": "2026-12-30T07:55:10+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "sofi-ir",
+      "args": [
+        "finance-rss",
+        "sofi-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-10-22T12:00:00+00:00",
+      "last_period": "2026-11-19T14:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:10+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "block-ir",
+      "args": [
+        "finance-rss",
+        "block-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-17T05:00:00+00:00",
+      "last_period": "2026-12-28T21:05:00+00:00",
+      "checked_at": "2026-12-30T07:55:11+00:00"
+    },
+    {
+      "provider": "finance-rss",
+      "probe_id": "statestreet-ir",
+      "args": [
+        "finance-rss",
+        "statestreet-ir",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-17T22:00:00+00:00",
+      "last_period": "2026-12-23T18:00:00+00:00",
+      "checked_at": "2026-12-30T07:55:11+00:00"
+    },
+    {
+      "provider": "au-products",
+      "probe_id": "au-products-1",
+      "args": [
+        "au-products",
+        "teachers-mutual-bank",
+        "--limit",
+        "25"
+      ],
+      "status": "verified_live",
+      "row_count": 25,
+      "non_null_values": 0,
+      "first_period": "2026-11-12T07:54:26.000+11:00",
+      "last_period": "2026-12-15T23:58:00.000+11:00",
+      "checked_at": "2026-12-30T07:55:12+00:00"
+    },
+    {
+      "provider": "au-products",
+      "probe_id": "au-products-2",
+      "args": [
+        "au-products",
+        "credit-union-sa",
+        "--limit",
+        "25"
+      ],
+      "status": "verified_live",
+      "row_count": 25,
+      "non_null_values": 0,
+      "first_period": "2026-11-12T00:00:00.000+11:00",
+      "last_period": "2026-12-18T00:00:00.000+11:00",
+      "checked_at": "2026-12-30T07:55:11+00:00"
+    },
+    {
+      "provider": "co-fogacoop",
+      "probe_id": "co-fogacoop-1",
+      "args": [
+        "co-fogacoop",
+        "--limit",
+        "10"
+      ],
+      "status": "verified_live",
+      "row_count": 10,
+      "non_null_values": 0,
+      "first_period": "1999-11-05",
+      "last_period": "2025-11-21",
+      "checked_at": "2026-12-30T07:55:12+00:00"
+    },
+    {
+      "provider": "tw-financials",
+      "probe_id": "tw-financials-1",
+      "args": [
+        "tw-financials",
+        "broker"
+      ],
+      "status": "verified_live",
+      "row_count": 11,
+      "non_null_values": 11,
+      "first_period": "2026-Q3",
+      "last_period": "2026-Q3",
+      "checked_at": "2026-12-30T07:55:12+00:00"
+    },
+    {
+      "provider": "tw-financials",
+      "probe_id": "tw-financials-2",
+      "args": [
+        "tw-financials",
+        "insurance"
+      ],
+      "status": "verified_live",
+      "row_count": 10,
+      "non_null_values": 10,
+      "first_period": "2026-Q3",
+      "last_period": "2026-Q3",
+      "checked_at": "2026-12-30T07:55:12+00:00"
+    },
+    {
+      "provider": "tw-financials",
+      "probe_id": "tw-financials-3",
+      "args": [
+        "tw-financials",
+        "bank"
+      ],
+      "status": "verified_live",
+      "row_count": 17,
+      "non_null_values": 17,
+      "first_period": "2026-Q3",
+      "last_period": "2026-Q3",
+      "checked_at": "2026-12-30T07:55:13+00:00"
+    },
+    {
+      "provider": "gleif-search",
+      "probe_id": "gleif-search-1",
+      "args": [
+        "gleif-search",
+        "삼성생명",
+        "--country",
+        "KR"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 0,
+      "first_period": "2026-12-30",
+      "last_period": "2026-12-30",
+      "checked_at": "2026-12-30T07:55:13+00:00"
+    },
+    {
+      "provider": "kr-disclosures",
+      "probe_id": "kr-disclosures-1",
+      "args": [
+        "kr-disclosures",
+        "00104856",
+        "--limit",
+        "3"
+      ],
+      "status": "failed",
+      "row_count": 0,
+      "non_null_values": 0,
+      "first_period": null,
+      "last_period": null,
+      "checked_at": null,
+      "error": "Provider connection failed during CLI recheck."
     }
   ],
   "verification_note": "Saved evidence merged by exact provider/probe; each result retains its own checked_at. Older providers were not re-requested during the RSS expansion. A successful bounded example does not guarantee complete history, freshness or continued availability.",
   "initial_batch_completed_at": "2026-12-28T06:20:07+00:00",
   "follow_up_note": "Original financial API audit: Norges succeeded on one recheck after a connection failure or timeout. RSS expansion: RBA release metadata succeeded after minute-precision timestamp support was added. Each initial failure is retained under previous_checks.",
-  "rss_expansion_completed_at": "2026-12-30T06:57:04+00:00"
+  "rss_expansion_completed_at": "2026-12-30T07:55:13+00:00"
 }

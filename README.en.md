@@ -12,7 +12,9 @@ python -m unittest -v
 
 ECOS and OpenDART require your own local environment variables `ECOS_API_KEY` and `DART_API_KEY`. Never put keys in a public repository, browser app, or exported dataset. The MIT license covers the client code, not upstream data or redistribution rights. Futures are not cash equities. This project provides no trading or investment advice.
 
-Global coverage: see the [121-source CSV catalog](sources.csv) and [global-source guide](GLOBAL-SOURCES.md). The CLI has 39 source clients, including authenticated services that require your own data entitlements and credentials.
+[Institution guide](INSTITUTIONS.md) · [90 feeds](financial_feeds.opml)
+
+Global coverage includes see the [189-entry CSV catalog](sources.csv) and [global-source guide](GLOBAL-SOURCES.md). The CLI has 50 client commands, including authenticated services that require your own data entitlements and credentials.
 
 Access is classified separately from successful retrieval: 23 remote financial/macro clients need no personal key; 11 clients require personal setup; official release/calendar metadata (1), news (1), computing (2), and a local historical registry (1) are separate. The [saved live-check report](access_checks.json) records bounded example commands, status, row counts and observation periods without storing returned market data. Empty responses and failures are not verified successes. Reference entries are not executable APIs, and a missing `auth` field in a reference does not prove keyless access.
 
