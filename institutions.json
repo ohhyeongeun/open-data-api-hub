@@ -9,17 +9,19 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00104856",
-      "discovery_items": 22
+      "discovery_items": 22,
+      "rss_status": "verified_live"
     },
     {
-      "id": "dart-00311030",
-      "code": "00311030",
+      "id": "dart-00111722",
+      "code": "00111722",
       "name": "미래에셋증권",
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00311030",
-      "discovery_items": 0
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00111722",
+      "discovery_items": 34,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00296290",
@@ -29,7 +31,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00296290",
-      "discovery_items": 37
+      "discovery_items": 37,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00120182",
@@ -39,7 +42,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00120182",
-      "discovery_items": 34
+      "discovery_items": 34,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00160144",
@@ -48,8 +52,9 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00160144",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00138321",
@@ -58,8 +63,9 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00138321",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00113465",
@@ -68,18 +74,20 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113465",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
-      "id": "dart-00262196",
-      "code": "00262196",
+      "id": "dart-00148610",
+      "code": "00148610",
       "name": "한화투자증권",
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00262196",
-      "discovery_items": 0
+      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00148610",
+      "discovery_items": 38,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00110893",
@@ -89,7 +97,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00110893",
-      "discovery_items": 63
+      "discovery_items": 63,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00117601",
@@ -99,7 +108,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00117601",
-      "discovery_items": 22
+      "discovery_items": 22,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00113359",
@@ -109,7 +119,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113359",
-      "discovery_items": 35
+      "discovery_items": 35,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00136721",
@@ -119,7 +130,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00136721",
-      "discovery_items": 16
+      "discovery_items": 16,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00115694",
@@ -129,7 +141,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00115694",
-      "discovery_items": 48
+      "discovery_items": 48,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00330424",
@@ -139,7 +152,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00330424",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00131850",
@@ -149,7 +163,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00131850",
-      "discovery_items": 17
+      "discovery_items": 17,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00163682",
@@ -158,8 +173,9 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00163682",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00137997",
@@ -169,7 +185,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00137997",
-      "discovery_items": 19
+      "discovery_items": 19,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-01527984",
@@ -178,8 +195,9 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=01527984",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00762146",
@@ -188,8 +206,9 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00762146",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00123772",
@@ -199,7 +218,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00123772",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00156859",
@@ -209,7 +229,8 @@
       "sector": "securities",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00156859",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00251400",
@@ -218,8 +239,9 @@
       "market": "KR",
       "sector": "securities",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00251400",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00126256",
@@ -229,7 +251,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126256",
-      "discovery_items": 0
+      "discovery_items": 5,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00113058",
@@ -239,7 +262,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113058",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00112332",
@@ -249,7 +273,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00112332",
-      "discovery_items": 1
+      "discovery_items": 1,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00164973",
@@ -259,7 +284,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00164973",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00159102",
@@ -269,7 +295,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00159102",
-      "discovery_items": 7
+      "discovery_items": 7,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00135917",
@@ -279,7 +306,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00135917",
-      "discovery_items": 4
+      "discovery_items": 4,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00113562",
@@ -289,7 +317,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113562",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00103176",
@@ -299,7 +328,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00103176",
-      "discovery_items": 2
+      "discovery_items": 2,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00113191",
@@ -309,7 +339,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113191",
-      "discovery_items": 1
+      "discovery_items": 1,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00112998",
@@ -319,7 +350,8 @@
       "sector": "insurance",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00112998",
-      "discovery_items": 1
+      "discovery_items": 1,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00112882",
@@ -328,8 +360,9 @@
       "market": "KR",
       "sector": "insurance",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00112882",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00137517",
@@ -338,8 +371,9 @@
       "market": "KR",
       "sector": "insurance",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00137517",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00120216",
@@ -348,8 +382,9 @@
       "market": "KR",
       "sector": "insurance",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00120216",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00117744",
@@ -358,8 +393,9 @@
       "market": "KR",
       "sector": "insurance",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00117744",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00909349",
@@ -368,8 +404,9 @@
       "market": "KR",
       "sector": "insurance",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00909349",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-01603877",
@@ -378,8 +415,9 @@
       "market": "KR",
       "sector": "insurance",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=01603877",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00298827",
@@ -388,8 +426,9 @@
       "market": "KR",
       "sector": "mutual",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00298827",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00391090",
@@ -398,8 +437,9 @@
       "market": "KR",
       "sector": "mutual",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00391090",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00291675",
@@ -408,8 +448,9 @@
       "market": "KR",
       "sector": "mutual",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00291675",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00992631",
@@ -418,8 +459,9 @@
       "market": "KR",
       "sector": "savings",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00992631",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00102788",
@@ -428,8 +470,9 @@
       "market": "KR",
       "sector": "savings",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00102788",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00124805",
@@ -439,7 +482,8 @@
       "sector": "savings",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00124805",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "dart-00163585",
@@ -448,8 +492,9 @@
       "market": "KR",
       "sector": "savings",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00163585",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00126292",
@@ -459,7 +504,8 @@
       "sector": "credit",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126292",
-      "discovery_items": 4
+      "discovery_items": 4,
+      "rss_status": "verified_live"
     },
     {
       "id": "dart-00222374",
@@ -468,8 +514,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00222374",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00426998",
@@ -478,8 +525,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00426998",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00219051",
@@ -488,8 +536,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00219051",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-01042623",
@@ -498,8 +547,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=01042623",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00958822",
@@ -508,8 +558,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00958822",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00124656",
@@ -518,8 +569,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00124656",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00208514",
@@ -528,8 +580,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00208514",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00222295",
@@ -538,8 +591,9 @@
       "market": "KR",
       "sector": "credit",
       "command": "kr-disclosures",
-      "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00222295",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "unsupported",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001"
     },
     {
       "id": "dart-00149594",
@@ -549,7 +603,8 @@
       "sector": "credit",
       "command": "kr-disclosures",
       "url": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00149594",
-      "discovery_items": 0
+      "discovery_items": 0,
+      "rss_status": "empty"
     },
     {
       "id": "amp-bank-go",

@@ -188,3 +188,6 @@ kr-investment-disclosures,KR,institutions,reference,see-provider,,https://www.da
 kr-kofia-stats,KR,institutions,reference,see-provider,,https://www.data.go.kr/data/15094809/openapi.do,,금융위원회_금융투자협회종합통계정보
 kr-medical-insurance,KR,institutions,reference,see-provider,,https://www.data.go.kr/data/15094797/openapi.do,,금융위원회_실손보험정보
 kr-dart-codes,KR,institutions,reference,see-provider,,https://www.data.go.kr/data/15060603/openapi.do,,금융감독원_공시정보_고유번호
+open-finance,international,directory,client,no-key-api,,https://data.directory.openbanking.org.uk/participants,,영국·브라질·아랍에미리트 오픈금융 등록부
+ar-deposits,AR,rates,client,no-key-api,,https://www.bcra.gob.ar/apis-banco-central/,,아르헨티나 중앙은행 정기예금 공시
+fdic-failures,US,banking,client,no-key-api,,https://api.fdic.gov/banks/docs/,,미국 예금보험공사 은행 파산기록

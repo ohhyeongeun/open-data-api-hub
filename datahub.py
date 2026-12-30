@@ -24,24 +24,30 @@ MAX_BYTES = 4 * 1024 * 1024
 class DataError(Exception):
     """Safe, actionable provider or input error."""
 
+class ProviderConnectionError(DataError, ConnectionError):
+    """No provider response was received."""
+
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
 
 def get_bytes(url, params=None, *, headers=None):
+    maximum = 8 * 1024 * 1024 if url == institutions.REGISTERS["BR"] else MAX_BYTES
+    if re.fullmatch(r"https://data\.sec\.gov/submissions/CIK[0-9]{10}\.json", url):
+        maximum = 16 * 1024 * 1024
     target = url + ("?" + urlencode(params) if params else "")
     try:
         with build_opener(NoRedirect()).open(Request(target, headers={
             "Accept": "*/*", "User-Agent": "open-data-api-hub/0.2", **(headers or {})
         }), timeout=20) as response:
-            payload = response.read(MAX_BYTES + 1)
+            payload = response.read(maximum + 1)
     except HTTPError as exc:
         exc.close()
         raise DataError(f"Provider returned HTTP {exc.code}; check access or quota.") from None
     except (URLError, TimeoutError, OSError):
-        raise DataError("Provider connection failed or timed out.") from None
-    if len(payload) > MAX_BYTES:
-        raise DataError("Response exceeds 4 MiB; shorten the date range.")
+        raise ProviderConnectionError("Provider connection failed or timed out.") from None
+    if len(payload) > maximum:
+        raise DataError(f"Response exceeds {maximum // 1048576} MiB; shorten the date range.")
     return payload
 
 def get_json(url, params=None, *, headers=None):
@@ -1178,7 +1184,7 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             return 0
         fn=HANDLERS[a.provider]
         rows = sorted(fn(a,fetch,raw) if a.provider in RAW_HANDLERS else fn(a,fetch),
-                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider in ("waedge-news", "finance-rss", "sec-edgar-api", "kr-disclosures")))
+                      key=lambda r:(r["period"],r["series"]),reverse=(a.provider in ("waedge-news", "finance-rss", "sec-edgar-api", "kr-disclosures", "fdic-failures")))
         if a.format == "json":
             print(json.dumps(rows,ensure_ascii=True,indent=2),file=out)
         else:

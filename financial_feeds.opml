@@ -95,6 +95,68 @@
       <outline type="rss" text="소파이 투자자 공지" title="소파이 투자자 공지" xmlUrl="https://investors.sofi.com/rss/pressrelease.aspx" htmlUrl="https://investors.sofi.com/"/>
       <outline type="rss" text="블록 투자자 공지" title="블록 투자자 공지" xmlUrl="https://investors.block.xyz/rss/pressrelease.aspx" htmlUrl="https://investors.block.xyz/"/>
       <outline type="rss" text="스테이트 스트리트 투자자 공지" title="스테이트 스트리트 투자자 공지" xmlUrl="https://investors.statestreet.com/rss/pressrelease.aspx" htmlUrl="https://investors.statestreet.com/"/>
+      <outline type="rss" text="독일연방은행 국채 입찰 공지" title="독일연방은행 국채 입찰 공지" xmlUrl="https://www.bundesbank.de/service/rss/en/951438/feed.rss" htmlUrl="https://www.bundesbank.de/en/homepage/rss"/>
+      <outline type="rss" text="일본거래소 시장 공지" title="일본거래소 시장 공지" xmlUrl="https://www.jpx.co.jp/english/rss/markets_news.xml" htmlUrl="https://www.jpx.co.jp/english/rss/index.html"/>
+      <outline type="rss" text="일본거래소 보도자료" title="일본거래소 보도자료" xmlUrl="https://www.jpx.co.jp/english/rss/jpx-news.xml" htmlUrl="https://www.jpx.co.jp/english/rss/index.html"/>
+      <outline type="rss" text="일본거래소 주식 거래정지" title="일본거래소 주식 거래정지" xmlUrl="https://www.jpx.co.jp/english/rss/equities-suspended.xml" htmlUrl="https://www.jpx.co.jp/english/rss/index.html"/>
+      <outline type="rss" text="일본거래소 규정·통계 업데이트" title="일본거래소 규정·통계 업데이트" xmlUrl="https://www.jpx.co.jp/english/rss/site-updates.xml" htmlUrl="https://www.jpx.co.jp/english/rss/index.html"/>
+      <outline type="rss" text="홍콩거래소 감독 공지" title="홍콩거래소 감독 공지" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩거래소 시장 참여자 안내" title="홍콩거래소 시장 참여자 안내" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/market-communications?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 증권거래 규정" title="홍콩 증권거래 규정" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 증권결제 규정" title="홍콩 증권결제 규정" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKSCC?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 옵션청산 규정" title="홍콩 옵션청산 규정" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 장외청산 규정" title="홍콩 장외청산 규정" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 증권거래소 참가자 회람" title="홍콩 증권거래소 참가자 회람" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 선물거래소 참가자 회람" title="홍콩 선물거래소 참가자 회람" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Futures-Exchange-Limited?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 증권결제회사 회람" title="홍콩 증권결제회사 회람" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Securities-Clearing-Company-Limited?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 선물청산회사 회람" title="홍콩 선물청산회사 회람" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/HKFE-Clearing-Corporation-Limited?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 옵션청산회사 회람" title="홍콩 옵션청산회사 회람" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="홍콩 장외청산 회원사 회람" title="홍콩 장외청산 회원사 회람" xmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited?sc_lang=en" htmlUrl="https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en"/>
+      <outline type="rss" text="BIS 경영진 연설" title="BIS 경영진 연설" xmlUrl="https://www.bis.org/doclist/mgmtspeeches.rss" htmlUrl="https://www.bis.org/rss/"/>
+      <outline type="rss" text="영란은행 경제 해설" title="영란은행 경제 해설" xmlUrl="https://www.bankofengland.co.uk/rss/knowledgebank" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="영란은행 발간물" title="영란은행 발간물" xmlUrl="https://www.bankofengland.co.uk/rss/publications" htmlUrl="https://www.bankofengland.co.uk/rss"/>
+      <outline type="rss" text="스위스 금융감독청 국제제재" title="스위스 금융감독청 국제제재" xmlUrl="https://www.finma.ch/en/rss/sanktionen/" htmlUrl="https://www.finma.ch/en/rss/"/>
+      <outline type="rss" text="도쿄해상홀딩스 보도자료" title="도쿄해상홀딩스 보도자료" xmlUrl="https://www.tokiomarinehd.com/en/feed/release.xml" htmlUrl="https://www.tokiomarinehd.com/en/rss/"/>
+      <outline type="rss" text="도쿄해상홀딩스 주요 소식" title="도쿄해상홀딩스 주요 소식" xmlUrl="https://www.tokiomarinehd.com/en/feed/news.xml" htmlUrl="https://www.tokiomarinehd.com/en/rss/"/>
+      <outline type="rss" text="도쿄해상홀딩스 투자자 공지" title="도쿄해상홀딩스 투자자 공지" xmlUrl="https://www.tokiomarinehd.com/en/feed/ir_release.xml" htmlUrl="https://www.tokiomarinehd.com/en/rss/"/>
+      <outline type="rss" text="홍콩 증권선물위원회 보도자료" title="홍콩 증권선물위원회 보도자료" xmlUrl="https://www.sfc.hk/en/RSS-Feeds/Press-releases" htmlUrl="https://www.sfc.hk/en/RSS-Feeds"/>
+      <outline type="rss" text="홍콩 증권선물위원회 회람" title="홍콩 증권선물위원회 회람" xmlUrl="https://www.sfc.hk/en/RSS-Feeds/Circulars" htmlUrl="https://www.sfc.hk/en/RSS-Feeds"/>
+      <outline type="rss" text="홍콩 증권선물위원회 의견수렴·결론" title="홍콩 증권선물위원회 의견수렴·결론" xmlUrl="https://www.sfc.hk/en/RSS-Feeds/Consultations-and-Conclusions" htmlUrl="https://www.sfc.hk/en/RSS-Feeds"/>
+      <outline type="rss" text="노르웨이 중앙은행 회람" title="노르웨이 중앙은행 회람" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Circulars---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 금융안정보고서" title="노르웨이 금융안정보고서" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Financial-Stability-report---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 통화정책보고서" title="노르웨이 통화정책보고서" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Norges-Bank-Monetary-Policy-Report-with-financial-stability-assessment/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 중앙은행 월간 대차대조표" title="노르웨이 중앙은행 월간 대차대조표" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Monthly-balance---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 중앙은행 연구자료" title="노르웨이 중앙은행 연구자료" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Norges-Bank-Papers/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 금융시스템 보고서" title="노르웨이 금융시스템 보고서" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Norways-financial-system/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 중앙은행 보도자료" title="노르웨이 중앙은행 보도자료" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 지역경제 보고서" title="노르웨이 지역경제 보고서" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Regional-network-reports---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 중앙은행 연설" title="노르웨이 중앙은행 연설" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Speeches---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 중앙은행 직원 연구노트" title="노르웨이 중앙은행 직원 연구노트" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Staff-Memo---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 은행 대출 설문" title="노르웨이 은행 대출 설문" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Norges-Banks-Survey-of-Bank-Lending/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="노르웨이 중앙은행 연구논문" title="노르웨이 중앙은행 연구논문" xmlUrl="https://www.norges-bank.no/en/rss-feeds/Working-papers---Norges-Bank/" htmlUrl="https://www.norges-bank.no/en/rss-feeds/"/>
+      <outline type="rss" text="스위스 국립은행 새 소식" title="스위스 국립은행 새 소식" xmlUrl="https://www.snb.ch/public/rss/en/news" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 보도자료" title="스위스 국립은행 보도자료" xmlUrl="https://www.snb.ch/public/rss/en/pressrel" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 연설" title="스위스 국립은행 연설" xmlUrl="https://www.snb.ch/public/rss/en/speeches" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 인터뷰" title="스위스 국립은행 인터뷰" xmlUrl="https://www.snb.ch/public/rss/en/interviews" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 통화정책" title="스위스 통화정책" xmlUrl="https://www.snb.ch/public/rss/en/mopo" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 분기보" title="스위스 국립은행 분기보" xmlUrl="https://www.snb.ch/public/rss/en/quartbul" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 통계 발간물" title="스위스 국립은행 통계 발간물" xmlUrl="https://www.snb.ch/public/rss/en/statistics" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 연차보고서" title="스위스 국립은행 연차보고서" xmlUrl="https://www.snb.ch/public/rss/en/annrep" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 연구보고서" title="스위스 국립은행 연구보고서" xmlUrl="https://www.snb.ch/public/rss/en/researchreports" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 연구논문" title="스위스 국립은행 연구논문" xmlUrl="https://www.snb.ch/public/rss/en/papers" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 국립은행 수시공시" title="스위스 국립은행 수시공시" xmlUrl="https://www.snb.ch/public/rss/en/adhoc" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="스위스 경기동향" title="스위스 경기동향" xmlUrl="https://www.snb.ch/public/rss/en/buscycletrends" htmlUrl="https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds"/>
+      <outline type="rss" text="대만 중앙은행 영문 보도자료" title="대만 중앙은행 영문 보도자료" xmlUrl="https://www.cbc.gov.tw/en/rss-448-2.xml" htmlUrl="https://www.cbc.gov.tw/en/mp-2.html"/>
+      <outline type="rss" text="아메리프라이즈 금융그룹 투자자 공지" title="아메리프라이즈 금융그룹 투자자 공지" xmlUrl="https://ir.ameriprise.com/rss/pressrelease.aspx" htmlUrl="https://ir.ameriprise.com/"/>
+      <outline type="rss" text="웨스턴유니언 송금·결제 공지" title="웨스턴유니언 송금·결제 공지" xmlUrl="https://ir.westernunion.com/rss/pressrelease.aspx" htmlUrl="https://ir.westernunion.com/"/>
+      <outline type="rss" text="퍼블릭 스토리지 리츠 공지" title="퍼블릭 스토리지 리츠 공지" xmlUrl="https://investors.publicstorage.com/rss/pressrelease.aspx" htmlUrl="https://investors.publicstorage.com/"/>
+      <outline type="rss" text="우간다 자본시장감독청" title="우간다 자본시장감독청" xmlUrl="https://cmauganda.co.ug/feed/" htmlUrl="https://cmauganda.co.ug/"/>
+      <outline type="rss" text="에스와티니 중앙은행" title="에스와티니 중앙은행" xmlUrl="https://www.centralbank.org.sz/feed/" htmlUrl="https://www.centralbank.org.sz/"/>
+      <outline type="rss" text="자메이카 중앙은행" title="자메이카 중앙은행" xmlUrl="https://boj.org.jm/feed/" htmlUrl="https://boj.org.jm/"/>
+      <outline type="rss" text="뉴질랜드 보험협회" title="뉴질랜드 보험협회" xmlUrl="https://www.icnz.org.nz/feed/" htmlUrl="https://www.icnz.org.nz/"/>
+      <outline type="rss" text="호주 은행협회" title="호주 은행협회" xmlUrl="https://www.ausbanking.org.au/feed/" htmlUrl="https://www.ausbanking.org.au/"/>
+      <outline type="rss" text="국제은행연맹" title="국제은행연맹" xmlUrl="https://www.ibfed.org.uk/feed/" htmlUrl="https://www.ibfed.org.uk/"/>
+      <outline type="rss" text="필리핀 증권거래소" title="필리핀 증권거래소" xmlUrl="https://www.pse.com.ph/feed/" htmlUrl="https://www.pse.com.ph/"/>
     </outline>
   </body>
 </opml>

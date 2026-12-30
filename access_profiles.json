@@ -1743,6 +1743,688 @@
           ],
           "description_ko": "스테이트 스트리트 투자자 공지",
           "expectation": "metadata"
+        },
+        {
+          "id": "bbk-auctions",
+          "args": [
+            "finance-rss",
+            "bbk-auctions",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "독일연방은행 국채 입찰 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jpx-markets",
+          "args": [
+            "finance-rss",
+            "jpx-markets",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본거래소 시장 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jpx-news",
+          "args": [
+            "finance-rss",
+            "jpx-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본거래소 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jpx-halts",
+          "args": [
+            "finance-rss",
+            "jpx-halts",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본거래소 주식 거래정지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jpx-updates",
+          "args": [
+            "finance-rss",
+            "jpx-updates",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본거래소 규정·통계 업데이트",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-regulatory",
+          "args": [
+            "finance-rss",
+            "hkex-regulatory",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩거래소 감독 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-market",
+          "args": [
+            "finance-rss",
+            "hkex-market",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩거래소 시장 참여자 안내",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-sehk-rules",
+          "args": [
+            "finance-rss",
+            "hkex-sehk-rules",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권거래 규정",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-hkscc-rules",
+          "args": [
+            "finance-rss",
+            "hkex-hkscc-rules",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권결제 규정",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-seoch-rules",
+          "args": [
+            "finance-rss",
+            "hkex-seoch-rules",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 옵션청산 규정",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-otc-rules",
+          "args": [
+            "finance-rss",
+            "hkex-otc-rules",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 장외청산 규정",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-sehk",
+          "args": [
+            "finance-rss",
+            "hkex-sehk",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권거래소 참가자 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-hkfe",
+          "args": [
+            "finance-rss",
+            "hkex-hkfe",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 선물거래소 참가자 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-hkscc",
+          "args": [
+            "finance-rss",
+            "hkex-hkscc",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권결제회사 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-hkcc",
+          "args": [
+            "finance-rss",
+            "hkex-hkcc",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 선물청산회사 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-seoch",
+          "args": [
+            "finance-rss",
+            "hkex-seoch",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 옵션청산회사 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkex-otc",
+          "args": [
+            "finance-rss",
+            "hkex-otc",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 장외청산 회원사 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bis-management",
+          "args": [
+            "finance-rss",
+            "bis-management",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "BIS 경영진 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-knowledge",
+          "args": [
+            "finance-rss",
+            "boe-knowledge",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행 경제 해설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boe-publications",
+          "args": [
+            "finance-rss",
+            "boe-publications",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영란은행 발간물",
+          "expectation": "metadata"
+        },
+        {
+          "id": "finma-sanctions",
+          "args": [
+            "finance-rss",
+            "finma-sanctions",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 금융감독청 국제제재",
+          "expectation": "metadata"
+        },
+        {
+          "id": "tokio-releases",
+          "args": [
+            "finance-rss",
+            "tokio-releases",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "도쿄해상홀딩스 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "tokio-topics",
+          "args": [
+            "finance-rss",
+            "tokio-topics",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "도쿄해상홀딩스 주요 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "tokio-ir",
+          "args": [
+            "finance-rss",
+            "tokio-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "도쿄해상홀딩스 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hk-sfc-releases",
+          "args": [
+            "finance-rss",
+            "hk-sfc-releases",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권선물위원회 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hk-sfc-circulars",
+          "args": [
+            "finance-rss",
+            "hk-sfc-circulars",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권선물위원회 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hk-sfc-consultations",
+          "args": [
+            "finance-rss",
+            "hk-sfc-consultations",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 증권선물위원회 의견수렴·결론",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-circulars",
+          "args": [
+            "finance-rss",
+            "norges-circulars",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 회람",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-stability",
+          "args": [
+            "finance-rss",
+            "norges-stability",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 금융안정보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-policy",
+          "args": [
+            "finance-rss",
+            "norges-policy",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 통화정책보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-balance",
+          "args": [
+            "finance-rss",
+            "norges-balance",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 월간 대차대조표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-papers",
+          "args": [
+            "finance-rss",
+            "norges-papers",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 연구자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-system",
+          "args": [
+            "finance-rss",
+            "norges-system",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 금융시스템 보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-press",
+          "args": [
+            "finance-rss",
+            "norges-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-regions",
+          "args": [
+            "finance-rss",
+            "norges-regions",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 지역경제 보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-speeches",
+          "args": [
+            "finance-rss",
+            "norges-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-memo",
+          "args": [
+            "finance-rss",
+            "norges-memo",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 직원 연구노트",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-loans",
+          "args": [
+            "finance-rss",
+            "norges-loans",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 은행 대출 설문",
+          "expectation": "metadata"
+        },
+        {
+          "id": "norges-working",
+          "args": [
+            "finance-rss",
+            "norges-working",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "노르웨이 중앙은행 연구논문",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-latest",
+          "args": [
+            "finance-rss",
+            "snb-latest",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 새 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-press",
+          "args": [
+            "finance-rss",
+            "snb-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-speeches",
+          "args": [
+            "finance-rss",
+            "snb-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-interviews",
+          "args": [
+            "finance-rss",
+            "snb-interviews",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 인터뷰",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-policy",
+          "args": [
+            "finance-rss",
+            "snb-policy",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 통화정책",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-quarterly",
+          "args": [
+            "finance-rss",
+            "snb-quarterly",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 분기보",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-stats",
+          "args": [
+            "finance-rss",
+            "snb-stats",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 통계 발간물",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-annual",
+          "args": [
+            "finance-rss",
+            "snb-annual",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 연차보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-research",
+          "args": [
+            "finance-rss",
+            "snb-research",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 연구보고서",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-papers",
+          "args": [
+            "finance-rss",
+            "snb-papers",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 연구논문",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-adhoc",
+          "args": [
+            "finance-rss",
+            "snb-adhoc",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 국립은행 수시공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "snb-cycle",
+          "args": [
+            "finance-rss",
+            "snb-cycle",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스위스 경기동향",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cbc-english",
+          "args": [
+            "finance-rss",
+            "cbc-english",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "대만 중앙은행 영문 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ameriprise-ir",
+          "args": [
+            "finance-rss",
+            "ameriprise-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아메리프라이즈 금융그룹 투자자 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "westernunion-ir",
+          "args": [
+            "finance-rss",
+            "westernunion-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "웨스턴유니언 송금·결제 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "public-storage-ir",
+          "args": [
+            "finance-rss",
+            "public-storage-ir",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "퍼블릭 스토리지 리츠 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cma-ug-news",
+          "args": [
+            "finance-rss",
+            "cma-ug-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "우간다 자본시장감독청",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cbe-news",
+          "args": [
+            "finance-rss",
+            "cbe-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "에스와티니 중앙은행",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boj-jm-news",
+          "args": [
+            "finance-rss",
+            "boj-jm-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "자메이카 중앙은행",
+          "expectation": "metadata"
+        },
+        {
+          "id": "icnz-news",
+          "args": [
+            "finance-rss",
+            "icnz-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "뉴질랜드 보험협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "aba-news",
+          "args": [
+            "finance-rss",
+            "aba-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "호주 은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ibfed-news",
+          "args": [
+            "finance-rss",
+            "ibfed-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "국제은행연맹",
+          "expectation": "metadata"
+        },
+        {
+          "id": "pse-news",
+          "args": [
+            "finance-rss",
+            "pse-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "필리핀 증권거래소",
+          "expectation": "metadata"
         }
       ]
     },
@@ -1894,7 +2576,7 @@
       "delivery": "remote",
       "settings": [],
       "description_ko": "DART 회사별 공시",
-      "limitations_ko": "최근 공시가 없으면 빈 목록입니다.",
+      "limitations_ko": "공시 RSS가 있는 회사만 검증합니다. 미제공 회사는 OpenDART 키가 필요합니다.",
       "probes": [
         {
           "id": "kr-disclosures-1",
@@ -1904,7 +2586,216 @@
             "--limit",
             "3"
           ],
-          "description_ko": "DART 회사별 공시",
+          "description_ko": "삼성증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00111722",
+          "args": [
+            "kr-disclosures",
+            "00111722",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미래에셋증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00296290",
+          "args": [
+            "kr-disclosures",
+            "00296290",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "키움증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00120182",
+          "args": [
+            "kr-disclosures",
+            "00120182",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "NH투자증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00148610",
+          "args": [
+            "kr-disclosures",
+            "00148610",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한화투자증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00110893",
+          "args": [
+            "kr-disclosures",
+            "00110893",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "대신증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00117601",
+          "args": [
+            "kr-disclosures",
+            "00117601",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유안타증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00113359",
+          "args": [
+            "kr-disclosures",
+            "00113359",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "교보증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00136721",
+          "args": [
+            "kr-disclosures",
+            "00136721",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "신영증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00115694",
+          "args": [
+            "kr-disclosures",
+            "00115694",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "DB증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00131850",
+          "args": [
+            "kr-disclosures",
+            "00131850",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "SK증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00137997",
+          "args": [
+            "kr-disclosures",
+            "00137997",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "현대차증권 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00126256",
+          "args": [
+            "kr-disclosures",
+            "00126256",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "삼성생명 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00112332",
+          "args": [
+            "kr-disclosures",
+            "00112332",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미래에셋생명 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00159102",
+          "args": [
+            "kr-disclosures",
+            "00159102",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "DB손해보험 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00135917",
+          "args": [
+            "kr-disclosures",
+            "00135917",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "한화손해보험 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00103176",
+          "args": [
+            "kr-disclosures",
+            "00103176",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "흥국화재 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00113191",
+          "args": [
+            "kr-disclosures",
+            "00113191",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "코리안리 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00112998",
+          "args": [
+            "kr-disclosures",
+            "00112998",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "서울보증보험 공시",
+          "expectation": "metadata"
+        },
+        {
+          "id": "dart-00126292",
+          "args": [
+            "kr-disclosures",
+            "00126292",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "삼성카드 공시",
           "expectation": "metadata"
         }
       ]
@@ -2046,6 +2937,86 @@
       "description_ko": "금융위원회 16개 업권 일반현황",
       "limitations_ko": "공공데이터포털 업권별 활용 신청 필요",
       "probes": []
+    },
+    {
+      "id": "open-finance",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "영국·브라질·아랍에미리트 오픈금융 등록부",
+      "limitations_ko": "단일 요청 예시만 검증합니다. 원본의 수록 범위와 기준일을 확인하세요.",
+      "probes": [
+        {
+          "id": "open-finance-1",
+          "args": [
+            "open-finance",
+            "GB"
+          ],
+          "description_ko": "영국·브라질·아랍에미리트 오픈금융 등록부",
+          "expectation": "metadata"
+        },
+        {
+          "id": "open-finance-2",
+          "args": [
+            "open-finance",
+            "BR"
+          ],
+          "description_ko": "영국·브라질·아랍에미리트 오픈금융 등록부",
+          "expectation": "metadata"
+        },
+        {
+          "id": "open-finance-3",
+          "args": [
+            "open-finance",
+            "AE"
+          ],
+          "description_ko": "영국·브라질·아랍에미리트 오픈금융 등록부",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "ar-deposits",
+      "scope": "finance",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "아르헨티나 중앙은행 정기예금 공시",
+      "limitations_ko": "단일 요청 예시만 검증합니다. 원본의 수록 범위와 기준일을 확인하세요.",
+      "probes": [
+        {
+          "id": "ar-deposits-1",
+          "args": [
+            "ar-deposits",
+            "--limit",
+            "20"
+          ],
+          "description_ko": "아르헨티나 중앙은행 정기예금 공시",
+          "expectation": "numeric"
+        }
+      ]
+    },
+    {
+      "id": "fdic-failures",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "미국 예금보험공사 은행 파산기록",
+      "limitations_ko": "단일 요청 예시만 검증합니다. 원본의 수록 범위와 기준일을 확인하세요.",
+      "probes": [
+        {
+          "id": "fdic-failures-1",
+          "args": [
+            "fdic-failures",
+            "--limit",
+            "10"
+          ],
+          "description_ko": "미국 예금보험공사 은행 파산기록",
+          "expectation": "metadata"
+        }
+      ]
     }
   ]
 }

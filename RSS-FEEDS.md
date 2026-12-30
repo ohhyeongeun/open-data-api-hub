@@ -1,8 +1,8 @@
 # 금융·경제 RSS/Atom 피드
 
-[90개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
+[152개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
 
-**개인 API 키 없이 읽는 공식 피드 90개**를 등록했습니다. 아시아·유럽·아프리카·북미·남미·오세아니아와 국제기구의 **발표 메타데이터 86개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
+**개인 API 키 없이 읽는 공식 피드 152개**를 등록했습니다. 아시아·유럽·아프리카·북미·남미·오세아니아와 국제기구의 **발표 메타데이터 148개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
 
 등록 범위: 뉴욕연은 공개시장운영 피드는 조사 당시 HTTP 503을 반환해 참고 항목으로 남겼으며 활성 목록과 OPML에서 제외했습니다. **KDI Economic Bulletin은 HTTP 200이어도 RSS/Atom이 아닌 자체 `<response>` XML**이어서 이번 일반 피드 목록에 포함하지 않았습니다. 구체적인 근거는 [등록 정보](financial_feeds.json)에 있습니다.
 
@@ -14,7 +14,7 @@
 2. 사용하는 RSS 리더의 가져오기 기능에서 OPML/XML 파일을 선택합니다.
 3. 필요한 기관만 남기거나, 아래 표의 공식 피드 주소를 개별 구독합니다.
 
-OPML에는 활성 피드 **90개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
+OPML에는 활성 피드 **152개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
 
 ### CLI에서 바로 실행
 
@@ -37,9 +37,9 @@ python datahub.py rss-rates ecb-fx-usd
 python datahub.py rss-rates boc-fx
 ```
 
-`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 90개에 접근할 수 있습니다.
+`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 152개에 접근할 수 있습니다.
 
-## 2. 최초 등록 피드 21개 (추가 목록은 7~9절)
+## 2. 최초 등록 피드 21개 (추가 목록은 7~10절)
 
 아래 피드는 모두 **개인 키·로그인 설정 없이** 조회하도록 등록돼 있습니다. 구독 열은 실제 공식 RSS/Atom 주소로 연결됩니다. 분류 문자열은 `feeds --category`에서 그대로 사용할 수 있습니다. 점검 행 수는 **2026-12-28 15:33:35 KST에 갱신한 최종 RSS 검사 보고서** 기준입니다. 발표·일정은 `--limit 3`, 환율은 현재 피드 전체를 조회했으며 제공자가 담은 전체 항목 수와는 다를 수 있습니다.
 
@@ -311,3 +311,72 @@ python datahub.py finance-rss bok-press --limit 3
 | `sofi-ir` | US | `banking` | [소파이 투자자 공지](https://investors.sofi.com/rss/pressrelease.aspx) |
 | `block-ir` | US | `payments` | [블록 투자자 공지](https://investors.block.xyz/rss/pressrelease.aspx) |
 | `statestreet-ir` | US | `asset` | [스테이트 스트리트 투자자 공지](https://investors.statestreet.com/rss/pressrelease.aspx) |
+
+## 10. 거래소·청산기관·금융회사 및 감독기관 62개 추가
+
+2026-12-30에 62개 피드에서 최대 3건씩 총 184건을 확인했습니다. 이전 90개는 개별 점검일을 유지합니다. 회사별 공시는 [DART 별도 구독 파일](dart_companies.opml)과 [기관 조회 안내](INSTITUTIONS.md)를 참고하세요.
+
+| ID | 지역 | 분류 | 기관 안내 | RSS |
+|---|---|---|---|---|
+| `bbk-auctions` | DE | market_operations | [독일연방은행 국채 입찰 공지](https://www.bundesbank.de/en/homepage/rss) | [구독](https://www.bundesbank.de/service/rss/en/951438/feed.rss) |
+| `jpx-markets` | JP | exchange | [일본거래소 시장 공지](https://www.jpx.co.jp/english/rss/index.html) | [구독](https://www.jpx.co.jp/english/rss/markets_news.xml) |
+| `jpx-news` | JP | exchange | [일본거래소 보도자료](https://www.jpx.co.jp/english/rss/index.html) | [구독](https://www.jpx.co.jp/english/rss/jpx-news.xml) |
+| `jpx-halts` | JP | exchange | [일본거래소 주식 거래정지](https://www.jpx.co.jp/english/rss/index.html) | [구독](https://www.jpx.co.jp/english/rss/equities-suspended.xml) |
+| `jpx-updates` | JP | exchange | [일본거래소 규정·통계 업데이트](https://www.jpx.co.jp/english/rss/index.html) | [구독](https://www.jpx.co.jp/english/rss/site-updates.xml) |
+| `hkex-regulatory` | HK | regulatory | [홍콩거래소 감독 공지](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements?sc_lang=en) |
+| `hkex-market` | HK | exchange | [홍콩거래소 시장 참여자 안내](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/market-communications?sc_lang=en) |
+| `hkex-sehk-rules` | HK | regulatory | [홍콩 증권거래 규정](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK?sc_lang=en) |
+| `hkex-hkscc-rules` | HK | clearing | [홍콩 증권결제 규정](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKSCC?sc_lang=en) |
+| `hkex-seoch-rules` | HK | clearing | [홍콩 옵션청산 규정](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH?sc_lang=en) |
+| `hkex-otc-rules` | HK | clearing | [홍콩 장외청산 규정](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear?sc_lang=en) |
+| `hkex-sehk` | HK | exchange | [홍콩 증권거래소 참가자 회람](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited?sc_lang=en) |
+| `hkex-hkfe` | HK | futures | [홍콩 선물거래소 참가자 회람](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Futures-Exchange-Limited?sc_lang=en) |
+| `hkex-hkscc` | HK | clearing | [홍콩 증권결제회사 회람](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Securities-Clearing-Company-Limited?sc_lang=en) |
+| `hkex-hkcc` | HK | clearing | [홍콩 선물청산회사 회람](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/HKFE-Clearing-Corporation-Limited?sc_lang=en) |
+| `hkex-seoch` | HK | clearing | [홍콩 옵션청산회사 회람](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited?sc_lang=en) |
+| `hkex-otc` | HK | clearing | [홍콩 장외청산 회원사 회람](https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en) | [구독](https://www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited?sc_lang=en) |
+| `bis-management` | international | speeches | [BIS 경영진 연설](https://www.bis.org/rss/) | [구독](https://www.bis.org/doclist/mgmtspeeches.rss) |
+| `boe-knowledge` | GB | education | [영란은행 경제 해설](https://www.bankofengland.co.uk/rss) | [구독](https://www.bankofengland.co.uk/rss/knowledgebank) |
+| `boe-publications` | GB | research | [영란은행 발간물](https://www.bankofengland.co.uk/rss) | [구독](https://www.bankofengland.co.uk/rss/publications) |
+| `finma-sanctions` | CH | regulatory | [스위스 금융감독청 국제제재](https://www.finma.ch/en/rss/) | [구독](https://www.finma.ch/en/rss/sanktionen/) |
+| `tokio-releases` | JP | insurance | [도쿄해상홀딩스 보도자료](https://www.tokiomarinehd.com/en/rss/) | [구독](https://www.tokiomarinehd.com/en/feed/release.xml) |
+| `tokio-topics` | JP | insurance | [도쿄해상홀딩스 주요 소식](https://www.tokiomarinehd.com/en/rss/) | [구독](https://www.tokiomarinehd.com/en/feed/news.xml) |
+| `tokio-ir` | JP | insurance | [도쿄해상홀딩스 투자자 공지](https://www.tokiomarinehd.com/en/rss/) | [구독](https://www.tokiomarinehd.com/en/feed/ir_release.xml) |
+| `hk-sfc-releases` | HK | securities | [홍콩 증권선물위원회 보도자료](https://www.sfc.hk/en/RSS-Feeds) | [구독](https://www.sfc.hk/en/RSS-Feeds/Press-releases) |
+| `hk-sfc-circulars` | HK | securities | [홍콩 증권선물위원회 회람](https://www.sfc.hk/en/RSS-Feeds) | [구독](https://www.sfc.hk/en/RSS-Feeds/Circulars) |
+| `hk-sfc-consultations` | HK | regulatory | [홍콩 증권선물위원회 의견수렴·결론](https://www.sfc.hk/en/RSS-Feeds) | [구독](https://www.sfc.hk/en/RSS-Feeds/Consultations-and-Conclusions) |
+| `norges-circulars` | NO | regulatory | [노르웨이 중앙은행 회람](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Circulars---Norges-Bank/) |
+| `norges-stability` | NO | stability | [노르웨이 금융안정보고서](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Financial-Stability-report---Norges-Bank/) |
+| `norges-policy` | NO | monetary_policy | [노르웨이 통화정책보고서](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Norges-Bank-Monetary-Policy-Report-with-financial-stability-assessment/) |
+| `norges-balance` | NO | statistics | [노르웨이 중앙은행 월간 대차대조표](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Monthly-balance---Norges-Bank/) |
+| `norges-papers` | NO | research | [노르웨이 중앙은행 연구자료](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Norges-Bank-Papers/) |
+| `norges-system` | NO | stability | [노르웨이 금융시스템 보고서](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Norways-financial-system/) |
+| `norges-press` | NO | press | [노르웨이 중앙은행 보도자료](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/) |
+| `norges-regions` | NO | research | [노르웨이 지역경제 보고서](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Regional-network-reports---Norges-Bank/) |
+| `norges-speeches` | NO | speeches | [노르웨이 중앙은행 연설](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Speeches---Norges-Bank/) |
+| `norges-memo` | NO | research | [노르웨이 중앙은행 직원 연구노트](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Staff-Memo---Norges-Bank/) |
+| `norges-loans` | NO | credit | [노르웨이 은행 대출 설문](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Norges-Banks-Survey-of-Bank-Lending/) |
+| `norges-working` | NO | research | [노르웨이 중앙은행 연구논문](https://www.norges-bank.no/en/rss-feeds/) | [구독](https://www.norges-bank.no/en/rss-feeds/Working-papers---Norges-Bank/) |
+| `snb-latest` | CH | news | [스위스 국립은행 새 소식](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/news) |
+| `snb-press` | CH | press | [스위스 국립은행 보도자료](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/pressrel) |
+| `snb-speeches` | CH | speeches | [스위스 국립은행 연설](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/speeches) |
+| `snb-interviews` | CH | speeches | [스위스 국립은행 인터뷰](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/interviews) |
+| `snb-policy` | CH | monetary_policy | [스위스 통화정책](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/mopo) |
+| `snb-quarterly` | CH | research | [스위스 국립은행 분기보](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/quartbul) |
+| `snb-stats` | CH | statistics | [스위스 국립은행 통계 발간물](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/statistics) |
+| `snb-annual` | CH | research | [스위스 국립은행 연차보고서](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/annrep) |
+| `snb-research` | CH | research | [스위스 국립은행 연구보고서](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/researchreports) |
+| `snb-papers` | CH | research | [스위스 국립은행 연구논문](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/papers) |
+| `snb-adhoc` | CH | press | [스위스 국립은행 수시공시](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/adhoc) |
+| `snb-cycle` | CH | research | [스위스 경기동향](https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds) | [구독](https://www.snb.ch/public/rss/en/buscycletrends) |
+| `cbc-english` | TW | press | [대만 중앙은행 영문 보도자료](https://www.cbc.gov.tw/en/mp-2.html) | [구독](https://www.cbc.gov.tw/en/rss-448-2.xml) |
+| `ameriprise-ir` | US | asset | [아메리프라이즈 금융그룹 투자자 공지](https://ir.ameriprise.com/) | [구독](https://ir.ameriprise.com/rss/pressrelease.aspx) |
+| `westernunion-ir` | US | payments | [웨스턴유니언 송금·결제 공지](https://ir.westernunion.com/) | [구독](https://ir.westernunion.com/rss/pressrelease.aspx) |
+| `public-storage-ir` | US | reit | [퍼블릭 스토리지 리츠 공지](https://investors.publicstorage.com/) | [구독](https://investors.publicstorage.com/rss/pressrelease.aspx) |
+| `cma-ug-news` | UG | securities | [우간다 자본시장감독청](https://cmauganda.co.ug/) | [구독](https://cmauganda.co.ug/feed/) |
+| `cbe-news` | SZ | policy | [에스와티니 중앙은행](https://www.centralbank.org.sz/) | [구독](https://www.centralbank.org.sz/feed/) |
+| `boj-jm-news` | JM | monetary_policy | [자메이카 중앙은행](https://boj.org.jm/) | [구독](https://boj.org.jm/feed/) |
+| `icnz-news` | NZ | insurance | [뉴질랜드 보험협회](https://www.icnz.org.nz/) | [구독](https://www.icnz.org.nz/feed/) |
+| `aba-news` | AU | banking | [호주 은행협회](https://www.ausbanking.org.au/) | [구독](https://www.ausbanking.org.au/feed/) |
+| `ibfed-news` | international | banking | [국제은행연맹](https://www.ibfed.org.uk/) | [구독](https://www.ibfed.org.uk/feed/) |
+| `pse-news` | PH | exchange | [필리핀 증권거래소](https://www.pse.com.ph/) | [구독](https://www.pse.com.ph/feed/) |

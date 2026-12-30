@@ -92,6 +92,6 @@ class InstitutionTests(unittest.TestCase):
         self.assertNotIn("synthetic_token", self.invoke("kr-fsc-sector life 202609", dict(response=response), fail=True))
 
     def test_optional_subscriptions(self):
-        urls = {x["url"] for x in institutions.directory()["companies"] if x["market"] == "KR"}
+        urls = {x["url"] for x in institutions.directory()["companies"] if x.get("rss_status") == "verified_live"}
         tree = ET.parse(datahub.ROOT / "dart_companies.opml")
         self.assertEqual(urls, {x.attrib["xmlUrl"] for x in tree.findall(".//outline[@xmlUrl]")})

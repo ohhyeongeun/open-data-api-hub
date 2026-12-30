@@ -1918,6 +1918,39 @@
       "origin": null,
       "docs": "https://www.data.go.kr/data/15060603/openapi.do",
       "note": "금융감독원_공시정보_고유번호"
+    },
+    {
+      "id": "open-finance",
+      "area": "international",
+      "category": "directory",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://data.directory.openbanking.org.uk/participants",
+      "note": "영국·브라질·아랍에미리트 오픈금융 등록부"
+    },
+    {
+      "id": "ar-deposits",
+      "area": "AR",
+      "category": "rates",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.bcra.gob.ar/apis-banco-central/",
+      "note": "아르헨티나 중앙은행 정기예금 공시"
+    },
+    {
+      "id": "fdic-failures",
+      "area": "US",
+      "category": "banking",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://api.fdic.gov/banks/docs/",
+      "note": "미국 예금보험공사 은행 파산기록"
     }
   ],
   "financial_feed_catalog": "financial_feeds.json"

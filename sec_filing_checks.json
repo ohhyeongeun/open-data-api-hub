@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "provider": "sec-edgar-api",
+  "scope": "Recent submissions, up to 3 per ticker, declared user agent. Contact excluded. NMR initially hit a connection error and JPM exceeded the old 4 MiB limit. Both rechecks succeeded.",
+  "results": [
+    {
+      "ticker": "SCHW",
+      "rows": 3,
+      "latest": "2026-12-10",
+      "checked_at": "2026-12-30T12:55:20+00:00"
+    },
+    {
+      "ticker": "CB",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:55:21+00:00"
+    },
+    {
+      "ticker": "NMR",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:56:01+00:00"
+    },
+    {
+      "ticker": "KB",
+      "rows": 3,
+      "latest": "2026-12-16",
+      "checked_at": "2026-12-30T12:56:02+00:00"
+    },
+    {
+      "ticker": "BLK",
+      "rows": 3,
+      "latest": "2026-12-09",
+      "checked_at": "2026-12-30T12:56:03+00:00"
+    },
+    {
+      "ticker": "IBKR",
+      "rows": 3,
+      "latest": "2026-12-02",
+      "checked_at": "2026-12-30T12:56:03+00:00"
+    },
+    {
+      "ticker": "AIG",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:56:04+00:00"
+    },
+    {
+      "ticker": "V",
+      "rows": 3,
+      "latest": "2026-12-14",
+      "checked_at": "2026-12-30T12:56:05+00:00"
+    },
+    {
+      "ticker": "ICE",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:56:06+00:00"
+    },
+    {
+      "ticker": "SPG",
+      "rows": 3,
+      "latest": "2026-12-03",
+      "checked_at": "2026-12-30T12:56:07+00:00"
+    },
+    {
+      "ticker": "HOOD",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:56:08+00:00"
+    },
+    {
+      "ticker": "RJF",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:56:09+00:00"
+    },
+    {
+      "ticker": "LPLA",
+      "rows": 3,
+      "latest": "2026-12-11",
+      "checked_at": "2026-12-30T12:56:10+00:00"
+    },
+    {
+      "ticker": "SF",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:56:10+00:00"
+    },
+    {
+      "ticker": "JEF",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:56:11+00:00"
+    },
+    {
+      "ticker": "MS",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:56:12+00:00"
+    },
+    {
+      "ticker": "GS",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:56:13+00:00"
+    },
+    {
+      "ticker": "UBS",
+      "rows": 3,
+      "latest": "2026-11-10",
+      "checked_at": "2026-12-30T12:56:15+00:00"
+    },
+    {
+      "ticker": "TIGR",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:56:16+00:00"
+    },
+    {
+      "ticker": "FUTU",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:56:17+00:00"
+    },
+    {
+      "ticker": "MFC",
+      "rows": 3,
+      "latest": "2026-11-16",
+      "checked_at": "2026-12-30T12:56:18+00:00"
+    },
+    {
+      "ticker": "SLF",
+      "rows": 3,
+      "latest": "2026-12-08",
+      "checked_at": "2026-12-30T12:56:19+00:00"
+    },
+    {
+      "ticker": "MET",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:56:20+00:00"
+    },
+    {
+      "ticker": "PRU",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:56:21+00:00"
+    },
+    {
+      "ticker": "AFL",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:56:22+00:00"
+    },
+    {
+      "ticker": "ALL",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:56:23+00:00"
+    },
+    {
+      "ticker": "TRV",
+      "rows": 3,
+      "latest": "2026-11-10",
+      "checked_at": "2026-12-30T12:56:24+00:00"
+    },
+    {
+      "ticker": "PGR",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:56:25+00:00"
+    },
+    {
+      "ticker": "HIG",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:56:26+00:00"
+    },
+    {
+      "ticker": "ACGL",
+      "rows": 3,
+      "latest": "2026-12-11",
+      "checked_at": "2026-12-30T12:56:27+00:00"
+    },
+    {
+      "ticker": "RNR",
+      "rows": 3,
+      "latest": "2026-11-19",
+      "checked_at": "2026-12-30T12:56:28+00:00"
+    },
+    {
+      "ticker": "EG",
+      "rows": 3,
+      "latest": "2026-11-17",
+      "checked_at": "2026-12-30T12:56:29+00:00"
+    },
+    {
+      "ticker": "BRK-B",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:56:29+00:00"
+    },
+    {
+      "ticker": "AON",
+      "rows": 3,
+      "latest": "2026-12-03",
+      "checked_at": "2026-12-30T12:56:30+00:00"
+    },
+    {
+      "ticker": "AJG",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:56:31+00:00"
+    },
+    {
+      "ticker": "WTW",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:56:32+00:00"
+    },
+    {
+      "ticker": "BRO",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:56:33+00:00"
+    },
+    {
+      "ticker": "PUK",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:56:34+00:00"
+    },
+    {
+      "ticker": "CRBG",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:56:34+00:00"
+    },
+    {
+      "ticker": "GL",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:56:35+00:00"
+    },
+    {
+      "ticker": "LNC",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:56:36+00:00"
+    },
+    {
+      "ticker": "UNM",
+      "rows": 3,
+      "latest": "2026-11-04",
+      "checked_at": "2026-12-30T12:56:37+00:00"
+    },
+    {
+      "ticker": "CNA",
+      "rows": 3,
+      "latest": "2026-12-11",
+      "checked_at": "2026-12-30T12:56:38+00:00"
+    },
+    {
+      "ticker": "AIZ",
+      "rows": 3,
+      "latest": "2026-12-16",
+      "checked_at": "2026-12-30T12:56:39+00:00"
+    },
+    {
+      "ticker": "CINF",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:56:40+00:00"
+    },
+    {
+      "ticker": "MKL",
+      "rows": 3,
+      "latest": "2026-12-04",
+      "checked_at": "2026-12-30T12:56:41+00:00"
+    },
+    {
+      "ticker": "AEG",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:56:42+00:00"
+    },
+    {
+      "ticker": "EQH",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:56:43+00:00"
+    },
+    {
+      "ticker": "BX",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:56:43+00:00"
+    },
+    {
+      "ticker": "KKR",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:56:44+00:00"
+    },
+    {
+      "ticker": "APO",
+      "rows": 3,
+      "latest": "2026-12-11",
+      "checked_at": "2026-12-30T12:56:45+00:00"
+    },
+    {
+      "ticker": "CG",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:56:46+00:00"
+    },
+    {
+      "ticker": "BEN",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:56:47+00:00"
+    },
+    {
+      "ticker": "TROW",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:56:47+00:00"
+    },
+    {
+      "ticker": "IVZ",
+      "rows": 3,
+      "latest": "2026-12-09",
+      "checked_at": "2026-12-30T12:56:48+00:00"
+    },
+    {
+      "ticker": "STT",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:56:49+00:00"
+    },
+    {
+      "ticker": "NTRS",
+      "rows": 3,
+      "latest": "2026-12-16",
+      "checked_at": "2026-12-30T12:56:50+00:00"
+    },
+    {
+      "ticker": "BAM",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:56:51+00:00"
+    },
+    {
+      "ticker": "BN",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:56:52+00:00"
+    },
+    {
+      "ticker": "ARCC",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:56:53+00:00"
+    },
+    {
+      "ticker": "MAIN",
+      "rows": 3,
+      "latest": "2026-12-07",
+      "checked_at": "2026-12-30T12:56:54+00:00"
+    },
+    {
+      "ticker": "O",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:56:54+00:00"
+    },
+    {
+      "ticker": "PLD",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:56:55+00:00"
+    },
+    {
+      "ticker": "AMT",
+      "rows": 3,
+      "latest": "2026-12-04",
+      "checked_at": "2026-12-30T12:56:56+00:00"
+    },
+    {
+      "ticker": "EQIX",
+      "rows": 3,
+      "latest": "2026-12-14",
+      "checked_at": "2026-12-30T12:56:57+00:00"
+    },
+    {
+      "ticker": "AXP",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:56:58+00:00"
+    },
+    {
+      "ticker": "COF",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:56:58+00:00"
+    },
+    {
+      "ticker": "SYF",
+      "rows": 3,
+      "latest": "2026-12-08",
+      "checked_at": "2026-12-30T12:56:59+00:00"
+    },
+    {
+      "ticker": "AFRM",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:57:00+00:00"
+    },
+    {
+      "ticker": "SEZL",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:57:01+00:00"
+    },
+    {
+      "ticker": "CACC",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:57:02+00:00"
+    },
+    {
+      "ticker": "UPST",
+      "rows": 3,
+      "latest": "2026-12-14",
+      "checked_at": "2026-12-30T12:57:03+00:00"
+    },
+    {
+      "ticker": "QFIN",
+      "rows": 3,
+      "latest": "2026-11-24",
+      "checked_at": "2026-12-30T12:57:04+00:00"
+    },
+    {
+      "ticker": "FINV",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:05+00:00"
+    },
+    {
+      "ticker": "LU",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:57:06+00:00"
+    },
+    {
+      "ticker": "IX",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:07+00:00"
+    },
+    {
+      "ticker": "MA",
+      "rows": 3,
+      "latest": "2026-12-04",
+      "checked_at": "2026-12-30T12:57:08+00:00"
+    },
+    {
+      "ticker": "PYPL",
+      "rows": 3,
+      "latest": "2026-12-16",
+      "checked_at": "2026-12-30T12:57:08+00:00"
+    },
+    {
+      "ticker": "XYZ",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:09+00:00"
+    },
+    {
+      "ticker": "FLYW",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:57:10+00:00"
+    },
+    {
+      "ticker": "PAGS",
+      "rows": 3,
+      "latest": "2026-11-16",
+      "checked_at": "2026-12-30T12:57:11+00:00"
+    },
+    {
+      "ticker": "STNE",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:57:12+00:00"
+    },
+    {
+      "ticker": "KSPI",
+      "rows": 3,
+      "latest": "2026-12-21",
+      "checked_at": "2026-12-30T12:57:13+00:00"
+    },
+    {
+      "ticker": "CME",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:57:14+00:00"
+    },
+    {
+      "ticker": "NDAQ",
+      "rows": 3,
+      "latest": "2026-12-11",
+      "checked_at": "2026-12-30T12:57:15+00:00"
+    },
+    {
+      "ticker": "CBOE",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:57:15+00:00"
+    },
+    {
+      "ticker": "MSCI",
+      "rows": 3,
+      "latest": "2026-12-08",
+      "checked_at": "2026-12-30T12:57:16+00:00"
+    },
+    {
+      "ticker": "SPGI",
+      "rows": 3,
+      "latest": "2026-12-03",
+      "checked_at": "2026-12-30T12:57:17+00:00"
+    },
+    {
+      "ticker": "MCO",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:57:18+00:00"
+    },
+    {
+      "ticker": "COIN",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:57:19+00:00"
+    },
+    {
+      "ticker": "MFG",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:57:20+00:00"
+    },
+    {
+      "ticker": "DB",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:57:21+00:00"
+    },
+    {
+      "ticker": "BCS",
+      "rows": 3,
+      "latest": "2026-12-16",
+      "checked_at": "2026-12-30T12:57:22+00:00"
+    },
+    {
+      "ticker": "HSBC",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:23+00:00"
+    },
+    {
+      "ticker": "ING",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:23+00:00"
+    },
+    {
+      "ticker": "SAN",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:57:24+00:00"
+    },
+    {
+      "ticker": "BBVA",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:25+00:00"
+    },
+    {
+      "ticker": "ITUB",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:57:26+00:00"
+    },
+    {
+      "ticker": "BBD",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:57:27+00:00"
+    },
+    {
+      "ticker": "NU",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:28+00:00"
+    },
+    {
+      "ticker": "BAP",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:57:29+00:00"
+    },
+    {
+      "ticker": "CIB",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:30+00:00"
+    },
+    {
+      "ticker": "BMA",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:31+00:00"
+    },
+    {
+      "ticker": "BSAC",
+      "rows": 3,
+      "latest": "2026-12-14",
+      "checked_at": "2026-12-30T12:57:32+00:00"
+    },
+    {
+      "ticker": "BCH",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:33+00:00"
+    },
+    {
+      "ticker": "BNS",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:33+00:00"
+    },
+    {
+      "ticker": "BMO",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:57:34+00:00"
+    },
+    {
+      "ticker": "RY",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:35+00:00"
+    },
+    {
+      "ticker": "TD",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:36+00:00"
+    },
+    {
+      "ticker": "CM",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:37+00:00"
+    },
+    {
+      "ticker": "FHN",
+      "rows": 3,
+      "latest": "2026-12-08",
+      "checked_at": "2026-12-30T12:57:38+00:00"
+    },
+    {
+      "ticker": "HDB",
+      "rows": 3,
+      "latest": "2026-12-22",
+      "checked_at": "2026-12-30T12:57:39+00:00"
+    },
+    {
+      "ticker": "IBN",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:57:40+00:00"
+    },
+    {
+      "ticker": "MUFG",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:40+00:00"
+    },
+    {
+      "ticker": "SMFG",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:57:41+00:00"
+    },
+    {
+      "ticker": "NWG",
+      "rows": 3,
+      "latest": "2026-12-07",
+      "checked_at": "2026-12-30T12:57:42+00:00"
+    },
+    {
+      "ticker": "LYG",
+      "rows": 3,
+      "latest": "2026-12-18",
+      "checked_at": "2026-12-30T12:57:43+00:00"
+    },
+    {
+      "ticker": "BBAR",
+      "rows": 3,
+      "latest": "2026-11-24",
+      "checked_at": "2026-12-30T12:57:44+00:00"
+    },
+    {
+      "ticker": "GGAL",
+      "rows": 3,
+      "latest": "2026-12-04",
+      "checked_at": "2026-12-30T12:57:45+00:00"
+    },
+    {
+      "ticker": "WFC",
+      "rows": 3,
+      "latest": "2026-12-29",
+      "checked_at": "2026-12-30T12:57:49+00:00"
+    },
+    {
+      "ticker": "BAC",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:57:50+00:00"
+    },
+    {
+      "ticker": "C",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:57:51+00:00"
+    },
+    {
+      "ticker": "USB",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:57:52+00:00"
+    },
+    {
+      "ticker": "PNC",
+      "rows": 3,
+      "latest": "2026-12-16",
+      "checked_at": "2026-12-30T12:57:53+00:00"
+    },
+    {
+      "ticker": "TFC",
+      "rows": 3,
+      "latest": "2026-12-17",
+      "checked_at": "2026-12-30T12:57:54+00:00"
+    },
+    {
+      "ticker": "SOFI",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:55+00:00"
+    },
+    {
+      "ticker": "SHG",
+      "rows": 3,
+      "latest": "2026-12-28",
+      "checked_at": "2026-12-30T12:57:55+00:00"
+    },
+    {
+      "ticker": "WF",
+      "rows": 3,
+      "latest": "2026-12-15",
+      "checked_at": "2026-12-30T12:57:56+00:00"
+    },
+    {
+      "ticker": "BANC",
+      "rows": 3,
+      "latest": "2026-12-01",
+      "checked_at": "2026-12-30T12:57:57+00:00"
+    },
+    {
+      "ticker": "BSBR",
+      "rows": 3,
+      "latest": "2026-12-23",
+      "checked_at": "2026-12-30T12:57:58+00:00"
+    },
+    {
+      "ticker": "JPM",
+      "rows": 3,
+      "latest": "2026-12-30",
+      "checked_at": "2026-12-30T12:58:16+00:00"
+    }
+  ],
+  "unverified": []
+}

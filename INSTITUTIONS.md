@@ -1,8 +1,40 @@
 # 세계 금융기관 조회
 
-[기관·브랜드 목록](institutions.json) · [금융위 업권별 신청 링크](fsc_sectors.json) · [검증 피드 90개](financial_feeds.opml) · [DART 선택 구독 55개](dart_companies.opml)
+[기관·브랜드 목록](institutions.json) · [금융위 업권별 신청 링크](fsc_sectors.json) · [검증 피드 152개](financial_feeds.opml) · [DART 검증 구독 20개](dart_companies.opml)
 
 Python 3.10 이상에서 저장소 최상위 폴더를 열고 실행합니다. 모든 명령은 기본 JSON입니다. CSV가 필요하면 `python datahub.py --format csv institutions --market KR`처럼 명령 앞에 형식을 넣으세요.
+
+## 공시 조회 경로와 오류 처리
+
+```sh
+python datahub.py kr-disclosures 00111722 --limit 3
+python datahub.py kr-disclosures 00126256 --via rss
+python datahub.py kr-disclosures 00160144 --via api
+python datahub.py kr-disclosures 00104856 --input list.json
+python datahub.py sec-edgar-api SCHW --prompt-contact --limit 3
+python datahub.py sec-edgar-api CB --input submissions.zip
+```
+
+DART는 [회사별 RSS](dart_companies.opml)를 먼저 읽습니다. 미래에셋증권은 상장사 고유번호 `00111722`를 사용하세요. 이름이 같은 이전 법인의 코드를 사용하면 RSS 미제공으로 표시됩니다. 한화투자증권도 상장사 번호 `00148610`으로 교정했습니다. 삼성생명은 기존 번호에서 공시가 확인됐습니다. 기존에 받은 구독 파일은 새 파일로 교체하세요.
+
+- `rss_status`는 각각 조회 성공(`verified_live`), 공시 없음(`empty`), 미제공(`unsupported`)을 나타냅니다. 별도 OPML은 공시가 확인된 20곳만 담습니다.
+- 자동 모드에서 미제공 회사나 RSS 연결·파싱 실패에는 환경변수 `DART_API_KEY`가 있으면 [OpenDART](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001) 최근 90일의 첫 페이지를 조회합니다. 정상적으로 비어 있는 RSS는 빈 목록을 반환합니다. 회사 불일치 시 처리를 중단합니다. 인증 API 경로는 모의 테스트만 했습니다.
+- SEC는 `--prompt-contact`로 이번 요청에만 사용할 이메일을 입력하거나 아래 설명대로 환경변수를 지정합니다. [공식 SEC API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) 응답 JSON이나 이미 보유한 submissions.zip을 지정하면 네트워크 없이 해당 CIK만 읽습니다. 요청자 연락처는 저장하지 않습니다.
+- 연결 오류에는 최대 한 번만 재시도합니다. HTTP 403·429에 대해 같은 요청을 반복하지 않습니다. SEC는 연락처가 필요해 키 없는 검증 필터에서 제외되며 별도 보고서에 기록됩니다.
+
+## 세계 금융기관과 예금·파산 정보
+
+```sh
+python datahub.py open-finance GB
+python datahub.py open-finance BR --search SICOOB
+python datahub.py open-finance AE
+python datahub.py ar-deposits --bank 7
+python datahub.py fdic-failures --limit 10
+```
+
+- [영국](https://data.directory.openbanking.org.uk/participants) 56개, [브라질](https://data.directory.openbankingbrasil.org.br/participants) 104개, [아랍에미리트](https://data.directory.openfinance.ae/participants) 14개 참여기관 항목을 실조회했습니다. 표시 날짜는 등록부 레코드 생성일입니다. 이 목록은 아래의 정적 식별자 262개와 별개이며 중복이 가능합니다.
+- [아르헨티나 중앙은행](https://www.bcra.gob.ar/apis-banco-central/) 정기예금의 공시일별 최저 유효연이율(%)과 채널·최소일수·최소금액을 반환합니다. 상품 조건별 중복 행이 존재하며 통화는 추정하지 않습니다. 기본 상한은 500건입니다.
+- [FDIC](https://api.fdic.gov/banks/docs/)의 FAILURE 유형에 대해 은행명, 폐쇄일, 인수기관을 반환합니다. 건전성 예측에는 사용하지 않습니다.
 
 ## 기관을 찾고 공시 읽기
 
@@ -19,8 +51,8 @@ python datahub.py gleif-search 삼성생명 --country KR
 
 | 경로 | 수록 범위 | 확인한 내용 |
 |---|---|---|
-| KR | 국내 회사·중앙회 55곳 | [금감원 DART](https://dart.fss.or.kr/)의 회사명과 RSS를 대조했습니다. 최초 17곳에 항목이 있었고 38곳은 비어 있었습니다. CLI 재조회 때 연결이 끊겨 검증 목록과 분리했습니다. |
-| SEC | 미국 제출사 131개 | [공식 티커 파일](https://www.sec.gov/files/company_tickers.json)로 CIK를 연결했습니다. 개별 요청에서 HTTP 403이 발생했고 연락처 설정 후 호출은 미검증입니다. |
+| KR | 국내 회사·중앙회 55곳 | [금감원 DART](https://dart.fss.or.kr/)의 회사명과 RSS를 대조했습니다. 재점검에서 20곳의 공시 53건을 조회했습니다. 8곳은 공시가 비어 있었고 27곳은 RSS 미제공 안내를 반환했습니다. |
+| SEC | 미국 제출사 131개 | [공식 티커 파일](https://www.sec.gov/files/company_tickers.json)로 CIK를 연결했습니다. 연락처 설정 후 131곳에서 393건을 조회했습니다. [종목별 점검 기록](sec_filing_checks.json)을 참고하세요. |
 | AU | 호주 금융 브랜드 76개 | [CDR 등록부](https://www.cdr.gov.au/for-providers/how-find-data-holders-product-data-request-service) 115개 후보 중 첫 페이지에 상품명·분류·변경일·상품 ID가 있는 주소를 수록했습니다. 명시적으로 신협 또는 상호은행임을 식별한 일부 브랜드에만 mutual을 붙였습니다. |
 
 DART는 8자리 고유번호를 사용합니다. 주식 종목코드와 구분하세요. 신협중앙회·새마을금고중앙회·농협중앙회 공시는 개별 지점 자료를 포괄하지 않습니다. 일괄 구독 시 필요한 회사만 선택하고 요청 간격을 두세요. 등록되지 않은 회사도 고유번호로 조회할 수 있습니다.

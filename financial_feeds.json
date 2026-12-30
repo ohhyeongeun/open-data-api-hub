@@ -1964,6 +1964,1246 @@
         "http_status": 200,
         "raw_entries": 10
       }
+    },
+    {
+      "id": "bbk-auctions",
+      "title": "독일연방은행 국채 입찰 공지",
+      "provider": "Deutsche Bundesbank",
+      "region": "DE",
+      "category": "market_operations",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bundesbank.de/service/rss/en/951438/feed.rss",
+      "discovery_url": "https://www.bundesbank.de/en/homepage/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "독일연방은행 국채 입찰 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 3
+      }
+    },
+    {
+      "id": "jpx-markets",
+      "title": "일본거래소 시장 공지",
+      "provider": "Japan Exchange Group",
+      "region": "JP",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jpx.co.jp/english/rss/markets_news.xml",
+      "discovery_url": "https://www.jpx.co.jp/english/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본거래소 시장 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 23
+      }
+    },
+    {
+      "id": "jpx-news",
+      "title": "일본거래소 보도자료",
+      "provider": "Japan Exchange Group",
+      "region": "JP",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jpx.co.jp/english/rss/jpx-news.xml",
+      "discovery_url": "https://www.jpx.co.jp/english/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본거래소 보도자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 4
+      }
+    },
+    {
+      "id": "jpx-halts",
+      "title": "일본거래소 주식 거래정지",
+      "provider": "Japan Exchange Group",
+      "region": "JP",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jpx.co.jp/english/rss/equities-suspended.xml",
+      "discovery_url": "https://www.jpx.co.jp/english/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본거래소 주식 거래정지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 3
+      }
+    },
+    {
+      "id": "jpx-updates",
+      "title": "일본거래소 규정·통계 업데이트",
+      "provider": "Japan Exchange Group",
+      "region": "JP",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jpx.co.jp/english/rss/site-updates.xml",
+      "discovery_url": "https://www.jpx.co.jp/english/rss/index.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본거래소 규정·통계 업데이트의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 41
+      }
+    },
+    {
+      "id": "hkex-regulatory",
+      "title": "홍콩거래소 감독 공지",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/regulatory-announcements?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩거래소 감독 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-market",
+      "title": "홍콩거래소 시장 참여자 안내",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/market-communications?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩거래소 시장 참여자 안내의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-sehk-rules",
+      "title": "홍콩 증권거래 규정",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-Trading-Rules-of-SEHK?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권거래 규정의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 16
+      }
+    },
+    {
+      "id": "hkex-hkscc-rules",
+      "title": "홍콩 증권결제 규정",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-HKSCC?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권결제 규정의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 8
+      }
+    },
+    {
+      "id": "hkex-seoch-rules",
+      "title": "홍콩 옵션청산 규정",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-SEOCH?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 옵션청산 규정의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 4
+      }
+    },
+    {
+      "id": "hkex-otc-rules",
+      "title": "홍콩 장외청산 규정",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/Updates-to-the-Rules-of-OTC-Clear?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 장외청산 규정의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 4
+      }
+    },
+    {
+      "id": "hkex-sehk",
+      "title": "홍콩 증권거래소 참가자 회람",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/The-Stock-Exchange-of-Hong-Kong-Limited?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권거래소 참가자 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-hkfe",
+      "title": "홍콩 선물거래소 참가자 회람",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "futures",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Futures-Exchange-Limited?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 선물거래소 참가자 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-hkscc",
+      "title": "홍콩 증권결제회사 회람",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/Hong-Kong-Securities-Clearing-Company-Limited?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권결제회사 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-hkcc",
+      "title": "홍콩 선물청산회사 회람",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/HKFE-Clearing-Corporation-Limited?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 선물청산회사 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-seoch",
+      "title": "홍콩 옵션청산회사 회람",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/The-SEHK-Options-Clearing-House-Limited?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 옵션청산회사 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "hkex-otc",
+      "title": "홍콩 장외청산 회원사 회람",
+      "provider": "Hong Kong Exchanges and Clearing",
+      "region": "HK",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.hkex.com.hk/Services/RSS-Feeds/OTC-Clearing-Hong-Kong-Limited?sc_lang=en",
+      "discovery_url": "https://www.hkex.com.hk/Services/RSS-Feeds?sc_lang=en",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 장외청산 회원사 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "bis-management",
+      "title": "BIS 경영진 연설",
+      "provider": "Bank for International Settlements",
+      "region": "international",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bis.org/doclist/mgmtspeeches.rss",
+      "discovery_url": "https://www.bis.org/rss/",
+      "format": "rss1",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "BIS 경영진 연설의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "boe-knowledge",
+      "title": "영란은행 경제 해설",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "education",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/knowledgebank",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "영란은행 경제 해설의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "boe-publications",
+      "title": "영란은행 발간물",
+      "provider": "Bank of England",
+      "region": "GB",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankofengland.co.uk/rss/publications",
+      "discovery_url": "https://www.bankofengland.co.uk/rss",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "영란은행 발간물의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "finma-sanctions",
+      "title": "스위스 금융감독청 국제제재",
+      "provider": "FINMA",
+      "region": "CH",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.finma.ch/en/rss/sanktionen/",
+      "discovery_url": "https://www.finma.ch/en/rss/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 금융감독청 국제제재의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 50
+      }
+    },
+    {
+      "id": "tokio-releases",
+      "title": "도쿄해상홀딩스 보도자료",
+      "provider": "Tokio Marine Holdings",
+      "region": "JP",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.tokiomarinehd.com/en/feed/release.xml",
+      "discovery_url": "https://www.tokiomarinehd.com/en/rss/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "도쿄해상홀딩스 보도자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "tokio-topics",
+      "title": "도쿄해상홀딩스 주요 소식",
+      "provider": "Tokio Marine Holdings",
+      "region": "JP",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.tokiomarinehd.com/en/feed/news.xml",
+      "discovery_url": "https://www.tokiomarinehd.com/en/rss/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "도쿄해상홀딩스 주요 소식의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "tokio-ir",
+      "title": "도쿄해상홀딩스 투자자 공지",
+      "provider": "Tokio Marine Holdings",
+      "region": "JP",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.tokiomarinehd.com/en/feed/ir_release.xml",
+      "discovery_url": "https://www.tokiomarinehd.com/en/rss/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "도쿄해상홀딩스 투자자 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "hk-sfc-releases",
+      "title": "홍콩 증권선물위원회 보도자료",
+      "provider": "Securities and Futures Commission",
+      "region": "HK",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.sfc.hk/en/RSS-Feeds/Press-releases",
+      "discovery_url": "https://www.sfc.hk/en/RSS-Feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권선물위원회 보도자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 7
+      }
+    },
+    {
+      "id": "hk-sfc-circulars",
+      "title": "홍콩 증권선물위원회 회람",
+      "provider": "Securities and Futures Commission",
+      "region": "HK",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.sfc.hk/en/RSS-Feeds/Circulars",
+      "discovery_url": "https://www.sfc.hk/en/RSS-Feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권선물위원회 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "hk-sfc-consultations",
+      "title": "홍콩 증권선물위원회 의견수렴·결론",
+      "provider": "Securities and Futures Commission",
+      "region": "HK",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.sfc.hk/en/RSS-Feeds/Consultations-and-Conclusions",
+      "discovery_url": "https://www.sfc.hk/en/RSS-Feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 증권선물위원회 의견수렴·결론의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-circulars",
+      "title": "노르웨이 중앙은행 회람",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Circulars---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 회람의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-stability",
+      "title": "노르웨이 금융안정보고서",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "stability",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Financial-Stability-report---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 금융안정보고서의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-policy",
+      "title": "노르웨이 통화정책보고서",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Norges-Bank-Monetary-Policy-Report-with-financial-stability-assessment/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 통화정책보고서의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-balance",
+      "title": "노르웨이 중앙은행 월간 대차대조표",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Monthly-balance---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 월간 대차대조표의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-papers",
+      "title": "노르웨이 중앙은행 연구자료",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Norges-Bank-Papers/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 연구자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-system",
+      "title": "노르웨이 금융시스템 보고서",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "stability",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Norways-financial-system/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 금융시스템 보고서의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-press",
+      "title": "노르웨이 중앙은행 보도자료",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 보도자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-regions",
+      "title": "노르웨이 지역경제 보고서",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Regional-network-reports---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 지역경제 보고서의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-speeches",
+      "title": "노르웨이 중앙은행 연설",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Speeches---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 연설의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-memo",
+      "title": "노르웨이 중앙은행 직원 연구노트",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Staff-Memo---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 직원 연구노트의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-loans",
+      "title": "노르웨이 은행 대출 설문",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "credit",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Norges-Banks-Survey-of-Bank-Lending/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 은행 대출 설문의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "norges-working",
+      "title": "노르웨이 중앙은행 연구논문",
+      "provider": "Norges Bank",
+      "region": "NO",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.norges-bank.no/en/rss-feeds/Working-papers---Norges-Bank/",
+      "discovery_url": "https://www.norges-bank.no/en/rss-feeds/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "노르웨이 중앙은행 연구논문의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "snb-latest",
+      "title": "스위스 국립은행 새 소식",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/news",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 새 소식의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "snb-press",
+      "title": "스위스 국립은행 보도자료",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/pressrel",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 보도자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "snb-speeches",
+      "title": "스위스 국립은행 연설",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/speeches",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 연설의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "snb-interviews",
+      "title": "스위스 국립은행 인터뷰",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/interviews",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 인터뷰의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 7
+      }
+    },
+    {
+      "id": "snb-policy",
+      "title": "스위스 통화정책",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/mopo",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 통화정책의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 17
+      }
+    },
+    {
+      "id": "snb-quarterly",
+      "title": "스위스 국립은행 분기보",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/quartbul",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 분기보의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 4
+      }
+    },
+    {
+      "id": "snb-stats",
+      "title": "스위스 국립은행 통계 발간물",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "statistics",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/statistics",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 통계 발간물의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 300
+      }
+    },
+    {
+      "id": "snb-annual",
+      "title": "스위스 국립은행 연차보고서",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/annrep",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 연차보고서의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 2
+      }
+    },
+    {
+      "id": "snb-research",
+      "title": "스위스 국립은행 연구보고서",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/researchreports",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 연구보고서의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 2
+      }
+    },
+    {
+      "id": "snb-papers",
+      "title": "스위스 국립은행 연구논문",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/papers",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 연구논문의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 20
+      }
+    },
+    {
+      "id": "snb-adhoc",
+      "title": "스위스 국립은행 수시공시",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/adhoc",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 국립은행 수시공시의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 35
+      }
+    },
+    {
+      "id": "snb-cycle",
+      "title": "스위스 경기동향",
+      "provider": "Swiss National Bank",
+      "region": "CH",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.snb.ch/public/rss/en/buscycletrends",
+      "discovery_url": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스위스 경기동향의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 4
+      }
+    },
+    {
+      "id": "cbc-english",
+      "title": "대만 중앙은행 영문 보도자료",
+      "provider": "Central Bank of the Republic of China (Taiwan)",
+      "region": "TW",
+      "category": "press",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.cbc.gov.tw/en/rss-448-2.xml",
+      "discovery_url": "https://www.cbc.gov.tw/en/mp-2.html",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "대만 중앙은행 영문 보도자료의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 200
+      }
+    },
+    {
+      "id": "ameriprise-ir",
+      "title": "아메리프라이즈 금융그룹 투자자 공지",
+      "provider": "Ameriprise Financial",
+      "region": "US",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.ameriprise.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.ameriprise.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아메리프라이즈 금융그룹 투자자 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "westernunion-ir",
+      "title": "웨스턴유니언 송금·결제 공지",
+      "provider": "Western Union",
+      "region": "US",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://ir.westernunion.com/rss/pressrelease.aspx",
+      "discovery_url": "https://ir.westernunion.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "웨스턴유니언 송금·결제 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "public-storage-ir",
+      "title": "퍼블릭 스토리지 리츠 공지",
+      "provider": "Public Storage",
+      "region": "US",
+      "category": "reit",
+      "data_kind": "release_metadata",
+      "feed_url": "https://investors.publicstorage.com/rss/pressrelease.aspx",
+      "discovery_url": "https://investors.publicstorage.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "퍼블릭 스토리지 리츠 공지의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cma-ug-news",
+      "title": "우간다 자본시장감독청",
+      "provider": "CMA Uganda",
+      "region": "UG",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://cmauganda.co.ug/feed/",
+      "discovery_url": "https://cmauganda.co.ug/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "우간다 자본시장감독청의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cbe-news",
+      "title": "에스와티니 중앙은행",
+      "provider": "Central Bank of Eswatini",
+      "region": "SZ",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.centralbank.org.sz/feed/",
+      "discovery_url": "https://www.centralbank.org.sz/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "에스와티니 중앙은행의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "boj-jm-news",
+      "title": "자메이카 중앙은행",
+      "provider": "Bank of Jamaica",
+      "region": "JM",
+      "category": "monetary_policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://boj.org.jm/feed/",
+      "discovery_url": "https://boj.org.jm/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "자메이카 중앙은행의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "icnz-news",
+      "title": "뉴질랜드 보험협회",
+      "provider": "Insurance Council of New Zealand",
+      "region": "NZ",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.icnz.org.nz/feed/",
+      "discovery_url": "https://www.icnz.org.nz/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "뉴질랜드 보험협회의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "aba-news",
+      "title": "호주 은행협회",
+      "provider": "Australian Banking Association",
+      "region": "AU",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ausbanking.org.au/feed/",
+      "discovery_url": "https://www.ausbanking.org.au/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "호주 은행협회의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "ibfed-news",
+      "title": "국제은행연맹",
+      "provider": "International Banking Federation",
+      "region": "international",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ibfed.org.uk/feed/",
+      "discovery_url": "https://www.ibfed.org.uk/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "국제은행연맹의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "pse-news",
+      "title": "필리핀 증권거래소",
+      "provider": "Philippine Stock Exchange",
+      "region": "PH",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.pse.com.ph/feed/",
+      "discovery_url": "https://www.pse.com.ph/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "필리핀 증권거래소의 발표 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
     }
   ],
   "excluded_candidates": [
