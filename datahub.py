@@ -611,8 +611,21 @@ def rss_rates(a, fetch, raw):
     except FeedError as exc:
         raise DataError(str(exc)) from None
 
+
+def fdic_bankfind(a, fetch):
+    from fsc_clients import fdic_bankfind as _fdic_bankfind
+    return _fdic_bankfind(a, fetch, DataError=DataError, period=period, row=row)
+
+def bundesbank_sdmx(a, fetch, raw):
+    from fsc_clients import bundesbank_sdmx as _bundesbank_sdmx
+    return _bundesbank_sdmx(a, fetch, raw, DataError=DataError, period=period, days=days, row=row)
+
+def bnm_open_api(a, fetch):
+    from fsc_clients import bnm_open_api as _bnm_open_api
+    return _bnm_open_api(a, fetch, DataError=DataError, period=period, row=row)
+
 RAW_HANDLERS = {f.__name__.replace("_","-"):f for f in
-                (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news,finance_rss,rss_rates)}
+                (bis,ecb,norges,rba,ecb_yield,jgb,us_yield,waedge_news,finance_rss,rss_rates,bundesbank_sdmx)}
 
 HARDWARE_SERIES = {
     "computers": ("PCU334111334111","electronic computer manufacturing"),
@@ -897,7 +910,7 @@ HANDLERS = {f.__name__:f for f in (worldbank,bls,nyfed,binance,ecos,dart,fred,bo
 HANDLERS.update(RAW_HANDLERS)
 HANDLERS.update({"kr-stocks":kr_stocks,"sovereign":sovereign,"sovereign-events":sovereign_events})
 HANDLERS.update({f.__name__.replace("_","-"):f for f in (hardware_ppi,azure_gpu,deribit,cftc_cot,eia_oil,twelve_equity)})
-HANDLERS.update({f.__name__.replace("_", "-"):f for f in (waisod_security,waisod_prices,waisod_financials)})
+HANDLERS.update({f.__name__.replace("_", "-"):f for f in (waisod_security,waisod_prices,waisod_financials,fdic_bankfind,bnm_open_api)})
 FIELDS = ("source","series","period","value","unit","metadata")
 
 def _probe_evidence(report):
@@ -1075,6 +1088,23 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             p.add_argument("--event-type",choices=("payment_suspension_announced",
                 "staff_agreement_announced","program_approved","disbursement_available",
                 "disbursement_recorded","restructuring_agreement_announced"))
+        elif provider == "fdic-bankfind":
+            p.add_argument("dataset", choices=("institutions", "financials"))
+            p.add_argument("--cert", help="FDIC certificate number (required for financials)")
+            p.add_argument("--metric", choices=("ASSET", "DEP", "NETINC", "ROA", "ROE"), default="ASSET")
+            p.add_argument("--state", help="2-letter US state code filter for institutions")
+            p.add_argument("--limit", type=int, default=10)
+        elif provider == "bundesbank-sdmx":
+            p.add_argument("flow", help="Bundesbank dataflow ID, e.g. BBSSY")
+            p.add_argument("key", help="SDMX series key, e.g. D.REN.EUR.A630.000000WT1010.A")
+            p.add_argument("start", help="Start date YYYY-MM-DD")
+            p.add_argument("end", help="End date YYYY-MM-DD")
+        elif provider == "bnm-open-api":
+            p.add_argument("dataset", choices=("opr", "fx"))
+            p.add_argument("--year", type=int, help="Calendar year for OPR history")
+            p.add_argument("--currency", help="3-letter ISO currency code for FX, e.g. USD")
+            p.add_argument("--rate-type", choices=("middle", "buying", "selling"), default="middle")
+            p.add_argument("--session", choices=("0900", "1130", "1200", "1700"), help="BNM FX session")
         elif provider == "kosis":
             p.add_argument("user_stats_id")
             p.add_argument("frequency",choices=("Y","Q","M"))
