@@ -105,3 +105,20 @@
 | `fsa-jp-news` | JP | [링크](https://www.fsa.go.jp/fsaEnNewsList_rss2.xml) | HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다. |
 | `msit-photo` | KR | [링크](https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=87) | HTTP 200 XML 응답을 확인했으나, 항목에 CLI 표준 날짜 메타데이터(pubDate/dc:date/updated)가 없거나 비표준 형식이어서 참고 항목으로 분류하고 OPML에서 제외했습니다. |
 | `fsc-press` | KR | [링크](https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111) | 금융위원회 공식 RSS 안내에서 확인했으나 2026-12-30 점검 시 HTTP 503을 반환해 OPML 구독 목록에서 제외했습니다. |
+
+## 4. 실행 가능한 무인증 CLI 클라이언트 (3종 구현 완료)
+
+신규 등록한 해외 감독기관 API 중 인증키 없이 바로 조회 가능한 3개 API를 `fsc_clients.py` 및 `datahub.py`에 CLI 클라이언트로 구현하고 `check_access.py --live` 실호출 검증을 마쳤습니다.
+
+```sh
+# 1) 미국 FDIC BankFind: 자산 상위 은행 목록 / 특정 은행(CERT) 분기별 재무
+python datahub.py fdic-bankfind institutions --limit 5
+python datahub.py fdic-bankfind financials --cert 3510 --metric ROE --limit 4
+
+# 2) 독일 연방은행(Bundesbank) SDMX-CSV: 10년물 국채(Bund) 일별 기준수익률
+python datahub.py bundesbank-sdmx BBSSY D.REN.EUR.A630.000000WT1010.A 2026-12-15 2026-12-23
+
+# 3) 말레이시아 중앙은행(BNM) Open API: 기준금리(OPR) / MYR 기준환율
+python datahub.py bnm-open-api opr --year 2026
+python datahub.py bnm-open-api fx --currency USD
+```
