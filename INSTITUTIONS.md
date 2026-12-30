@@ -1,8 +1,39 @@
 # 세계 금융기관 조회
 
-[기관·브랜드 목록](institutions.json) · [금융위 업권별 신청 링크](fsc_sectors.json) · [검증 피드 152개](financial_feeds.opml) · [DART 검증 구독 20개](dart_companies.opml)
+[기관·브랜드 목록](institutions.json) · [금융위 업권별 신청 링크](fsc_sectors.json) · [검증 피드 195개](financial_feeds.opml) · [DART 검증 구독 20개](dart_companies.opml)
 
 Python 3.10 이상에서 저장소 최상위 폴더를 열고 실행합니다. 모든 명령은 기본 JSON입니다. CSV가 필요하면 `python datahub.py --format csv institutions --market KR`처럼 명령 앞에 형식을 넣으세요.
+
+## RSS 미제공 27곳 조회
+
+아래 첫 명령은 `DART_API_KEY`가 설정되면 [OpenDART 공시검색 API](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001)를 호출합니다. 키가 없으면 [금감원 DART 공시통합검색](https://dart.fss.or.kr/dsab007/main.do) 결과 표를 읽고 고유번호와 접수일을 대조합니다. 두 번째 명령은 [발급받은 인증키](https://opendart.fss.or.kr/uss/umt/EgovMberInsertView.do)를 대화형 터미널에서 한 번 입력해 API로만 조회합니다. 인증 실패나 한도 초과를 빈 결과로 처리하지 않습니다.
+
+```sh
+python datahub.py kr-disclosures non-rss --days 365 --limit 3
+python datahub.py kr-disclosures non-rss --prompt-key --days 365 --limit 3
+python datahub.py kr-disclosures 00307897 --via public --days 365
+python datahub.py kr-disclosures 00332565 --via api --days 365
+python datahub.py --format rss kr-disclosures non-rss --days 365 --limit 3 > dart-latest.xml
+```
+
+- `--via public`은 공식 웹 검색만, `--via api`는 키를 사용하는 API만 호출합니다. 공개 검색은 등록된 고유번호에 한정합니다. 사이트의 표 형식이 변경되면 분석을 중단할 수 있습니다.
+- `--days`는 한국시간 오늘을 포함한 1~365일이며 기본 90일입니다. `--limit`은 회사별 1~100건이며 기본 20건입니다. 첫 페이지를 반환하며 전체 이력 수집을 보장하지 않습니다. 회사 사이에 1.2초 간격을 둡니다.
+- 일괄 조회 JSON·CSV의 `metadata.via`는 opendart 또는 dart-public입니다. 공시가 없으면 `status=empty`와 점검일을 반환합니다. RSS 내보내기는 공시만 포함합니다. 파일은 명령을 다시 실행할 때 갱신됩니다. Windows에서 파일 리디렉션은 UTF-8을 유지하는 PowerShell 7.4 이상을 권장합니다.
+- 2026-12-30 [공식 검색 실조회 기록](dart_public_checks.json)에서 27곳 중 25곳의 공시 67건을 확인했습니다. 신용협동조합중앙회와 새마을금고중앙회는 해당 검색 기간에 결과가 없었습니다. API 키를 사용한 실호출은 미검증입니다. 모의 테스트로 27곳의 API 호출, 인증 실패, 빈 응답 처리를 확인했습니다.
+- 기존 번호와 구분하세요. 신한카드는 `00307897`, 농업협동조합중앙회는 `00332565`로 변경했습니다.
+
+## 해외 업종별 기관 조회
+
+```sh
+python datahub.py financial-register FR insurance-broker --page 1
+python datahub.py financial-register NO asset --limit 25
+python datahub.py co-supervised
+python datahub.py tw-brokers
+```
+
+[프랑스 기업검색](https://recherche-entreprises.api.gouv.fr/docs/)과 [노르웨이 사업체 등록부](https://data.brreg.no/enhetsregisteret/api/dokumentasjon/en/swagger-ui.html)는 증권·상품 중개 `broker`, 보험중개 `insurance-broker`, 자산운용 `asset`, 생명보험 `life`, 손해보험 `nonlife`, 재보험 `reinsurance`을 검색합니다. 업종 코드는 인허가의 증명이 아닙니다. 등록·설립일이 있는 결과만 반환합니다. 페이지당 최대 25건입니다. 노르웨이 재보험은 이번 점검에서 빈 목록이었습니다.
+
+[콜롬비아 금융감독원](https://www.datos.gov.co/resource/sr9n-792w.json)은 기관 구분과 코드, 법인명, 도시를 반환합니다. 날짜는 UTC 조회일이고 최대 500건씩 읽습니다. [대만증권거래소](https://openapi.twse.com.tw/v1/opendata/t187ap18)는 공표일과 증권사별 납입자본금을 천 대만달러 단위로 제공합니다. 확인한 452개 감독 대상과 63개 증권사는 실시간 원본에서 가져오며 정적 식별자 목록과 별개입니다.
 
 ## 공시 조회 경로와 오류 처리
 
@@ -15,10 +46,10 @@ python datahub.py sec-edgar-api SCHW --prompt-contact --limit 3
 python datahub.py sec-edgar-api CB --input submissions.zip
 ```
 
-DART는 [회사별 RSS](dart_companies.opml)를 먼저 읽습니다. 미래에셋증권은 상장사 고유번호 `00111722`를 사용하세요. 이름이 같은 이전 법인의 코드를 사용하면 RSS 미제공으로 표시됩니다. 한화투자증권도 상장사 번호 `00148610`으로 교정했습니다. 삼성생명은 기존 번호에서 공시가 확인됐습니다. 기존에 받은 구독 파일은 새 파일로 교체하세요.
+RSS 제공 회사는 [회사별 RSS](dart_companies.opml)를 먼저 읽습니다. 미래에셋증권은 상장사 고유번호 `00111722`를 사용하세요. 이름이 같은 이전 법인의 코드를 사용하면 RSS 미제공으로 표시됩니다. 한화투자증권도 상장사 번호 `00148610`으로 교정했습니다. 삼성생명은 기존 번호에서 공시가 확인됐습니다. 기존에 받은 구독 파일은 새 파일로 교체하세요.
 
 - `rss_status`는 각각 조회 성공(`verified_live`), 공시 없음(`empty`), 미제공(`unsupported`)을 나타냅니다. 별도 OPML은 공시가 확인된 20곳만 담습니다.
-- 자동 모드에서 미제공 회사나 RSS 연결·파싱 실패에는 환경변수 `DART_API_KEY`가 있으면 [OpenDART](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001) 최근 90일의 첫 페이지를 조회합니다. 정상적으로 비어 있는 RSS는 빈 목록을 반환합니다. 회사 불일치 시 처리를 중단합니다. 인증 API 경로는 모의 테스트만 했습니다.
+- RSS 연결·파싱 실패에는 환경변수 `DART_API_KEY`가 있으면 [OpenDART](https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001) 최근 90일의 첫 페이지를 조회합니다. 정상적으로 비어 있는 RSS는 빈 목록을 반환합니다. 회사 불일치 시 처리를 중단합니다. 인증 API 경로는 모의 테스트만 했습니다.
 - SEC는 `--prompt-contact`로 이번 요청에만 사용할 이메일을 입력하거나 아래 설명대로 환경변수를 지정합니다. [공식 SEC API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) 응답 JSON이나 이미 보유한 submissions.zip을 지정하면 네트워크 없이 해당 CIK만 읽습니다. 요청자 연락처는 저장하지 않습니다.
 - 연결 오류에는 최대 한 번만 재시도합니다. HTTP 403·429에 대해 같은 요청을 반복하지 않습니다. SEC는 연락처가 필요해 키 없는 검증 필터에서 제외되며 별도 보고서에 기록됩니다.
 

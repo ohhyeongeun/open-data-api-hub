@@ -1,6 +1,7 @@
 """Public institution data. No account, trading or user-provided URL requests."""
 import datetime as dt
 import json
+import html
 import getpass
 import os
 import re
@@ -8,7 +9,8 @@ import time
 import zipfile
 from pathlib import Path
 
-COMMANDS = ("open-finance", "ar-deposits", "fdic-failures", "kr-fsc-sector", "institutions", "kr-disclosures", "sec-edgar-api", "au-products",
+COMMANDS = ("financial-register", "tw-brokers", "co-supervised",
+            "open-finance", "ar-deposits", "fdic-failures", "kr-fsc-sector", "institutions", "kr-disclosures", "sec-edgar-api", "au-products",
             "gleif-search", "co-fogacoop", "tw-financials")
 TW = {"broker": "bd", "insurance": "ins", "bank": "basi"}
 DART = "https://dart.fss.or.kr/api/companyRSS.xml"
@@ -30,22 +32,28 @@ def arguments(p, cmd):
     elif cmd == "open-finance":
         p.add_argument("region", choices=sorted(REGISTERS))
         p.add_argument("--search")
+    elif cmd == "financial-register":
+        p.add_argument("region", choices=("FR", "NO"))
+        p.add_argument("sector", choices=sorted(ACTIVITY))
     elif cmd == "ar-deposits":
         p.add_argument("--bank", help="BCRA institution code")
-    elif cmd not in ("co-fogacoop", "fdic-failures"):
+    elif cmd not in ("co-fogacoop", "fdic-failures", "tw-brokers", "co-supervised"):
         p.add_argument("company", help="Directory ID, DART corporation code or SEC CIK")
     if cmd == "kr-disclosures":
         mode = p.add_mutually_exclusive_group()
-        mode.add_argument("--via", choices=("auto", "rss", "api"), default="auto")
+        mode.add_argument("--via", choices=("auto", "rss", "api", "public"), default="auto")
         mode.add_argument("--input", help="Local OpenDART list.json")
+        p.add_argument("--days", type=int, default=90, help="Lookback for OpenDART and public search (1..365)")
+        p.add_argument("--prompt-key", action="store_true", help="Read an OpenDART key privately for this request")
+        p.epilog = "Use company non-rss to query all registered companies without RSS."
     elif cmd == "sec-edgar-api":
         mode = p.add_mutually_exclusive_group()
         mode.add_argument("--input", help="Local SEC submissions CIK JSON or submissions.zip")
         mode.add_argument("--prompt-contact", action="store_true",
                           help="Enter the contact email interactively for this request only")
-    if cmd in ("gleif-search", "au-products", "kr-fsc-sector"):
+    if cmd in ("gleif-search", "au-products", "kr-fsc-sector", "co-supervised", "financial-register"):
         p.add_argument("--page", type=int, default=1)
-    p.add_argument("--limit", type=int, default=500 if cmd in ("institutions", "co-fogacoop", "open-finance", "ar-deposits") else 20)
+    p.add_argument("--limit", type=int, default=500 if cmd in ("institutions", "co-fogacoop", "open-finance", "ar-deposits", "co-supervised", "tw-brokers") else 20)
 
 
 def directory():
@@ -120,16 +128,78 @@ def saved_document(path, error, cik=None):
     return json.loads(payload)
 
 
+def public_disclosures(a, item, raw, row, error):
+    """First page of DART's official public search. Never fetch linked files."""
+    if not item:
+        raise error("Public DART search requires a registered corporation. Use --via api for another code.")
+    end = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    start = end - dt.timedelta(days=a.days-1)
+    code = item["code"]
+    params = dict(textCrpNm=item["name"], textCrpCik=code, currentPage=1,
+                  startDate=start.strftime("%Y%m%d"), endDate=end.strftime("%Y%m%d"),
+                  maxResults=next(n for n in (15, 30, 50, 100) if n >= a.limit))
+    body = raw("https://dart.fss.or.kr/dsab007/detailSearch.ax", params).decode("utf-8")
+    table = re.search(r'<tbody\s+id="tbody"[^>]*>(.*?)</tbody>', body, re.S)
+    if not table:
+        raise error("DART search did not return the disclosure table.")
+    items = re.findall(r"<tr\b[^>]*>(.*?)</tr>", table[1], re.S)
+    if "조회 결과가 없습니다." in table[1] and "openCorpInfoNew" not in table[1]:
+        return []
+    out = []
+    for tr in items:
+        company = re.search(r"openCorpInfoNew\('([0-9]{8})'", tr)
+        link = re.search(r'<a\b[^>]*href="/dsaf001/main\.do\?rcpNo=([0-9]{14})"[^>]*>(.*?)</a>', tr, re.S)
+        date = re.search(r"<td\b[^>]*>\s*([0-9]{4}\.[0-9]{2}\.[0-9]{2})\s*</td>", tr)
+        if not company or not link or not date or company[1] != code:
+            raise error("DART search row is incomplete or belongs to another company.")
+        when = dt.datetime.strptime(date[1], "%Y.%m.%d").date()
+        if not start <= when <= end:
+            raise error("Unexpected DART receipt date.")
+        title = " ".join(html.unescape(re.sub("<[^>]+>", " ", link[2])).split())
+        out.append(row(a.provider, "dart-"+code, when, via="dart-public", title=required(title),
+                       corp_code=code, name=item["name"], receipt=link[1],
+                       url="https://dart.fss.or.kr/dsaf001/main.do?rcpNo="+link[1]))
+    if not out:
+        raise error("DART search structure changed.")
+    return out[:a.limit]
+
+
+def non_rss(a, raw, fetch, row, error):
+    if a.input or a.via == "rss":
+        raise error("Choose auto, api or public for non-rss.")
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    via = "api" if a.via == "api" or (a.via == "auto" and dart_token(a)) else "public"
+    out = []
+    for item in directory()["companies"]:
+        if item.get("rss_status") != "unsupported":
+            continue
+        if out:
+            time.sleep(1.2)
+        code = item["code"]
+        records = (dart_api(a, code, fetch, row, error) if via == "api" else
+                   public_disclosures(a, item, raw, row, error))
+        for record in records:
+            record["metadata"].update(name=item["name"], status="found")
+        out.extend(records or [row(a.provider, "dart-"+code, now, corp_code=code,
+                                   name=item["name"], status="empty", date_basis="checked_on",
+                                   via="opendart" if via == "api" else "dart-public")])
+    return out
+
+
+def dart_token(a):
+    return getattr(a, "_token", "") or os.environ.get("DART_API_KEY", "")
+
+
 def dart_api(a, code, fetch, row, error):
     if a.input:
         data = saved_document(a.input, error)
     else:
-        token = os.environ.get("DART_API_KEY", "")
+        token = dart_token(a)
         if not re.fullmatch(r"[A-Za-z0-9]{40}", token):
             raise error("OpenDART requires a 40-character DART_API_KEY.")
         end = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
         params = dict(crtfc_key=token, corp_code=code, page_no=1, page_count=a.limit,
-                      bgn_de=(end-dt.timedelta(days=89)).strftime("%Y%m%d"),
+                      bgn_de=(end-dt.timedelta(days=a.days-1)).strftime("%Y%m%d"),
                       end_de=end.strftime("%Y%m%d"), sort="date", sort_mth="desc")
         try:
             data = fetch("https://opendart.fss.or.kr/api/list.json", params)
@@ -162,9 +232,11 @@ def korean_filings(a, code, item, raw, fetch, row, error):
     import financial_feeds as feeds
     if not re.fullmatch("[0-9]{8}", code):
         raise error("Use an eight-digit DART corporation code.")
+    if a.via == "public":
+        return public_disclosures(a, item, raw, row, error)
     if item and item.get("rss_status") == "unsupported" and not a.input and a.via == "auto":
-        if not os.environ.get("DART_API_KEY"):
-            raise error("DART does not publish RSS for this company. Set DART_API_KEY or use --input JSON.")
+        if not dart_token(a):
+            return public_disclosures(a, item, raw, row, error)
         return dart_api(a, code, fetch, row, error)
     if a.input or a.via == "api":
         return dart_api(a, code, fetch, row, error)
@@ -177,7 +249,7 @@ def korean_filings(a, code, item, raw, fetch, row, error):
             # Never retry HTTP denials or quota responses.
             if not isinstance(exc, ConnectionError):
                 raise
-            if a.via == "auto" and os.environ.get("DART_API_KEY"):
+            if a.via == "auto" and dart_token(a):
                 raise
             time.sleep(3)
             payload = raw(url)
@@ -190,7 +262,7 @@ def korean_filings(a, code, item, raw, fetch, row, error):
     except CorporationMismatch:
         raise error("Unknown or mismatched DART corporation.") from None
     except (feeds.FeedError, error) as exc:
-        if a.via == "auto" and os.environ.get("DART_API_KEY"):
+        if a.via == "auto" and dart_token(a):
             return dart_api(a, code, fetch, row, error)
         raise error(f"DART RSS: {exc} Set DART_API_KEY for OpenDART fallback or use --input JSON.") from None
     for r in rows:
@@ -230,6 +302,52 @@ REGISTERS = {"GB": "https://data.directory.openbanking.org.uk/participants",
              "BR": "https://data.directory.openbankingbrasil.org.br/participants"}
 
 
+ACTIVITY = {"broker": "66.12", "insurance-broker": "66.22", "asset": "66.30",
+            "life": "65.11", "nonlife": "65.12", "reinsurance": "65.20"}
+
+
+def registers(a, fetch, row, error):
+    cmd = a.provider
+    if cmd == "tw-brokers":
+        data = fetch("https://openapi.twse.com.tw/v1/opendata/t187ap18")
+        out = []
+        for i in data:
+            stamp = required(i["出表日期"])
+            if not re.fullmatch("[0-9]{7}", stamp):
+                raise error("Unexpected TWSE ROC date.")
+            when = dt.date(1911+int(stamp[:3]), int(stamp[3:5]), int(stamp[5:]))
+            out.append(row(cmd, required(i["證券代號"]), when, i["實收資本額（仟元）"], "TWD_thousands",
+                           name=required(i["券商(證券IB)簡稱"]), date_basis="published"))
+        return out[:a.limit]
+    if cmd == "co-supervised":
+        data = fetch("https://www.datos.gov.co/resource/sr9n-792w.json",
+                     {"$select": "tipo_entidad,cod_entidad,razon_social,ciudad",
+                      "$order": "tipo_entidad,cod_entidad", "$limit": a.limit,
+                      "$offset": (a.page-1)*a.limit})
+        now = dt.datetime.now(dt.timezone.utc).date()
+        return [row(cmd, required(x["tipo_entidad"])+"-"+required(x["cod_entidad"]), now,
+                    name=required(x["razon_social"]), city=x.get("ciudad"),
+                    institution_type=x["tipo_entidad"], date_basis="retrieved_utc") for x in data]
+    if a.limit > 25:
+        raise error("Use --limit 1..25 for financial-register.")
+    code = ACTIVITY[a.sector]
+    if a.region == "FR":
+        data = fetch("https://recherche-entreprises.api.gouv.fr/search",
+                     dict(activite_principale=code+"Z", per_page=a.limit, page=a.page, etat_administratif="A"))
+        return [row(cmd, "FR-"+required(i["siren"]), day(i["date_creation"]),
+                    name=required(i["nom_complet"]), activity=i["activite_principale"],
+                    region="FR", date_basis="created", total=data["total_results"], page=a.page)
+                for i in data["results"] if i.get("date_creation")]
+    data = fetch("https://data.brreg.no/enhetsregisteret/api/enheter",
+                 dict(naeringskode=code+"0", size=a.limit, page=a.page-1))
+    if data["page"]["totalElements"] == 0:
+        return []
+    return [row(cmd, "NO-"+required(i["organisasjonsnummer"]), day(i["registreringsdatoEnhetsregisteret"]),
+                name=required(i["navn"]), activity=code+"0", region="NO", date_basis="registered",
+                total=data["page"]["totalElements"], page=a.page)
+            for i in data["_embedded"]["enheter"]]
+
+
 def worldwide(a, fetch, row, error):
     cmd = a.provider
     if cmd == "open-finance":
@@ -265,9 +383,11 @@ def worldwide(a, fetch, row, error):
 
 def query(a, fetch, raw, *, row, error):
     cmd = a.provider
-    maximum = 500 if cmd in ("institutions", "co-fogacoop", "open-finance", "ar-deposits") else 100
+    maximum = 500 if cmd in ("institutions", "co-fogacoop", "open-finance", "ar-deposits", "co-supervised", "tw-brokers") else 100
     if not 1 <= a.limit <= maximum or not 1 <= getattr(a, "page", 1) <= 1000:
         raise error(f"Use --limit 1..{maximum} and --page 1..1000 where supported.")
+    if cmd in ("financial-register", "tw-brokers", "co-supervised"):
+        return registers(a, fetch, row, error)
     if cmd in ("open-finance", "ar-deposits", "fdic-failures"):
         return worldwide(a, fetch, row, error)
     if cmd == "kr-fsc-sector":
@@ -324,6 +444,20 @@ def query(a, fetch, raw, *, row, error):
                       or (cmd == "kr-disclosures" and company == x["code"]))), None)
     code = item["code"] if item else company
     if cmd == "kr-disclosures":
+        if not 1 <= a.days <= 365:
+            raise error("Use --days 1..365.")
+        if a.prompt_key:
+            if a.input or a.via in ("public", "rss"):
+                raise error("Use --prompt-key with auto or api.")
+            try:
+                a._token = getpass.getpass("OpenDART key: ").strip()
+            except (OSError, EOFError):
+                raise error("Use an interactive terminal or set DART_API_KEY.") from None
+            if not re.fullmatch("[A-Za-z0-9]{40}", a._token):
+                raise error("Expected a 40-character OpenDART key.")
+            a.via = "api"
+        if company == "non-rss":
+            return non_rss(a, raw, fetch, row, error)
         return korean_filings(a, code, item, raw, fetch, row, error)
     if cmd == "au-products":
         if item is None:

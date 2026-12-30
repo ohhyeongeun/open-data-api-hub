@@ -3204,6 +3204,866 @@
         "http_status": 200,
         "raw_entries": 10
       }
+    },
+    {
+      "id": "wsbi-esbg",
+      "title": "세계저축소매은행협회·유럽저축소매은행그룹",
+      "provider": "WSBI ESBG",
+      "region": "international",
+      "category": "mutual",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.wsbi-esbg.org/feed/",
+      "discovery_url": "https://www.wsbi-esbg.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "세계저축소매은행협회·유럽저축소매은행그룹의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "epc",
+      "title": "유럽지급결제위원회",
+      "provider": "European Payments Council",
+      "region": "EU",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.europeanpaymentscouncil.eu/rss.xml",
+      "discovery_url": "https://www.europeanpaymentscouncil.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽지급결제위원회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "eba-clearing",
+      "title": "유럽 EBA 청산기관",
+      "provider": "EBA  Clearing",
+      "region": "EU",
+      "category": "clearing",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ebaclearing.eu/feed/",
+      "discovery_url": "https://www.ebaclearing.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽 EBA 청산기관의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "ssm-press",
+      "title": "유럽중앙은행 은행감독 보도자료",
+      "provider": "ECB - European Central Bank",
+      "region": "EU",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankingsupervision.europa.eu/rss/press.html",
+      "discovery_url": "https://www.bankingsupervision.europa.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽중앙은행 은행감독 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "ssm-speeches",
+      "title": "유럽중앙은행 은행감독 연설",
+      "provider": "ECB - European Central Bank",
+      "region": "EU",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.bankingsupervision.europa.eu/rss/speeches.html",
+      "discovery_url": "https://www.bankingsupervision.europa.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽중앙은행 은행감독 연설의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "ecb-blog",
+      "title": "유럽중앙은행 블로그",
+      "provider": "ECB - European Central Bank",
+      "region": "EU",
+      "category": "research",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ecb.europa.eu/rss/blog.html",
+      "discovery_url": "https://www.ecb.europa.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽중앙은행 블로그의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "uk-ia",
+      "title": "영국 투자운용협회",
+      "provider": "The Investment Association",
+      "region": "GB",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.theia.org/rss.xml",
+      "discovery_url": "https://www.theia.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "영국 투자운용협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "uk-openbanking",
+      "title": "영국 오픈뱅킹",
+      "provider": "Open Banking",
+      "region": "GB",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.openbanking.org.uk/feed/",
+      "discovery_url": "https://www.openbanking.org.uk/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "영국 오픈뱅킹의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 30
+      }
+    },
+    {
+      "id": "amice",
+      "title": "유럽 상호보험·보험협동조합협회",
+      "provider": "AMICE",
+      "region": "EU",
+      "category": "mutual",
+      "data_kind": "release_metadata",
+      "feed_url": "https://amice-eu.org/feed/",
+      "discovery_url": "https://amice-eu.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "유럽 상호보험·보험협동조합협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 9
+      }
+    },
+    {
+      "id": "insurance-ie",
+      "title": "아일랜드 보험협회",
+      "provider": "Insurance Ireland",
+      "region": "IE",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://insuranceireland.eu/feed/",
+      "discovery_url": "https://insuranceireland.eu/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아일랜드 보험협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bpfi",
+      "title": "아일랜드 은행·결제연맹",
+      "provider": "Banking & Payments Federation Ireland",
+      "region": "IE",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://bpfi.ie/feed/",
+      "discovery_url": "https://bpfi.ie/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아일랜드 은행·결제연맹의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 9
+      }
+    },
+    {
+      "id": "finance-fi",
+      "title": "핀란드 금융산업협회",
+      "provider": "Finanssiala",
+      "region": "FI",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.finanssiala.fi/en/feed/",
+      "discovery_url": "https://www.finanssiala.fi/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "핀란드 금융산업협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "france-assureurs",
+      "title": "프랑스 보험협회",
+      "provider": "France Assureurs",
+      "region": "FR",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.franceassureurs.fr/feed/",
+      "discovery_url": "https://www.franceassureurs.fr/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "프랑스 보험협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "ceca",
+      "title": "스페인 저축은행협회",
+      "provider": "CECA",
+      "region": "ES",
+      "category": "mutual",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.ceca.es/feed/",
+      "discovery_url": "https://www.ceca.es/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "스페인 저축은행협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bg-fsc",
+      "title": "불가리아 금융감독위원회",
+      "provider": "Financial Supervision Commission",
+      "region": "BG",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.fsc.bg/en/feed/",
+      "discovery_url": "https://www.fsc.bg/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "불가리아 금융감독위원회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "nbs-sk",
+      "title": "슬로바키아 중앙은행",
+      "provider": "Národná banka Slovenska",
+      "region": "SK",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://nbs.sk/en/feed/",
+      "discovery_url": "https://nbs.sk/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "슬로바키아 중앙은행의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "asifma",
+      "title": "아시아 증권산업금융시장협회",
+      "provider": "ASIFMA",
+      "region": "international",
+      "category": "securities",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.asifma.org/feed/",
+      "discovery_url": "https://www.asifma.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아시아 증권산업금융시장협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 36
+      }
+    },
+    {
+      "id": "asian-bankers",
+      "title": "아시아 은행협회",
+      "provider": "Asian Bankers Association",
+      "region": "international",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.aba.org.tw/feed/",
+      "discovery_url": "https://www.aba.org.tw/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아시아 은행협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "hkifa",
+      "title": "홍콩 투자펀드협회",
+      "provider": "HKIFA",
+      "region": "HK",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://hkifa.org.hk/feed/",
+      "discovery_url": "https://hkifa.org.hk/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "홍콩 투자펀드협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 12
+      }
+    },
+    {
+      "id": "rbf-fj",
+      "title": "피지 중앙은행",
+      "provider": "Reserve Bank of Fiji",
+      "region": "FJ",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.rbf.gov.fj/feed/",
+      "discovery_url": "https://www.rbf.gov.fj/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "피지 중앙은행의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "nrb-np",
+      "title": "네팔 중앙은행",
+      "provider": "the official site of the Central Bank of Nepal",
+      "region": "NP",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.nrb.org.np/feed/",
+      "discovery_url": "https://www.nrb.org.np/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "네팔 중앙은행의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "jpx-markets-ja",
+      "title": "일본거래소 일본어 시장 공지",
+      "provider": "JPX マーケットニュース",
+      "region": "JP",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jpx.co.jp/rss/markets_news.xml",
+      "discovery_url": "https://www.jpx.co.jp/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본거래소 일본어 시장 공지의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 23
+      }
+    },
+    {
+      "id": "jpx-news-ja",
+      "title": "일본거래소 일본어 보도자료",
+      "provider": "JPX JPXからのお知らせ",
+      "region": "JP",
+      "category": "exchange",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.jpx.co.jp/rss/jpx-news.xml",
+      "discovery_url": "https://www.jpx.co.jp/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본거래소 일본어 보도자료의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 6
+      }
+    },
+    {
+      "id": "boj-news-ja",
+      "title": "일본은행 일본어 소식",
+      "provider": "日本銀行：RSS",
+      "region": "JP",
+      "category": "policy",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.boj.or.jp/rss/whatsnew.xml",
+      "discovery_url": "https://www.boj.or.jp/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "일본은행 일본어 소식의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 72
+      }
+    },
+    {
+      "id": "aba-journal",
+      "title": "미국 은행협회 저널",
+      "provider": "ABA Banking Journal",
+      "region": "US",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://bankingjournal.aba.com/feed/",
+      "discovery_url": "https://bankingjournal.aba.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 은행협회 저널의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "bpi-us",
+      "title": "미국 은행정책연구소",
+      "provider": "Bank Policy Institute",
+      "region": "US",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://bpi.com/feed/",
+      "discovery_url": "https://bpi.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 은행정책연구소의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "fed-speeches",
+      "title": "연준 연설",
+      "provider": "FRB: Speeches",
+      "region": "US",
+      "category": "speeches",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/speeches.xml",
+      "discovery_url": "https://www.federalreserve.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연준 연설의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "fed-regulation",
+      "title": "연준 은행·소비자 규정",
+      "provider": "FRB: Press Release - Banking/Consumer Reg Policy",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_bcreg.xml",
+      "discovery_url": "https://www.federalreserve.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연준 은행·소비자 규정의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "fed-enforcement",
+      "title": "연준 제재 조치",
+      "provider": "FRB: Press Release - Enforcement Actions",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_enforcement.xml",
+      "discovery_url": "https://www.federalreserve.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연준 제재 조치의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "fed-orders",
+      "title": "연준 은행 인허가 결정",
+      "provider": "FRB: Press Release - Banking Applications",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_orders.xml",
+      "discovery_url": "https://www.federalreserve.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연준 은행 인허가 결정의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "fed-other",
+      "title": "연준 기타 발표",
+      "provider": "FRB: Press Release - Other Announcements",
+      "region": "US",
+      "category": "news",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_other.xml",
+      "discovery_url": "https://www.federalreserve.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "연준 기타 발표의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 15
+      }
+    },
+    {
+      "id": "nacha",
+      "title": "미국 ACH 지급결제 네트워크",
+      "provider": "Nacha",
+      "region": "US",
+      "category": "payments",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.nacha.org/rss.xml",
+      "discovery_url": "https://www.nacha.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 ACH 지급결제 네트워크의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "isda",
+      "title": "국제스왑파생상품협회",
+      "provider": "International Swaps and Derivatives Association",
+      "region": "international",
+      "category": "derivatives",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.isda.org/feed/",
+      "discovery_url": "https://www.isda.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "국제스왑파생상품협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "mfa-alts",
+      "title": "글로벌 대체투자협회",
+      "provider": "MFA",
+      "region": "international",
+      "category": "asset",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.mfaalts.org/feed/",
+      "discovery_url": "https://www.mfaalts.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "글로벌 대체투자협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "fia",
+      "title": "국제 선물산업협회",
+      "provider": "FIA",
+      "region": "international",
+      "category": "futures",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.fia.org/rss.xml",
+      "discovery_url": "https://www.fia.org/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "국제 선물산업협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cfpb-news",
+      "title": "미국 소비자금융보호국 소식",
+      "provider": "Newsroom | Consumer Financial Protection Bureau",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+      "discovery_url": "https://www.consumerfinance.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 소비자금융보호국 소식의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 25
+      }
+    },
+    {
+      "id": "cfpb-enforcement",
+      "title": "미국 소비자금융보호국 제재 기록",
+      "provider": "Enforcement Actions | Consumer Financial Protection Bureau",
+      "region": "US",
+      "category": "regulatory",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.consumerfinance.gov/enforcement/actions/feed/",
+      "discovery_url": "https://www.consumerfinance.gov/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "미국 소비자금융보호국 제재 기록의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 25
+      }
+    },
+    {
+      "id": "fasecolda",
+      "title": "콜롬비아 보험협회",
+      "provider": "Fasecolda",
+      "region": "CO",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.fasecolda.com/feed/",
+      "discovery_url": "https://www.fasecolda.com/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "콜롬비아 보험협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "asobanca",
+      "title": "에콰도르 은행협회",
+      "provider": "Asobanca",
+      "region": "EC",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://asobanca.org.ec/feed/",
+      "discovery_url": "https://asobanca.org.ec/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "에콰도르 은행협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 5
+      }
+    },
+    {
+      "id": "apeseg",
+      "title": "페루 보험협회",
+      "provider": "APESEG",
+      "region": "PE",
+      "category": "insurance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.apeseg.org.pe/feed/",
+      "discovery_url": "https://www.apeseg.org.pe/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "페루 보험협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "adeba",
+      "title": "아르헨티나 은행협회",
+      "provider": "ADEBA | Asociación de Bancos Argentinos",
+      "region": "AR",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://www.adeba.com.ar/feed/",
+      "discovery_url": "https://www.adeba.com.ar/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "아르헨티나 은행협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 21
+      }
+    },
+    {
+      "id": "aba-do",
+      "title": "도미니카공화국 은행협회",
+      "provider": "ABA",
+      "region": "DO",
+      "category": "banking",
+      "data_kind": "release_metadata",
+      "feed_url": "https://aba.org.do/feed/",
+      "discovery_url": "https://aba.org.do/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "도미니카공화국 은행협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 10
+      }
+    },
+    {
+      "id": "cayman-finance",
+      "title": "케이맨 금융산업협회",
+      "provider": "Cayman Finance",
+      "region": "KY",
+      "category": "finance",
+      "data_kind": "release_metadata",
+      "feed_url": "https://caymanfinance.ky/feed/",
+      "discovery_url": "https://caymanfinance.ky/",
+      "format": "rss2",
+      "access": "no_key",
+      "settings": [],
+      "timestamp_semantics": "published_or_updated",
+      "note_ko": "케이맨 금융산업협회의 게시 메타데이터입니다.",
+      "discovery_check": {
+        "date": "2026-12-30",
+        "http_status": 200,
+        "raw_entries": 24
+      }
     }
   ],
   "excluded_candidates": [

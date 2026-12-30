@@ -1,0 +1,570 @@
+{
+  "args": [
+    "kr-disclosures",
+    "non-rss",
+    "--via",
+    "public",
+    "--days",
+    "365",
+    "--limit",
+    "3"
+  ],
+  "checked_at": "2026-12-30T13:22:54+00:00",
+  "rows": [
+    {
+      "code": "00391090",
+      "name": "새마을금고중앙회",
+      "status": "empty",
+      "title": null,
+      "date": "2026-12-30",
+      "url": null
+    },
+    {
+      "code": "00298827",
+      "name": "신용협동조합중앙회",
+      "status": "empty",
+      "title": null,
+      "date": "2026-12-30",
+      "url": null
+    },
+    {
+      "code": "00251400",
+      "name": "BNK투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000524"
+    },
+    {
+      "code": "00219051",
+      "name": "롯데카드",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000721"
+    },
+    {
+      "code": "00163682",
+      "name": "메리츠증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000600"
+    },
+    {
+      "code": "00163682",
+      "name": "메리츠증권",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000156"
+    },
+    {
+      "code": "00163682",
+      "name": "메리츠증권",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000147"
+    },
+    {
+      "code": "00160144",
+      "name": "한국투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000905"
+    },
+    {
+      "code": "00160144",
+      "name": "한국투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000858"
+    },
+    {
+      "code": "00160144",
+      "name": "한국투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000827"
+    },
+    {
+      "code": "00138321",
+      "name": "신한투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000845"
+    },
+    {
+      "code": "00138321",
+      "name": "신한투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000725"
+    },
+    {
+      "code": "00138321",
+      "name": "신한투자증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000714"
+    },
+    {
+      "code": "00113465",
+      "name": "하나증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000943"
+    },
+    {
+      "code": "00113465",
+      "name": "하나증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000941"
+    },
+    {
+      "code": "00113465",
+      "name": "하나증권",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000939"
+    },
+    {
+      "code": "00251400",
+      "name": "BNK투자증권",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000318"
+    },
+    {
+      "code": "00251400",
+      "name": "BNK투자증권",
+      "status": "found",
+      "title": "일괄신고추가서류(기타파생결합사채)",
+      "date": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000235"
+    },
+    {
+      "code": "00222374",
+      "name": "현대카드",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000694"
+    },
+    {
+      "code": "00219051",
+      "name": "롯데카드",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000599"
+    },
+    {
+      "code": "00219051",
+      "name": "롯데카드",
+      "status": "found",
+      "title": "일괄신고추가서류",
+      "date": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000503"
+    },
+    {
+      "code": "00222374",
+      "name": "현대카드",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-28",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000549"
+    },
+    {
+      "code": "00222374",
+      "name": "현대카드",
+      "status": "found",
+      "title": "일괄신고추가서류",
+      "date": "2026-12-28",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000543"
+    },
+    {
+      "code": "00958822",
+      "name": "우리카드",
+      "status": "found",
+      "title": "일괄신고서",
+      "date": "2026-12-24",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000432"
+    },
+    {
+      "code": "00307897",
+      "name": "신한카드",
+      "status": "found",
+      "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+      "date": "2026-12-24",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000493"
+    },
+    {
+      "code": "00307897",
+      "name": "신한카드",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-24",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000466"
+    },
+    {
+      "code": "00124656",
+      "name": "비씨카드",
+      "status": "found",
+      "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+      "date": "2026-12-24",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000336"
+    },
+    {
+      "code": "01042623",
+      "name": "하나카드",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-23",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000483"
+    },
+    {
+      "code": "00307897",
+      "name": "신한카드",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-23",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000733"
+    },
+    {
+      "code": "01042623",
+      "name": "하나카드",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000607"
+    },
+    {
+      "code": "01042623",
+      "name": "하나카드",
+      "status": "found",
+      "title": "일괄신고추가서류",
+      "date": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000603"
+    },
+    {
+      "code": "00208514",
+      "name": "현대캐피탈",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-21",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000215"
+    },
+    {
+      "code": "00958822",
+      "name": "우리카드",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-18",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000226"
+    },
+    {
+      "code": "00208514",
+      "name": "현대캐피탈",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-18",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000458"
+    },
+    {
+      "code": "00208514",
+      "name": "현대캐피탈",
+      "status": "found",
+      "title": "일괄신고추가서류",
+      "date": "2026-12-18",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000451"
+    },
+    {
+      "code": "00958822",
+      "name": "우리카드",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-17",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000519"
+    },
+    {
+      "code": "00112882",
+      "name": "교보생명보험",
+      "status": "found",
+      "title": "특수관계인과의내부거래",
+      "date": "2026-12-11",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000047"
+    },
+    {
+      "code": "00222295",
+      "name": "롯데캐피탈",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-10",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000533"
+    },
+    {
+      "code": "00124656",
+      "name": "비씨카드",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-10",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000532"
+    },
+    {
+      "code": "00222295",
+      "name": "롯데캐피탈",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000452"
+    },
+    {
+      "code": "00222295",
+      "name": "롯데캐피탈",
+      "status": "found",
+      "title": "일괄신고추가서류",
+      "date": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000350"
+    },
+    {
+      "code": "00124656",
+      "name": "비씨카드",
+      "status": "found",
+      "title": "투자설명서(일괄신고)",
+      "date": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000351"
+    },
+    {
+      "code": "00112882",
+      "name": "교보생명보험",
+      "status": "found",
+      "title": "특수관계인에대한증여",
+      "date": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000318"
+    },
+    {
+      "code": "00120216",
+      "name": "KB손해보험",
+      "status": "found",
+      "title": "증권발행실적보고서",
+      "date": "2026-12-04",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000023"
+    },
+    {
+      "code": "00120216",
+      "name": "KB손해보험",
+      "status": "found",
+      "title": "투자설명서",
+      "date": "2026-12-04",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000019"
+    },
+    {
+      "code": "00120216",
+      "name": "KB손해보험",
+      "status": "found",
+      "title": "[발행조건확정] 증권신고서(채무증권)",
+      "date": "2026-12-03",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000341"
+    },
+    {
+      "code": "00909349",
+      "name": "농협생명보험",
+      "status": "found",
+      "title": "[기재정정] 분기보고서 (2026.09)",
+      "date": "2026-11-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001681"
+    },
+    {
+      "code": "00137517",
+      "name": "신한라이프생명보험",
+      "status": "found",
+      "title": "[기재정정] 분기보고서 (2026.09)",
+      "date": "2026-11-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001369"
+    },
+    {
+      "code": "00112882",
+      "name": "교보생명보험",
+      "status": "found",
+      "title": "[기재정정] 분기보고서 (2026.09)",
+      "date": "2026-11-30",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001167"
+    },
+    {
+      "code": "00909349",
+      "name": "농협생명보험",
+      "status": "found",
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "2026-11-27",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001307"
+    },
+    {
+      "code": "01527984",
+      "name": "토스증권",
+      "status": "found",
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "2026-11-26",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000499"
+    },
+    {
+      "code": "00762146",
+      "name": "카카오페이증권",
+      "status": "found",
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "2026-11-26",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000357"
+    },
+    {
+      "code": "01603877",
+      "name": "카카오페이손해보험",
+      "status": "found",
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "2026-11-25",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000653"
+    },
+    {
+      "code": "00909349",
+      "name": "농협생명보험",
+      "status": "found",
+      "title": "분기보고서 (2026.09)",
+      "date": "2026-11-16",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000443"
+    },
+    {
+      "code": "00137517",
+      "name": "신한라이프생명보험",
+      "status": "found",
+      "title": "분기보고서 (2026.09)",
+      "date": "2026-11-16",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000974"
+    },
+    {
+      "code": "00117744",
+      "name": "메리츠화재해상보험",
+      "status": "found",
+      "title": "분기보고서 (2026.09)",
+      "date": "2026-11-16",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000845"
+    },
+    {
+      "code": "00762146",
+      "name": "카카오페이증권",
+      "status": "found",
+      "title": "계열금융회사의약관에의한금융거래-[유가증권-채권]",
+      "date": "2026-10-16",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000346"
+    },
+    {
+      "code": "01527984",
+      "name": "토스증권",
+      "status": "found",
+      "title": "[기재정정] 특수관계인으로부터주식의취득",
+      "date": "2026-10-13",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013000380"
+    },
+    {
+      "code": "00762146",
+      "name": "카카오페이증권",
+      "status": "found",
+      "title": "특수관계인으로부터자금차입",
+      "date": "2026-09-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000590"
+    },
+    {
+      "code": "01527984",
+      "name": "토스증권",
+      "status": "found",
+      "title": "특수관계인으로부터주식의취득",
+      "date": "2026-08-31",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831001451"
+    },
+    {
+      "code": "00137517",
+      "name": "신한라이프생명보험",
+      "status": "found",
+      "title": "[기재정정] 반기보고서 (2026.06)",
+      "date": "2026-08-31",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260831001318"
+    },
+    {
+      "code": "01603877",
+      "name": "카카오페이손해보험",
+      "status": "found",
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "date": "2026-08-27",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260826000838"
+    },
+    {
+      "code": "00117744",
+      "name": "메리츠화재해상보험",
+      "status": "found",
+      "title": "반기보고서 (2026.06)",
+      "date": "2026-08-14",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002253"
+    },
+    {
+      "code": "00117744",
+      "name": "메리츠화재해상보험",
+      "status": "found",
+      "title": "[기재정정] 분기보고서 (2026.03)",
+      "date": "2026-05-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260529001425"
+    },
+    {
+      "code": "01603877",
+      "name": "카카오페이손해보험",
+      "status": "found",
+      "title": "대규모기업집단현황공시[연1회공시및1/4분기용(개별회사)]",
+      "date": "2026-05-28",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260528000679"
+    },
+    {
+      "code": "00332565",
+      "name": "농업협동조합중앙회",
+      "status": "found",
+      "title": "대규모기업집단현황공시[연1회(동일인용)]",
+      "date": "2026-05-11",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260511000399"
+    },
+    {
+      "code": "00992631",
+      "name": "웰컴저축은행",
+      "status": "found",
+      "title": "감사보고서 (2025.12)",
+      "date": "2026-04-08",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260408002128"
+    },
+    {
+      "code": "00102788",
+      "name": "한국투자저축은행",
+      "status": "found",
+      "title": "감사보고서 (2025.12)",
+      "date": "2026-03-27",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327000782"
+    },
+    {
+      "code": "00163585",
+      "name": "상상인저축은행",
+      "status": "found",
+      "title": "감사보고서 (2025.12)",
+      "date": "2026-03-25",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260325000468"
+    }
+  ],
+  "provider": "DART public filing search",
+  "api_authenticated": false,
+  "description": "최근 365일 회사별 최대 3건입니다. empty의 날짜는 점검일입니다."
+}

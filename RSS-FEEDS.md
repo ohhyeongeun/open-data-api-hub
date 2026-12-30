@@ -1,8 +1,8 @@
 # 금융·경제 RSS/Atom 피드
 
-[152개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
+[195개 피드 일괄 구독 OPML](financial_feeds.opml) · [금융위 유관기관 추가 피드](FSC-INSTITUTIONS.md) · [피드 목록 JSON](financial_feeds.json) · [CLI 조회 점검](financial_feed_checks.json) · [전체 사용법](README.md) · [접근 방식 안내](ACCESS.md)
 
-**개인 API 키 없이 읽는 공식 피드 152개**를 등록했습니다. 아시아·유럽·아프리카·북미·남미·오세아니아와 국제기구의 **발표 메타데이터 148개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
+**개인 API 키 없이 읽는 공식 피드 195개**를 등록했습니다. 아시아·유럽·아프리카·북미·남미·오세아니아와 국제기구의 **발표 메타데이터 191개, 발표 달력 1개, 구조화된 환율 피드 3개**입니다. RSS 리더에서는 OPML 파일로 한 번에 구독하고, Python CLI에서는 발표 목록과 실제 환율 수치를 각각 조회할 수 있습니다.
 
 등록 범위: 뉴욕연은 공개시장운영 피드는 조사 당시 HTTP 503을 반환해 참고 항목으로 남겼으며 활성 목록과 OPML에서 제외했습니다. **KDI Economic Bulletin은 HTTP 200이어도 RSS/Atom이 아닌 자체 `<response>` XML**이어서 이번 일반 피드 목록에 포함하지 않았습니다. 구체적인 근거는 [등록 정보](financial_feeds.json)에 있습니다.
 
@@ -14,7 +14,7 @@
 2. 사용하는 RSS 리더의 가져오기 기능에서 OPML/XML 파일을 선택합니다.
 3. 필요한 기관만 남기거나, 아래 표의 공식 피드 주소를 개별 구독합니다.
 
-OPML에는 활성 피드 **152개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
+OPML에는 활성 피드 **195개**만 들어 있습니다. 외부 RSS 리더는 공급자가 피드에 담은 설명·요약을 자체 방식으로 표시할 수 있습니다. 이 저장소의 CLI가 반환하는 내용은 아래에서 설명하는 메타데이터 또는 명시된 환율 필드입니다.
 
 ### CLI에서 바로 실행
 
@@ -37,9 +37,9 @@ python datahub.py rss-rates ecb-fx-usd
 python datahub.py rss-rates boc-fx
 ```
 
-`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 152개에 접근할 수 있습니다.
+`feeds`는 등록 정보와 저장된 점검 결과를 읽으며 새 네트워크 요청을 보내지 않습니다. `finance-rss`와 `rss-rates`는 선택한 공식 피드를 실제로 조회합니다. 두 조회 명령으로 구독 주소 195개에 접근할 수 있습니다.
 
-## 2. 최초 등록 피드 21개 (추가 목록은 7~10절)
+## 2. 최초 등록 피드 21개 (추가 목록은 7~11절)
 
 아래 피드는 모두 **개인 키·로그인 설정 없이** 조회하도록 등록돼 있습니다. 구독 열은 실제 공식 RSS/Atom 주소로 연결됩니다. 분류 문자열은 `feeds --category`에서 그대로 사용할 수 있습니다. 점검 행 수는 **2026-12-28 15:33:35 KST에 갱신한 최종 RSS 검사 보고서** 기준입니다. 발표·일정은 `--limit 3`, 환율은 현재 피드 전체를 조회했으며 제공자가 담은 전체 항목 수와는 다를 수 있습니다.
 
@@ -380,3 +380,53 @@ python datahub.py finance-rss bok-press --limit 3
 | `aba-news` | AU | banking | [호주 은행협회](https://www.ausbanking.org.au/) | [구독](https://www.ausbanking.org.au/feed/) |
 | `ibfed-news` | international | banking | [국제은행연맹](https://www.ibfed.org.uk/) | [구독](https://www.ibfed.org.uk/feed/) |
 | `pse-news` | PH | exchange | [필리핀 증권거래소](https://www.pse.com.ph/) | [구독](https://www.pse.com.ph/feed/) |
+
+## 11. 은행·상호보험·파생상품·지급결제 등 43개 피드 추가
+
+2026-12-30에 각 피드에서 3건씩 총 129건을 확인했습니다. 기존 피드는 개별 점검 시각을 유지합니다. 연준 종합 보도자료와 세부 주제별 피드, 일본거래소의 영문·일문 피드는 같은 소식을 포함할 수 있습니다. [전체 OPML](all_financial_feeds.opml)에는 195개와 DART 회사별 주소 20개를 담았습니다. [RSS 미제공 회사의 공시 수집](INSTITUTIONS.md)은 별도입니다.
+
+| ID | 지역 | 분류 | 기관 | 공식 피드 |
+|---|---|---|---|---|
+| `wsbi-esbg` | international | mutual | [세계저축소매은행협회·유럽저축소매은행그룹](https://www.wsbi-esbg.org/) | [구독](https://www.wsbi-esbg.org/feed/) |
+| `epc` | EU | payments | [유럽지급결제위원회](https://www.europeanpaymentscouncil.eu/) | [구독](https://www.europeanpaymentscouncil.eu/rss.xml) |
+| `eba-clearing` | EU | clearing | [유럽 EBA 청산기관](https://www.ebaclearing.eu/) | [구독](https://www.ebaclearing.eu/feed/) |
+| `ssm-press` | EU | regulatory | [유럽중앙은행 은행감독 보도자료](https://www.bankingsupervision.europa.eu/) | [구독](https://www.bankingsupervision.europa.eu/rss/press.html) |
+| `ssm-speeches` | EU | speeches | [유럽중앙은행 은행감독 연설](https://www.bankingsupervision.europa.eu/) | [구독](https://www.bankingsupervision.europa.eu/rss/speeches.html) |
+| `ecb-blog` | EU | research | [유럽중앙은행 블로그](https://www.ecb.europa.eu/) | [구독](https://www.ecb.europa.eu/rss/blog.html) |
+| `uk-ia` | GB | asset | [영국 투자운용협회](https://www.theia.org/) | [구독](https://www.theia.org/rss.xml) |
+| `uk-openbanking` | GB | banking | [영국 오픈뱅킹](https://www.openbanking.org.uk/) | [구독](https://www.openbanking.org.uk/feed/) |
+| `amice` | EU | mutual | [유럽 상호보험·보험협동조합협회](https://amice-eu.org/) | [구독](https://amice-eu.org/feed/) |
+| `insurance-ie` | IE | insurance | [아일랜드 보험협회](https://insuranceireland.eu/) | [구독](https://insuranceireland.eu/feed/) |
+| `bpfi` | IE | banking | [아일랜드 은행·결제연맹](https://bpfi.ie/) | [구독](https://bpfi.ie/feed/) |
+| `finance-fi` | FI | banking | [핀란드 금융산업협회](https://www.finanssiala.fi/) | [구독](https://www.finanssiala.fi/en/feed/) |
+| `france-assureurs` | FR | insurance | [프랑스 보험협회](https://www.franceassureurs.fr/) | [구독](https://www.franceassureurs.fr/feed/) |
+| `ceca` | ES | mutual | [스페인 저축은행협회](https://www.ceca.es/) | [구독](https://www.ceca.es/feed/) |
+| `bg-fsc` | BG | regulatory | [불가리아 금융감독위원회](https://www.fsc.bg/) | [구독](https://www.fsc.bg/en/feed/) |
+| `nbs-sk` | SK | policy | [슬로바키아 중앙은행](https://nbs.sk/) | [구독](https://nbs.sk/en/feed/) |
+| `asifma` | international | securities | [아시아 증권산업금융시장협회](https://www.asifma.org/) | [구독](https://www.asifma.org/feed/) |
+| `asian-bankers` | international | banking | [아시아 은행협회](https://www.aba.org.tw/) | [구독](https://www.aba.org.tw/feed/) |
+| `hkifa` | HK | asset | [홍콩 투자펀드협회](https://hkifa.org.hk/) | [구독](https://hkifa.org.hk/feed/) |
+| `rbf-fj` | FJ | policy | [피지 중앙은행](https://www.rbf.gov.fj/) | [구독](https://www.rbf.gov.fj/feed/) |
+| `nrb-np` | NP | policy | [네팔 중앙은행](https://www.nrb.org.np/) | [구독](https://www.nrb.org.np/feed/) |
+| `jpx-markets-ja` | JP | exchange | [일본거래소 일본어 시장 공지](https://www.jpx.co.jp/) | [구독](https://www.jpx.co.jp/rss/markets_news.xml) |
+| `jpx-news-ja` | JP | exchange | [일본거래소 일본어 보도자료](https://www.jpx.co.jp/) | [구독](https://www.jpx.co.jp/rss/jpx-news.xml) |
+| `boj-news-ja` | JP | policy | [일본은행 일본어 소식](https://www.boj.or.jp/) | [구독](https://www.boj.or.jp/rss/whatsnew.xml) |
+| `aba-journal` | US | banking | [미국 은행협회 저널](https://bankingjournal.aba.com/) | [구독](https://bankingjournal.aba.com/feed/) |
+| `bpi-us` | US | banking | [미국 은행정책연구소](https://bpi.com/) | [구독](https://bpi.com/feed/) |
+| `fed-speeches` | US | speeches | [연준 연설](https://www.federalreserve.gov/) | [구독](https://www.federalreserve.gov/feeds/speeches.xml) |
+| `fed-regulation` | US | regulatory | [연준 은행·소비자 규정](https://www.federalreserve.gov/) | [구독](https://www.federalreserve.gov/feeds/press_bcreg.xml) |
+| `fed-enforcement` | US | regulatory | [연준 제재 조치](https://www.federalreserve.gov/) | [구독](https://www.federalreserve.gov/feeds/press_enforcement.xml) |
+| `fed-orders` | US | regulatory | [연준 은행 인허가 결정](https://www.federalreserve.gov/) | [구독](https://www.federalreserve.gov/feeds/press_orders.xml) |
+| `fed-other` | US | news | [연준 기타 발표](https://www.federalreserve.gov/) | [구독](https://www.federalreserve.gov/feeds/press_other.xml) |
+| `nacha` | US | payments | [미국 ACH 지급결제 네트워크](https://www.nacha.org/) | [구독](https://www.nacha.org/rss.xml) |
+| `isda` | international | derivatives | [국제스왑파생상품협회](https://www.isda.org/) | [구독](https://www.isda.org/feed/) |
+| `mfa-alts` | international | asset | [글로벌 대체투자협회](https://www.mfaalts.org/) | [구독](https://www.mfaalts.org/feed/) |
+| `fia` | international | futures | [국제 선물산업협회](https://www.fia.org/) | [구독](https://www.fia.org/rss.xml) |
+| `cfpb-news` | US | regulatory | [미국 소비자금융보호국 소식](https://www.consumerfinance.gov/) | [구독](https://www.consumerfinance.gov/about-us/newsroom/feed/) |
+| `cfpb-enforcement` | US | regulatory | [미국 소비자금융보호국 제재 기록](https://www.consumerfinance.gov/) | [구독](https://www.consumerfinance.gov/enforcement/actions/feed/) |
+| `fasecolda` | CO | insurance | [콜롬비아 보험협회](https://www.fasecolda.com/) | [구독](https://www.fasecolda.com/feed/) |
+| `asobanca` | EC | banking | [에콰도르 은행협회](https://asobanca.org.ec/) | [구독](https://asobanca.org.ec/feed/) |
+| `apeseg` | PE | insurance | [페루 보험협회](https://www.apeseg.org.pe/) | [구독](https://www.apeseg.org.pe/feed/) |
+| `adeba` | AR | banking | [아르헨티나 은행협회](https://www.adeba.com.ar/) | [구독](https://www.adeba.com.ar/feed/) |
+| `aba-do` | DO | banking | [도미니카공화국 은행협회](https://aba.org.do/) | [구독](https://aba.org.do/feed/) |
+| `cayman-finance` | KY | finance | [케이맨 금융산업협회](https://caymanfinance.ky/) | [구독](https://caymanfinance.ky/feed/) |

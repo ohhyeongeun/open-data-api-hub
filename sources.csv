@@ -175,7 +175,7 @@ global-ib-ubs-dev,CH,markets,reference,licensed-api,OAuth,https://developer.ubs.
 global-ib-citi-dev,US,markets,reference,licensed-api,OAuth,https://developer.citi.com/,fsc.go.kr/pa070103,Citi Developer Portal.
 global-ib-barclays-dev,GB,markets,reference,licensed-api,UK Open Banking,https://developer.barclays.com/open-banking,fsc.go.kr/pa070103,Barclays Open Banking / Open Data API.
 institutions,international,directory,client,local,,INSTITUTIONS.md,,금융기관·브랜드 식별자 검색. 등록부 기준일이며 인허가 자료가 아닙니다.
-kr-disclosures,KR,filings,client,no-key-api,,https://dart.fss.or.kr/,,DART 회사별 공시. 최근 공시가 없으면 빈 목록입니다.
+kr-disclosures,KR,filings,client,no-key-api,,https://dart.fss.or.kr/,,"DART RSS, public filing search and optional OpenDART API with DART_API_KEY."
 au-products,AU,products,client,no-key-api,,https://www.cdr.gov.au/for-providers/how-find-data-holders-product-data-request-service,,호주 금융사 공개 상품. 공개 상품의 변경일 기준이며 계좌 정보를 요청하지 않습니다.
 co-fogacoop,CO,mutual,client,no-key-api,,https://www.datos.gov.co/Econom-a-y-Finanzas/Cooperativas-Inscritas-a-FOGACOOP/atd2-5jyz,,콜롬비아 협동조합 등록 정보. 등록일 기준이며 원본 등록 상태를 확인하세요.
 tw-financials,TW,earnings,client,no-key-api,,https://openapi.twse.com.tw/,,대만증권거래소 증권·보험·은행 기본 주당순이익. 발표된 보고기간 기준이며 단독 분기 수치로 환산하지 않습니다.
@@ -191,3 +191,6 @@ kr-dart-codes,KR,institutions,reference,see-provider,,https://www.data.go.kr/dat
 open-finance,international,directory,client,no-key-api,,https://data.directory.openbanking.org.uk/participants,,영국·브라질·아랍에미리트 오픈금융 등록부
 ar-deposits,AR,rates,client,no-key-api,,https://www.bcra.gob.ar/apis-banco-central/,,아르헨티나 중앙은행 정기예금 공시
 fdic-failures,US,banking,client,no-key-api,,https://api.fdic.gov/banks/docs/,,미국 예금보험공사 은행 파산기록
+financial-register,Europe,directory,client,no-key-api,,https://recherche-entreprises.api.gouv.fr/docs/,,프랑스·노르웨이 업종별 사업체 검색
+tw-brokers,TW,securities,client,no-key-api,,https://openapi.twse.com.tw/v1/opendata/t187ap18,,대만 증권사 납입자본금
+co-supervised,CO,directory,client,no-key-api,,https://www.datos.gov.co/resource/sr9n-792w.json,,콜롬비아 금융감독원 감독대상 명부

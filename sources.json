@@ -1785,7 +1785,7 @@
       "auth": null,
       "origin": null,
       "docs": "https://dart.fss.or.kr/",
-      "note": "DART 회사별 공시. 최근 공시가 없으면 빈 목록입니다."
+      "note": "DART RSS, public filing search and optional OpenDART API with DART_API_KEY."
     },
     {
       "id": "au-products",
@@ -1951,6 +1951,39 @@
       "origin": null,
       "docs": "https://api.fdic.gov/banks/docs/",
       "note": "미국 예금보험공사 은행 파산기록"
+    },
+    {
+      "id": "financial-register",
+      "area": "Europe",
+      "category": "directory",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://recherche-entreprises.api.gouv.fr/docs/",
+      "note": "프랑스·노르웨이 업종별 사업체 검색"
+    },
+    {
+      "id": "tw-brokers",
+      "area": "TW",
+      "category": "securities",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://openapi.twse.com.tw/v1/opendata/t187ap18",
+      "note": "대만 증권사 납입자본금"
+    },
+    {
+      "id": "co-supervised",
+      "area": "CO",
+      "category": "directory",
+      "mode": "client",
+      "access": "no-key-api",
+      "auth": null,
+      "origin": null,
+      "docs": "https://www.datos.gov.co/resource/sr9n-792w.json",
+      "note": "콜롬비아 금융감독원 감독대상 명부"
     }
   ],
   "financial_feed_catalog": "financial_feeds.json"

@@ -157,6 +157,49 @@
       <outline type="rss" text="호주 은행협회" title="호주 은행협회" xmlUrl="https://www.ausbanking.org.au/feed/" htmlUrl="https://www.ausbanking.org.au/" />
       <outline type="rss" text="국제은행연맹" title="국제은행연맹" xmlUrl="https://www.ibfed.org.uk/feed/" htmlUrl="https://www.ibfed.org.uk/" />
       <outline type="rss" text="필리핀 증권거래소" title="필리핀 증권거래소" xmlUrl="https://www.pse.com.ph/feed/" htmlUrl="https://www.pse.com.ph/" />
+      <outline type="rss" text="세계저축소매은행협회·유럽저축소매은행그룹" title="세계저축소매은행협회·유럽저축소매은행그룹" xmlUrl="https://www.wsbi-esbg.org/feed/" htmlUrl="https://www.wsbi-esbg.org/" />
+      <outline type="rss" text="유럽지급결제위원회" title="유럽지급결제위원회" xmlUrl="https://www.europeanpaymentscouncil.eu/rss.xml" htmlUrl="https://www.europeanpaymentscouncil.eu/" />
+      <outline type="rss" text="유럽 EBA 청산기관" title="유럽 EBA 청산기관" xmlUrl="https://www.ebaclearing.eu/feed/" htmlUrl="https://www.ebaclearing.eu/" />
+      <outline type="rss" text="유럽중앙은행 은행감독 보도자료" title="유럽중앙은행 은행감독 보도자료" xmlUrl="https://www.bankingsupervision.europa.eu/rss/press.html" htmlUrl="https://www.bankingsupervision.europa.eu/" />
+      <outline type="rss" text="유럽중앙은행 은행감독 연설" title="유럽중앙은행 은행감독 연설" xmlUrl="https://www.bankingsupervision.europa.eu/rss/speeches.html" htmlUrl="https://www.bankingsupervision.europa.eu/" />
+      <outline type="rss" text="유럽중앙은행 블로그" title="유럽중앙은행 블로그" xmlUrl="https://www.ecb.europa.eu/rss/blog.html" htmlUrl="https://www.ecb.europa.eu/" />
+      <outline type="rss" text="영국 투자운용협회" title="영국 투자운용협회" xmlUrl="https://www.theia.org/rss.xml" htmlUrl="https://www.theia.org/" />
+      <outline type="rss" text="영국 오픈뱅킹" title="영국 오픈뱅킹" xmlUrl="https://www.openbanking.org.uk/feed/" htmlUrl="https://www.openbanking.org.uk/" />
+      <outline type="rss" text="유럽 상호보험·보험협동조합협회" title="유럽 상호보험·보험협동조합협회" xmlUrl="https://amice-eu.org/feed/" htmlUrl="https://amice-eu.org/" />
+      <outline type="rss" text="아일랜드 보험협회" title="아일랜드 보험협회" xmlUrl="https://insuranceireland.eu/feed/" htmlUrl="https://insuranceireland.eu/" />
+      <outline type="rss" text="아일랜드 은행·결제연맹" title="아일랜드 은행·결제연맹" xmlUrl="https://bpfi.ie/feed/" htmlUrl="https://bpfi.ie/" />
+      <outline type="rss" text="핀란드 금융산업협회" title="핀란드 금융산업협회" xmlUrl="https://www.finanssiala.fi/en/feed/" htmlUrl="https://www.finanssiala.fi/" />
+      <outline type="rss" text="프랑스 보험협회" title="프랑스 보험협회" xmlUrl="https://www.franceassureurs.fr/feed/" htmlUrl="https://www.franceassureurs.fr/" />
+      <outline type="rss" text="스페인 저축은행협회" title="스페인 저축은행협회" xmlUrl="https://www.ceca.es/feed/" htmlUrl="https://www.ceca.es/" />
+      <outline type="rss" text="불가리아 금융감독위원회" title="불가리아 금융감독위원회" xmlUrl="https://www.fsc.bg/en/feed/" htmlUrl="https://www.fsc.bg/" />
+      <outline type="rss" text="슬로바키아 중앙은행" title="슬로바키아 중앙은행" xmlUrl="https://nbs.sk/en/feed/" htmlUrl="https://nbs.sk/" />
+      <outline type="rss" text="아시아 증권산업금융시장협회" title="아시아 증권산업금융시장협회" xmlUrl="https://www.asifma.org/feed/" htmlUrl="https://www.asifma.org/" />
+      <outline type="rss" text="아시아 은행협회" title="아시아 은행협회" xmlUrl="https://www.aba.org.tw/feed/" htmlUrl="https://www.aba.org.tw/" />
+      <outline type="rss" text="홍콩 투자펀드협회" title="홍콩 투자펀드협회" xmlUrl="https://hkifa.org.hk/feed/" htmlUrl="https://hkifa.org.hk/" />
+      <outline type="rss" text="피지 중앙은행" title="피지 중앙은행" xmlUrl="https://www.rbf.gov.fj/feed/" htmlUrl="https://www.rbf.gov.fj/" />
+      <outline type="rss" text="네팔 중앙은행" title="네팔 중앙은행" xmlUrl="https://www.nrb.org.np/feed/" htmlUrl="https://www.nrb.org.np/" />
+      <outline type="rss" text="일본거래소 일본어 시장 공지" title="일본거래소 일본어 시장 공지" xmlUrl="https://www.jpx.co.jp/rss/markets_news.xml" htmlUrl="https://www.jpx.co.jp/" />
+      <outline type="rss" text="일본거래소 일본어 보도자료" title="일본거래소 일본어 보도자료" xmlUrl="https://www.jpx.co.jp/rss/jpx-news.xml" htmlUrl="https://www.jpx.co.jp/" />
+      <outline type="rss" text="일본은행 일본어 소식" title="일본은행 일본어 소식" xmlUrl="https://www.boj.or.jp/rss/whatsnew.xml" htmlUrl="https://www.boj.or.jp/" />
+      <outline type="rss" text="미국 은행협회 저널" title="미국 은행협회 저널" xmlUrl="https://bankingjournal.aba.com/feed/" htmlUrl="https://bankingjournal.aba.com/" />
+      <outline type="rss" text="미국 은행정책연구소" title="미국 은행정책연구소" xmlUrl="https://bpi.com/feed/" htmlUrl="https://bpi.com/" />
+      <outline type="rss" text="연준 연설" title="연준 연설" xmlUrl="https://www.federalreserve.gov/feeds/speeches.xml" htmlUrl="https://www.federalreserve.gov/" />
+      <outline type="rss" text="연준 은행·소비자 규정" title="연준 은행·소비자 규정" xmlUrl="https://www.federalreserve.gov/feeds/press_bcreg.xml" htmlUrl="https://www.federalreserve.gov/" />
+      <outline type="rss" text="연준 제재 조치" title="연준 제재 조치" xmlUrl="https://www.federalreserve.gov/feeds/press_enforcement.xml" htmlUrl="https://www.federalreserve.gov/" />
+      <outline type="rss" text="연준 은행 인허가 결정" title="연준 은행 인허가 결정" xmlUrl="https://www.federalreserve.gov/feeds/press_orders.xml" htmlUrl="https://www.federalreserve.gov/" />
+      <outline type="rss" text="연준 기타 발표" title="연준 기타 발표" xmlUrl="https://www.federalreserve.gov/feeds/press_other.xml" htmlUrl="https://www.federalreserve.gov/" />
+      <outline type="rss" text="미국 ACH 지급결제 네트워크" title="미국 ACH 지급결제 네트워크" xmlUrl="https://www.nacha.org/rss.xml" htmlUrl="https://www.nacha.org/" />
+      <outline type="rss" text="국제스왑파생상품협회" title="국제스왑파생상품협회" xmlUrl="https://www.isda.org/feed/" htmlUrl="https://www.isda.org/" />
+      <outline type="rss" text="글로벌 대체투자협회" title="글로벌 대체투자협회" xmlUrl="https://www.mfaalts.org/feed/" htmlUrl="https://www.mfaalts.org/" />
+      <outline type="rss" text="국제 선물산업협회" title="국제 선물산업협회" xmlUrl="https://www.fia.org/rss.xml" htmlUrl="https://www.fia.org/" />
+      <outline type="rss" text="미국 소비자금융보호국 소식" title="미국 소비자금융보호국 소식" xmlUrl="https://www.consumerfinance.gov/about-us/newsroom/feed/" htmlUrl="https://www.consumerfinance.gov/" />
+      <outline type="rss" text="미국 소비자금융보호국 제재 기록" title="미국 소비자금융보호국 제재 기록" xmlUrl="https://www.consumerfinance.gov/enforcement/actions/feed/" htmlUrl="https://www.consumerfinance.gov/" />
+      <outline type="rss" text="콜롬비아 보험협회" title="콜롬비아 보험협회" xmlUrl="https://www.fasecolda.com/feed/" htmlUrl="https://www.fasecolda.com/" />
+      <outline type="rss" text="에콰도르 은행협회" title="에콰도르 은행협회" xmlUrl="https://asobanca.org.ec/feed/" htmlUrl="https://asobanca.org.ec/" />
+      <outline type="rss" text="페루 보험협회" title="페루 보험협회" xmlUrl="https://www.apeseg.org.pe/feed/" htmlUrl="https://www.apeseg.org.pe/" />
+      <outline type="rss" text="아르헨티나 은행협회" title="아르헨티나 은행협회" xmlUrl="https://www.adeba.com.ar/feed/" htmlUrl="https://www.adeba.com.ar/" />
+      <outline type="rss" text="도미니카공화국 은행협회" title="도미니카공화국 은행협회" xmlUrl="https://aba.org.do/feed/" htmlUrl="https://aba.org.do/" />
+      <outline type="rss" text="케이맨 금융산업협회" title="케이맨 금융산업협회" xmlUrl="https://caymanfinance.ky/feed/" htmlUrl="https://caymanfinance.ky/" />
     </outline>
     <outline text="securities">
       <outline type="rss" text="삼성증권" title="삼성증권" xmlUrl="https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00104856" htmlUrl="https://dart.fss.or.kr/" />

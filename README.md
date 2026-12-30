@@ -1,8 +1,12 @@
 # Open Data API Hub
 
-[전체 172개 일괄 구독](all_financial_feeds.opml) · [세계 금융기관 조회 안내](INSTITUTIONS.md) · [금융위 16개 업권](fsc_sectors.json) · [공식 피드 152개](financial_feeds.opml) · [DART 회사별 20개](dart_companies.opml)
+[RSS 미제공 27곳 조회 안내](INSTITUTIONS.md) · [전체 215개 일괄 구독](all_financial_feeds.opml) · [세계 금융기관 조회 안내](INSTITUTIONS.md) · [금융위 16개 업권](fsc_sectors.json) · [공식 피드 195개](financial_feeds.opml) · [DART 회사별 20개](dart_companies.opml)
 
 ```sh
+python datahub.py kr-disclosures non-rss --days 365 --limit 3
+python datahub.py financial-register FR nonlife
+python datahub.py co-supervised
+python datahub.py tw-brokers
 python datahub.py kr-disclosures 00111722 --limit 3
 python datahub.py sec-edgar-api SCHW --prompt-contact --limit 3
 python datahub.py open-finance BR --search SICOOB
@@ -14,7 +18,7 @@ python datahub.py finance-rss chubb-ir --limit 3
 
 [English](README.en.md) · [简体中文](README.zh-CN.md) · [RSS·Atom 금융 피드](RSS-FEEDS.md) · [금융위 유관기관 API·RSS](FSC-INSTITUTIONS.md) · [인증·실제 조회 분류](ACCESS.md) · [출처 CSV](sources.csv) · [출처 JSON](sources.json) · [채권·거래소 가이드](GLOBAL-SOURCES.md) · [국가 재정·채무 가이드](SOVEREIGN.md) · [WAEDGE 연동](WAEDGE.md) · [WAISOD API 연동](WAISOD.md) · [시장·컴퓨팅 데이터](MARKET-COMPUTE.md)
 
-금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 등록 항목 192개 중 53개에 실행 가능한 클라이언트가 있습니다. 금융위원회 유관기관(국내·해외) API 54개와 검증된 RSS 피드 11개 통합 내역은 [금융위 유관기관 API·RSS](FSC-INSTITUTIONS.md)에서 확인할 수 있습니다. 인증이 필요한 서비스는 본인의 데이터 이용 권한과 키를 설정해야 합니다.
+금리·물가·GDP·공시·파생상품 시세를 원하는 프로젝트에서 가져오는 읽기 전용 Python CLI입니다. Python 3.10 이상과 인터넷 연결 외에는 설치할 것이 없습니다. 수집 결과는 JSON 또는 CSV로 내보냅니다. 등록 항목 195개 중 56개에 실행 가능한 클라이언트가 있습니다. 금융위원회 유관기관(국내·해외) API 54개와 검증된 RSS 피드 11개 통합 내역은 [금융위 유관기관 API·RSS](FSC-INSTITUTIONS.md)에서 확인할 수 있습니다. 인증이 필요한 서비스는 본인의 데이터 이용 권한과 키를 설정해야 합니다.
 
 WAISOD/Waiker의 종목 기본정보·종가·재무제표 조회 클라이언트를 추가했습니다. [9개 분류·143개 카탈로그 문서 목록](WAISOD-CATALOG.md)도 제공합니다. 공식 API Viewer와 합성 응답으로 구현을 검증했으며, 개인 인증키를 사용한 실서버 호출은 미검증입니다. 원래 요청한 티커 변경 이력은 스키마를 확인했지만 실제 요청 경로를 확인하지 못해 참고 항목으로 유지합니다. [설정과 조회 범위](WAISOD.md)를 확인하세요.
 
@@ -44,7 +48,7 @@ python check_access.py --live --scope finance --output access_checks.local.json
 
 ## RSS·Atom으로 받는 금융 자료
 
-**공식 피드 152개**를 [OPML](financial_feeds.opml)로 구독하거나 `python datahub.py feeds --verified`로 확인할 수 있습니다. 2026-12-30에 [개발은행·중앙은행 등 24개](RSS-FEEDS.md)와 기존 추가분 11개를 CLI로 조회했습니다. 예를 들어 `python datahub.py finance-rss adb-approved --limit 3`은 아시아개발은행 승인 사업의 제목·날짜·원문 링크를 최대 3건 반환합니다.
+**공식 피드 195개**를 [OPML](financial_feeds.opml)로 구독하거나 `python datahub.py feeds --verified`로 확인할 수 있습니다. 2026-12-30에 [개발은행·중앙은행 등 24개](RSS-FEEDS.md)와 기존 추가분 11개를 CLI로 조회했습니다. 예를 들어 `python datahub.py finance-rss adb-approved --limit 3`은 아시아개발은행 승인 사업의 제목·날짜·원문 링크를 최대 3건 반환합니다.
 
 최초 등록한 피드 21개는 다음 기관에서 제공합니다. 한국은행·연준·BLS·BEA·SEC·ECB·일본은행·호주중앙은행·캐나다은행·BIS·IMF의 공식 피드를 사용합니다. 2026-12-28 15:33 KST까지 새 CLI로 **환율 피드 3개에서 수치 49행**, **발표·일정 피드 18개에서 메타데이터 50행**을 확인했습니다. 호주 발표 피드의 첫 파싱 실패와 날짜 형식 지원 후 재확인 결과도 보존했습니다.
 

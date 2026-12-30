@@ -2425,6 +2425,479 @@
           ],
           "description_ko": "필리핀 증권거래소",
           "expectation": "metadata"
+        },
+        {
+          "id": "wsbi-esbg",
+          "args": [
+            "finance-rss",
+            "wsbi-esbg",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "세계저축소매은행협회·유럽저축소매은행그룹",
+          "expectation": "metadata"
+        },
+        {
+          "id": "epc",
+          "args": [
+            "finance-rss",
+            "epc",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽지급결제위원회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "eba-clearing",
+          "args": [
+            "finance-rss",
+            "eba-clearing",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽 EBA 청산기관",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ssm-press",
+          "args": [
+            "finance-rss",
+            "ssm-press",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽중앙은행 은행감독 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ssm-speeches",
+          "args": [
+            "finance-rss",
+            "ssm-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽중앙은행 은행감독 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ecb-blog",
+          "args": [
+            "finance-rss",
+            "ecb-blog",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽중앙은행 블로그",
+          "expectation": "metadata"
+        },
+        {
+          "id": "uk-ia",
+          "args": [
+            "finance-rss",
+            "uk-ia",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영국 투자운용협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "uk-openbanking",
+          "args": [
+            "finance-rss",
+            "uk-openbanking",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "영국 오픈뱅킹",
+          "expectation": "metadata"
+        },
+        {
+          "id": "amice",
+          "args": [
+            "finance-rss",
+            "amice",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "유럽 상호보험·보험협동조합협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "insurance-ie",
+          "args": [
+            "finance-rss",
+            "insurance-ie",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아일랜드 보험협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bpfi",
+          "args": [
+            "finance-rss",
+            "bpfi",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아일랜드 은행·결제연맹",
+          "expectation": "metadata"
+        },
+        {
+          "id": "finance-fi",
+          "args": [
+            "finance-rss",
+            "finance-fi",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "핀란드 금융산업협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "france-assureurs",
+          "args": [
+            "finance-rss",
+            "france-assureurs",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "프랑스 보험협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "ceca",
+          "args": [
+            "finance-rss",
+            "ceca",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "스페인 저축은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bg-fsc",
+          "args": [
+            "finance-rss",
+            "bg-fsc",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "불가리아 금융감독위원회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "nbs-sk",
+          "args": [
+            "finance-rss",
+            "nbs-sk",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "슬로바키아 중앙은행",
+          "expectation": "metadata"
+        },
+        {
+          "id": "asifma",
+          "args": [
+            "finance-rss",
+            "asifma",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아 증권산업금융시장협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "asian-bankers",
+          "args": [
+            "finance-rss",
+            "asian-bankers",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아시아 은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "hkifa",
+          "args": [
+            "finance-rss",
+            "hkifa",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "홍콩 투자펀드협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "rbf-fj",
+          "args": [
+            "finance-rss",
+            "rbf-fj",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "피지 중앙은행",
+          "expectation": "metadata"
+        },
+        {
+          "id": "nrb-np",
+          "args": [
+            "finance-rss",
+            "nrb-np",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "네팔 중앙은행",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jpx-markets-ja",
+          "args": [
+            "finance-rss",
+            "jpx-markets-ja",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본거래소 일본어 시장 공지",
+          "expectation": "metadata"
+        },
+        {
+          "id": "jpx-news-ja",
+          "args": [
+            "finance-rss",
+            "jpx-news-ja",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본거래소 일본어 보도자료",
+          "expectation": "metadata"
+        },
+        {
+          "id": "boj-news-ja",
+          "args": [
+            "finance-rss",
+            "boj-news-ja",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "일본은행 일본어 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "aba-journal",
+          "args": [
+            "finance-rss",
+            "aba-journal",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 은행협회 저널",
+          "expectation": "metadata"
+        },
+        {
+          "id": "bpi-us",
+          "args": [
+            "finance-rss",
+            "bpi-us",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 은행정책연구소",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-speeches",
+          "args": [
+            "finance-rss",
+            "fed-speeches",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "연준 연설",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-regulation",
+          "args": [
+            "finance-rss",
+            "fed-regulation",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "연준 은행·소비자 규정",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-enforcement",
+          "args": [
+            "finance-rss",
+            "fed-enforcement",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "연준 제재 조치",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-orders",
+          "args": [
+            "finance-rss",
+            "fed-orders",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "연준 은행 인허가 결정",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fed-other",
+          "args": [
+            "finance-rss",
+            "fed-other",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "연준 기타 발표",
+          "expectation": "metadata"
+        },
+        {
+          "id": "nacha",
+          "args": [
+            "finance-rss",
+            "nacha",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 ACH 지급결제 네트워크",
+          "expectation": "metadata"
+        },
+        {
+          "id": "isda",
+          "args": [
+            "finance-rss",
+            "isda",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "국제스왑파생상품협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "mfa-alts",
+          "args": [
+            "finance-rss",
+            "mfa-alts",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "글로벌 대체투자협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fia",
+          "args": [
+            "finance-rss",
+            "fia",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "국제 선물산업협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cfpb-news",
+          "args": [
+            "finance-rss",
+            "cfpb-news",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 소비자금융보호국 소식",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cfpb-enforcement",
+          "args": [
+            "finance-rss",
+            "cfpb-enforcement",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "미국 소비자금융보호국 제재 기록",
+          "expectation": "metadata"
+        },
+        {
+          "id": "fasecolda",
+          "args": [
+            "finance-rss",
+            "fasecolda",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "콜롬비아 보험협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "asobanca",
+          "args": [
+            "finance-rss",
+            "asobanca",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "에콰도르 은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "apeseg",
+          "args": [
+            "finance-rss",
+            "apeseg",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "페루 보험협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "adeba",
+          "args": [
+            "finance-rss",
+            "adeba",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "아르헨티나 은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "aba-do",
+          "args": [
+            "finance-rss",
+            "aba-do",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "도미니카공화국 은행협회",
+          "expectation": "metadata"
+        },
+        {
+          "id": "cayman-finance",
+          "args": [
+            "finance-rss",
+            "cayman-finance",
+            "--limit",
+            "3"
+          ],
+          "description_ko": "케이맨 금융산업협회",
+          "expectation": "metadata"
         }
       ]
     },
@@ -2576,7 +3049,7 @@
       "delivery": "remote",
       "settings": [],
       "description_ko": "DART 회사별 공시",
-      "limitations_ko": "공시 RSS가 있는 회사만 검증합니다. 미제공 회사는 OpenDART 키가 필요합니다.",
+      "limitations_ko": "RSS 미제공 27곳은 OpenDART 키 설정 시 API를 사용하며 키가 없으면 DART 공시통합검색을 조회합니다.",
       "probes": [
         {
           "id": "kr-disclosures-1",
@@ -3014,6 +3487,165 @@
             "10"
           ],
           "description_ko": "미국 예금보험공사 은행 파산기록",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "financial-register",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+      "limitations_ko": "등록일·공표일·조회일은 date_basis로 구분합니다. 업종은 인허가 여부를 보장하지 않습니다.",
+      "probes": [
+        {
+          "id": "financial-register-fr-broker",
+          "args": [
+            "financial-register",
+            "FR",
+            "broker"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-no-broker",
+          "args": [
+            "financial-register",
+            "NO",
+            "broker"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-fr-insurance-broker",
+          "args": [
+            "financial-register",
+            "FR",
+            "insurance-broker"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-no-insurance-broker",
+          "args": [
+            "financial-register",
+            "NO",
+            "insurance-broker"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-fr-nonlife",
+          "args": [
+            "financial-register",
+            "FR",
+            "nonlife"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-no-nonlife",
+          "args": [
+            "financial-register",
+            "NO",
+            "nonlife"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-fr-life",
+          "args": [
+            "financial-register",
+            "FR",
+            "life"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-no-life",
+          "args": [
+            "financial-register",
+            "NO",
+            "life"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-fr-reinsurance",
+          "args": [
+            "financial-register",
+            "FR",
+            "reinsurance"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-fr-asset",
+          "args": [
+            "financial-register",
+            "FR",
+            "asset"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        },
+        {
+          "id": "financial-register-no-asset",
+          "args": [
+            "financial-register",
+            "NO",
+            "asset"
+          ],
+          "description_ko": "프랑스·노르웨이 업종별 사업체 검색",
+          "expectation": "metadata"
+        }
+      ]
+    },
+    {
+      "id": "tw-brokers",
+      "scope": "finance",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "대만 증권사 납입자본금",
+      "limitations_ko": "등록일·공표일·조회일은 date_basis로 구분합니다. 업종은 인허가 여부를 보장하지 않습니다.",
+      "probes": [
+        {
+          "id": "tw-brokers",
+          "args": [
+            "tw-brokers"
+          ],
+          "description_ko": "대만 증권사 납입자본금",
+          "expectation": "numeric"
+        }
+      ]
+    },
+    {
+      "id": "co-supervised",
+      "scope": "releases",
+      "access": "no_key",
+      "delivery": "remote",
+      "settings": [],
+      "description_ko": "콜롬비아 금융감독원 감독대상 명부",
+      "limitations_ko": "등록일·공표일·조회일은 date_basis로 구분합니다. 업종은 인허가 여부를 보장하지 않습니다.",
+      "probes": [
+        {
+          "id": "co-supervised",
+          "args": [
+            "co-supervised"
+          ],
+          "description_ko": "콜롬비아 금융감독원 감독대상 명부",
           "expectation": "metadata"
         }
       ]

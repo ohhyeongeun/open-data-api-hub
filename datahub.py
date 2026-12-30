@@ -1027,10 +1027,30 @@ def feed_catalog(a):
             "Saved checks only; numeric FX, release metadata and scheduled events have different meanings.",
             "feeds": entries}
 
+def disclosure_rss(rows):
+    """Keep date-only precision via Dublin Core. Skip empty-company status rows."""
+    root = ET.Element("rss", version="2.0", **{"xmlns:dc": "http://purl.org/dc/elements/1.1/"})
+    channel = ET.SubElement(root, "channel")
+    ET.SubElement(channel, "title").text = "Open Data API Hub · DART 공시"
+    ET.SubElement(channel, "link").text = "https://dart.fss.or.kr/"
+    ET.SubElement(channel, "description").text = "DART 공시 조회 결과로 만든 구독용 사본"
+    for r in rows:
+        meta = r["metadata"]
+        if meta.get("status") == "empty":
+            continue
+        item = ET.SubElement(channel, "item")
+        name = meta.get("name") or meta["corp_code"]
+        ET.SubElement(item, "title").text = f"[{name}] {meta['title']}"
+        ET.SubElement(item, "link").text = meta["url"]
+        ET.SubElement(item, "guid", isPermaLink="false").text = "dart-" + (meta.get("receipt") or meta["url"])
+        ET.SubElement(item, "dc:date").text = r["period"]
+    return ET.tostring(root, encoding="unicode", xml_declaration=True)
+
+
 def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
     out, err = out or sys.stdout, err or sys.stderr
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--format",choices=("json","csv"),default="json")
+    parser.add_argument("--format",choices=("json","csv","rss"),default="json")
     sub = parser.add_subparsers(dest="provider",required=True)
     catalog_parser = sub.add_parser("catalog")
     catalog_parser.add_argument("--access", choices=("no-key", "personal-setup", "reference", "local"),
@@ -1152,6 +1172,9 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
             p.add_argument("start")
             p.add_argument("end")
     a = parser.parse_args(argv)
+    if a.format == "rss" and a.provider != "kr-disclosures":
+        print("RSS export is available for kr-disclosures only.", file=err)
+        return 1
     try:
         if a.provider == "feeds":
             document = feed_catalog(a)
@@ -1185,7 +1208,9 @@ def main(argv=None, *, fetch=get_json, raw=get_bytes, out=None, err=None):
         fn=HANDLERS[a.provider]
         rows = sorted(fn(a,fetch,raw) if a.provider in RAW_HANDLERS else fn(a,fetch),
                       key=lambda r:(r["period"],r["series"]),reverse=(a.provider in ("waedge-news", "finance-rss", "sec-edgar-api", "kr-disclosures", "fdic-failures")))
-        if a.format == "json":
+        if a.format == "rss":
+            print(disclosure_rss(rows), file=out)
+        elif a.format == "json":
             print(json.dumps(rows,ensure_ascii=True,indent=2),file=out)
         else:
             writer = csv.DictWriter(out,fieldnames=FIELDS,lineterminator="\n")
