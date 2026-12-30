@@ -927,6 +927,91 @@
       "first_period": "2026-12-24T21:30:00+00:00",
       "last_period": "2026-12-24T21:30:00+00:00",
       "checked_at": "2026-12-28T06:32:13+00:00"
+    },
+    {
+      "provider": "fdic-bankfind",
+      "probe_id": "fdic-institutions-top3",
+      "args": [
+        "fdic-bankfind",
+        "institutions",
+        "--limit",
+        "3"
+      ],
+      "status": "verified_live",
+      "row_count": 3,
+      "non_null_values": 3,
+      "first_period": "2026-09-30",
+      "last_period": "2026-09-30",
+      "checked_at": "2026-12-30T03:13:00+00:00"
+    },
+    {
+      "provider": "fdic-bankfind",
+      "probe_id": "fdic-financials-3510",
+      "args": [
+        "fdic-bankfind",
+        "financials",
+        "--cert",
+        "3510",
+        "--metric",
+        "ASSET",
+        "--limit",
+        "2"
+      ],
+      "status": "verified_live",
+      "row_count": 2,
+      "non_null_values": 2,
+      "first_period": "2026-06-30",
+      "last_period": "2026-09-30",
+      "checked_at": "2026-12-30T03:13:00+00:00"
+    },
+    {
+      "provider": "bundesbank-sdmx",
+      "probe_id": "bundesbank-10y-bund-202612",
+      "args": [
+        "bundesbank-sdmx",
+        "BBSSY",
+        "D.REN.EUR.A630.000000WT1010.A",
+        "2026-12-15",
+        "2026-12-23"
+      ],
+      "status": "verified_live",
+      "row_count": 9,
+      "non_null_values": 7,
+      "first_period": "2026-12-15",
+      "last_period": "2026-12-23",
+      "checked_at": "2026-12-30T03:13:00+00:00"
+    },
+    {
+      "provider": "bnm-open-api",
+      "probe_id": "bnm-opr-2026",
+      "args": [
+        "bnm-open-api",
+        "opr",
+        "--year",
+        "2026"
+      ],
+      "status": "verified_live",
+      "row_count": 6,
+      "non_null_values": 6,
+      "first_period": "2026-01-22",
+      "last_period": "2026-11-05",
+      "checked_at": "2026-12-30T03:12:59+00:00"
+    },
+    {
+      "provider": "bnm-open-api",
+      "probe_id": "bnm-fx-usd",
+      "args": [
+        "bnm-open-api",
+        "fx",
+        "--currency",
+        "USD"
+      ],
+      "status": "verified_live",
+      "row_count": 1,
+      "non_null_values": 1,
+      "first_period": "2026-12-29",
+      "last_period": "2026-12-29",
+      "checked_at": "2026-12-30T03:13:00+00:00"
     }
   ],
   "verification_note": "Saved evidence merged by exact provider/probe; each result retains its own checked_at. Older providers were not re-requested during the RSS expansion. A successful bounded example does not guarantee complete history, freshness or continued availability.",
